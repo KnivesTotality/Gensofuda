@@ -1,0 +1,363 @@
+{
+  "version": 2.12,
+  "cardset_id": "eee4b67a-3f56-451e-bf91-37d2a4d2ff17",
+  "name": "Ordinary dolls",
+  "blueprint_id": "22bf5437-b72c-4737-880b-d32fdc39f90f",
+  "hint_order_index": 13,
+  "cards": [
+    {
+      "card_id": "bd9c4f0b-d398-4c09-8355-d1b59ccf3054",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of \"Ordinary Pet\" once per turn</b>\n1)If this card is summoned: You can heart summon a level 4 or lower doll from your hand"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Serpent/Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1700"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1000"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Ordinary Pet.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "4"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Ordinary Pet"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Earth"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "9d786cac-1875-4895-af04-e63eaac0b7a5",
+          "panels": [
+            {
+              "blueprint_panel_id": "503714d4-69d3-4424-a2e7-42eed897a97b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke (Placeholder)</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "cd65d526-ab6a-42c2-9ab2-c9d16ec9f433",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only activate each effect of \n\"Ordinary Apprentice\" once per turn</b>\n1)During the main phase: You can destroy all curios in front of this card\n2)If a card(s) is destroyed in front of this card: You can add \"Ordinary\" curios with different names from your deck to your hand up to the number of destroyed cards"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Hex/Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2000"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1000"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Ordinary Apprentice1.png",
+                "zoom": 1.0,
+                "offset": "-0.005317387, 0.06925887"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "4"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Ordinary Apprentice"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Light"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "9d786cac-1875-4895-af04-e63eaac0b7a5",
+          "panels": [
+            {
+              "blueprint_panel_id": "503714d4-69d3-4424-a2e7-42eed897a97b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke (Placeholder)</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "548bceb9-5cd1-4c32-9c45-47907bc62ac9",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use each effect of \n\"Ordinary Fox\" once per turn.</b>\n1)During the main phase(Bullet):You can Stellar summon a doll using components you control including this doll\n2)If this set card is destroyed and sent to the HZ: You can heart summon this card"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Beast/Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1300"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "700"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Ordinary Fox.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "4"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Ordinary Fox"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Wind"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "9d786cac-1875-4895-af04-e63eaac0b7a5",
+          "panels": [
+            {
+              "blueprint_panel_id": "503714d4-69d3-4424-a2e7-42eed897a97b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke (Placeholder)</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "0a378697-4df6-4841-bfea-62341ae7b305",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use each effect of\n\"Ordinary Mentor\" once per turn</b>\n1)During the main phase, while this card is in your hand or HZ:You can target a curio you control; Destroy it then heart summon this card but expell this card when it leaves the stage\n2)If this card is heart summoned: You can target an \"Ordinary\" card in your HZ; Add it to your hand"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Nether/Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2000"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "400"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Ordinary Mentor.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "4"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Ordinary Mentor"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Dark"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "9d786cac-1875-4895-af04-e63eaac0b7a5",
+          "panels": [
+            {
+              "blueprint_panel_id": "503714d4-69d3-4424-a2e7-42eed897a97b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke (Placeholder)</i>"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

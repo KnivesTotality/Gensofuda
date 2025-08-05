@@ -1,0 +1,2187 @@
+{
+  "version": 2.12,
+  "cardset_id": "89e89931-979c-44e6-82ac-38cb15715680",
+  "name": "Generic EX Doll",
+  "blueprint_id": "b583a74c-a528-4317-b05c-5895bd956276",
+  "hint_order_index": 2,
+  "cards": [
+    {
+      "card_id": "e011b270-6cc7-4ebb-8bed-af573f19a094",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "1fd7aea8-0edc-4ffb-9b87-611dbf87bce6",
+          "panels": [
+            {
+              "blueprint_panel_id": "3a9c1acc-d1b1-4b63-8292-1a7a24d48625",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use each effect of \"Altered Beast\" once per turn.</b>\n① If this card is EX Summoned: You can push this card and all cards surrounding it forward one zone\n② If this card is sent to the HZ: You can target a \"Cross\" card in your HZ; Add it to your hand\n<b>[Heavy]</b>"
+              }
+            },
+            {
+              "blueprint_panel_id": "c497a078-0018-44ca-acad-44a58e75d248",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>\"Cross Magica\" + 1 Doll</i>"
+              }
+            },
+            {
+              "blueprint_panel_id": "880528e7-574c-45f5-baa3-11216e1aa95c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Beast ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "59a829d3-e713-4b93-8a14-3ba2d3fc11c1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2200"
+              }
+            },
+            {
+              "blueprint_panel_id": "8fd9e3da-ff3d-4008-942b-e3009040807a",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1800"
+              }
+            },
+            {
+              "blueprint_panel_id": "32b8897a-9e2e-4178-8bd1-81eb7c41f055",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Altered Beast.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "c163cc06-6e67-4adc-91c0-41a985ff8ea0",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Cross 6"
+              }
+            },
+            {
+              "blueprint_panel_id": "0a176c40-b910-4308-91d7-ba87b50e7537",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Altered Beast"
+              }
+            },
+            {
+              "blueprint_panel_id": "6095c6bb-8d41-4f34-b4c4-323a9cefe299",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Light"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "a54cab84-1bc3-4dcd-92f2-4def527ea780",
+          "panels": [
+            {
+              "blueprint_panel_id": "630574c3-c246-44b8-835e-37f4c4acbfe4",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "14c98526-6f80-4fe9-918a-72427d72a84c",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "1fd7aea8-0edc-4ffb-9b87-611dbf87bce6",
+          "panels": [
+            {
+              "blueprint_panel_id": "3a9c1acc-d1b1-4b63-8292-1a7a24d48625",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of \"A.K.A. Manto\" once per turn.</b>\nWhen an opponent summons a doll(s) (<i>Bullet</i>): You can make that opponent choose Red or Blue; Apply the appropriate effect—\n● <b>Red - </b>Destroy 1 of those dolls. Dolls with the destroyed doll's original name have their effects negated until the end of this turn\n● <b>Blue - </b>Destroy 1 of those dolls, then the controller of the destroyed doll shuffles a random card from their hand into the Deck\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "c497a078-0018-44ca-acad-44a58e75d248",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>2 Dolls</i>"
+              }
+            },
+            {
+              "blueprint_panel_id": "880528e7-574c-45f5-baa3-11216e1aa95c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Sin ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "59a829d3-e713-4b93-8a14-3ba2d3fc11c1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2500"
+              }
+            },
+            {
+              "blueprint_panel_id": "8fd9e3da-ff3d-4008-942b-e3009040807a",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1500"
+              }
+            },
+            {
+              "blueprint_panel_id": "32b8897a-9e2e-4178-8bd1-81eb7c41f055",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Akamanto.png",
+                "zoom": 1.30000007,
+                "offset": "-0.001864964, 0.03007477"
+              }
+            },
+            {
+              "blueprint_panel_id": "c163cc06-6e67-4adc-91c0-41a985ff8ea0",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Harmony 0"
+              }
+            },
+            {
+              "blueprint_panel_id": "0a176c40-b910-4308-91d7-ba87b50e7537",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "A.K.A. Manto"
+              }
+            },
+            {
+              "blueprint_panel_id": "6095c6bb-8d41-4f34-b4c4-323a9cefe299",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Fire"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "a54cab84-1bc3-4dcd-92f2-4def527ea780",
+          "panels": [
+            {
+              "blueprint_panel_id": "630574c3-c246-44b8-835e-37f4c4acbfe4",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "2c2533ff-1fe2-4d02-839f-f52b68fff532",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "1fd7aea8-0edc-4ffb-9b87-611dbf87bce6",
+          "panels": [
+            {
+              "blueprint_panel_id": "3a9c1acc-d1b1-4b63-8292-1a7a24d48625",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use each effect of \"Horned Sword Saint\" once per turn.</b>\n① If this card would be destroyed by card effect while it has options equipped, you can detach an Option from it instead\n② When a curio card/effect is activated (<i>Bullet</i>): You can negate the activation, then you can equip the negated card to this card as an Option\n③ During your Main Phase: You can detach 2 Options from this card, then target a card onstage; Destroy it\n<b>[Armed] </b>"
+              }
+            },
+            {
+              "blueprint_panel_id": "c497a078-0018-44ca-acad-44a58e75d248",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>1 Dao + 1+ Non-Dao Doll</i>"
+              }
+            },
+            {
+              "blueprint_panel_id": "880528e7-574c-45f5-baa3-11216e1aa95c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Prayer ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "59a829d3-e713-4b93-8a14-3ba2d3fc11c1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "8fd9e3da-ff3d-4008-942b-e3009040807a",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2000"
+              }
+            },
+            {
+              "blueprint_panel_id": "32b8897a-9e2e-4178-8bd1-81eb7c41f055",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Sword Saint.png",
+                "zoom": 1.4000001,
+                "offset": "0, -0.03298041"
+              }
+            },
+            {
+              "blueprint_panel_id": "c163cc06-6e67-4adc-91c0-41a985ff8ea0",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Harmony 10"
+              }
+            },
+            {
+              "blueprint_panel_id": "0a176c40-b910-4308-91d7-ba87b50e7537",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Horned Sword Saint"
+              }
+            },
+            {
+              "blueprint_panel_id": "6095c6bb-8d41-4f34-b4c4-323a9cefe299",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Light"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "a54cab84-1bc3-4dcd-92f2-4def527ea780",
+          "panels": [
+            {
+              "blueprint_panel_id": "630574c3-c246-44b8-835e-37f4c4acbfe4",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "d1c8640f-ec2d-49ae-aee6-4a7e2dd11d21",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "1fd7aea8-0edc-4ffb-9b87-611dbf87bce6",
+          "panels": [
+            {
+              "blueprint_panel_id": "3a9c1acc-d1b1-4b63-8292-1a7a24d48625",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "① Each time a doll(s) moves voluntarily, place 1 Speed Counter on this card. This doll gains +500 Power for each Speed Counter on it\n② During your main or battle phase (<i>Bullet</i>): You can remove 2 Speed Counters from this card and target an opposing doll; Destroy that doll\n<b>[Drift]</b>"
+              }
+            },
+            {
+              "blueprint_panel_id": "c497a078-0018-44ca-acad-44a58e75d248",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>2 dolls with different names</i>"
+              }
+            },
+            {
+              "blueprint_panel_id": "880528e7-574c-45f5-baa3-11216e1aa95c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Gear ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "59a829d3-e713-4b93-8a14-3ba2d3fc11c1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1000"
+              }
+            },
+            {
+              "blueprint_panel_id": "8fd9e3da-ff3d-4008-942b-e3009040807a",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "600"
+              }
+            },
+            {
+              "blueprint_panel_id": "32b8897a-9e2e-4178-8bd1-81eb7c41f055",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Grand Turbo(Wrinkles).png",
+                "offset": "0.002658694, 0.006596084"
+              }
+            },
+            {
+              "blueprint_panel_id": "c163cc06-6e67-4adc-91c0-41a985ff8ea0",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Karma 2"
+              }
+            },
+            {
+              "blueprint_panel_id": "0a176c40-b910-4308-91d7-ba87b50e7537",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Turbo Granny"
+              }
+            },
+            {
+              "blueprint_panel_id": "6095c6bb-8d41-4f34-b4c4-323a9cefe299",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Wind"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "a54cab84-1bc3-4dcd-92f2-4def527ea780",
+          "panels": [
+            {
+              "blueprint_panel_id": "630574c3-c246-44b8-835e-37f4c4acbfe4",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "f59e6e65-b229-4b91-a67b-c456c3bf056b",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "1fd7aea8-0edc-4ffb-9b87-611dbf87bce6",
+          "panels": [
+            {
+              "blueprint_panel_id": "3a9c1acc-d1b1-4b63-8292-1a7a24d48625",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of  \"Dharmetal Shouter\" once per turn.</b>\n① If this card is EX Summoned: You can add a \"Sutra\" curio from your deck to your hand\n② A Karma doll summoned using this card as a component cannot be destroyed by card effects\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "c497a078-0018-44ca-acad-44a58e75d248",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>2 dolls with different classes</i>"
+              }
+            },
+            {
+              "blueprint_panel_id": "880528e7-574c-45f5-baa3-11216e1aa95c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Beast ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "59a829d3-e713-4b93-8a14-3ba2d3fc11c1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "200"
+              }
+            },
+            {
+              "blueprint_panel_id": "8fd9e3da-ff3d-4008-942b-e3009040807a",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1500"
+              }
+            },
+            {
+              "blueprint_panel_id": "32b8897a-9e2e-4178-8bd1-81eb7c41f055",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/mantra punk.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "c163cc06-6e67-4adc-91c0-41a985ff8ea0",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Karma 2"
+              }
+            },
+            {
+              "blueprint_panel_id": "0a176c40-b910-4308-91d7-ba87b50e7537",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Dharmetal Shouter"
+              }
+            },
+            {
+              "blueprint_panel_id": "6095c6bb-8d41-4f34-b4c4-323a9cefe299",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Metal"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "a54cab84-1bc3-4dcd-92f2-4def527ea780",
+          "panels": [
+            {
+              "blueprint_panel_id": "630574c3-c246-44b8-835e-37f4c4acbfe4",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "2273e347-e62a-4047-99e4-2e031fff9819",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "1fd7aea8-0edc-4ffb-9b87-611dbf87bce6",
+          "panels": [
+            {
+              "blueprint_panel_id": "3a9c1acc-d1b1-4b63-8292-1a7a24d48625",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "If this card is EX Summoned: Push surrounding opposing cards forward one zone. If those cards cannot move, they are destroyed instead\n<b>[Heavy]</b>"
+              }
+            },
+            {
+              "blueprint_panel_id": "c497a078-0018-44ca-acad-44a58e75d248",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>2+ dolls including one with at least 2500 POW</i>"
+              }
+            },
+            {
+              "blueprint_panel_id": "880528e7-574c-45f5-baa3-11216e1aa95c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Surf ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "59a829d3-e713-4b93-8a14-3ba2d3fc11c1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2500"
+              }
+            },
+            {
+              "blueprint_panel_id": "8fd9e3da-ff3d-4008-942b-e3009040807a",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "600"
+              }
+            },
+            {
+              "blueprint_panel_id": "32b8897a-9e2e-4178-8bd1-81eb7c41f055",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Ten Fathoms.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "c163cc06-6e67-4adc-91c0-41a985ff8ea0",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Karma 2"
+              }
+            },
+            {
+              "blueprint_panel_id": "0a176c40-b910-4308-91d7-ba87b50e7537",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Catfish of Ten Fathoms"
+              }
+            },
+            {
+              "blueprint_panel_id": "6095c6bb-8d41-4f34-b4c4-323a9cefe299",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Earth"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "a54cab84-1bc3-4dcd-92f2-4def527ea780",
+          "panels": [
+            {
+              "blueprint_panel_id": "630574c3-c246-44b8-835e-37f4c4acbfe4",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "fc09e9bc-9314-4121-a23b-5b27b628dd9b",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "1fd7aea8-0edc-4ffb-9b87-611dbf87bce6",
+          "panels": [
+            {
+              "blueprint_panel_id": "3a9c1acc-d1b1-4b63-8292-1a7a24d48625",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the ① effect of \"River Reaper\" once per turn.</b>\n① If this card is EX Summoned: You can send a doll from the stage to the HZ\n② If this card attacks, it is changed to GRD stance at the end of the Battle Phase\n③ If this doll battles an opposing doll and is not destroyed: You can send that opposing doll to the HZ"
+              }
+            },
+            {
+              "blueprint_panel_id": "c497a078-0018-44ca-acad-44a58e75d248",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>2+ dolls</i>"
+              }
+            },
+            {
+              "blueprint_panel_id": "880528e7-574c-45f5-baa3-11216e1aa95c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Nether ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "59a829d3-e713-4b93-8a14-3ba2d3fc11c1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2100"
+              }
+            },
+            {
+              "blueprint_panel_id": "8fd9e3da-ff3d-4008-942b-e3009040807a",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "400"
+              }
+            },
+            {
+              "blueprint_panel_id": "32b8897a-9e2e-4178-8bd1-81eb7c41f055",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Komachi.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "c163cc06-6e67-4adc-91c0-41a985ff8ea0",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Karma 3"
+              }
+            },
+            {
+              "blueprint_panel_id": "0a176c40-b910-4308-91d7-ba87b50e7537",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "River Reaper"
+              }
+            },
+            {
+              "blueprint_panel_id": "6095c6bb-8d41-4f34-b4c4-323a9cefe299",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Water"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "a54cab84-1bc3-4dcd-92f2-4def527ea780",
+          "panels": [
+            {
+              "blueprint_panel_id": "630574c3-c246-44b8-835e-37f4c4acbfe4",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "e99818a0-eb9e-4abe-87e0-1702f49b6603",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "1fd7aea8-0edc-4ffb-9b87-611dbf87bce6",
+          "panels": [
+            {
+              "blueprint_panel_id": "3a9c1acc-d1b1-4b63-8292-1a7a24d48625",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use each effect of \n\"Moshi Moshi Mary-San\" once per turn.</b>\n① During the Main Phase (<i>Bullet</i>): You can equip this card to an opposing doll from the stage or HZ\n② When the doll equipped with this card attacks or activates an effect: Expel it\n<b>[Aux]</b>"
+              }
+            },
+            {
+              "blueprint_panel_id": "c497a078-0018-44ca-acad-44a58e75d248",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>2+ dolls</i>"
+              }
+            },
+            {
+              "blueprint_panel_id": "880528e7-574c-45f5-baa3-11216e1aa95c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Nether ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "59a829d3-e713-4b93-8a14-3ba2d3fc11c1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "8fd9e3da-ff3d-4008-942b-e3009040807a",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1100"
+              }
+            },
+            {
+              "blueprint_panel_id": "32b8897a-9e2e-4178-8bd1-81eb7c41f055",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Marysan.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "c163cc06-6e67-4adc-91c0-41a985ff8ea0",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Karma 3"
+              }
+            },
+            {
+              "blueprint_panel_id": "0a176c40-b910-4308-91d7-ba87b50e7537",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Moshi Moshi Mary-San"
+              }
+            },
+            {
+              "blueprint_panel_id": "6095c6bb-8d41-4f34-b4c4-323a9cefe299",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Dark"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "a54cab84-1bc3-4dcd-92f2-4def527ea780",
+          "panels": [
+            {
+              "blueprint_panel_id": "630574c3-c246-44b8-835e-37f4c4acbfe4",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "3ec32486-bb00-4215-8864-812d0fa92591",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "1fd7aea8-0edc-4ffb-9b87-611dbf87bce6",
+          "panels": [
+            {
+              "blueprint_panel_id": "3a9c1acc-d1b1-4b63-8292-1a7a24d48625",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "① This card gains +1000 power for each Option attached to it\n② Once per chain, when a doll onstage activates its effect or grazes (<i>Bullet</i>): You can detach an Option from this card and target that doll; Destroy it\n<b>[Armed]</b>"
+              }
+            },
+            {
+              "blueprint_panel_id": "c497a078-0018-44ca-acad-44a58e75d248",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>2+ Dolls with a total Power of at least 3000</i>"
+              }
+            },
+            {
+              "blueprint_panel_id": "880528e7-574c-45f5-baa3-11216e1aa95c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Sin ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "59a829d3-e713-4b93-8a14-3ba2d3fc11c1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1000"
+              }
+            },
+            {
+              "blueprint_panel_id": "8fd9e3da-ff3d-4008-942b-e3009040807a",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1000"
+              }
+            },
+            {
+              "blueprint_panel_id": "32b8897a-9e2e-4178-8bd1-81eb7c41f055",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/onipalooza.png",
+                "zoom": 1.0,
+                "offset": "0.003546816, 0.05939639"
+              }
+            },
+            {
+              "blueprint_panel_id": "c163cc06-6e67-4adc-91c0-41a985ff8ea0",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Karma 4"
+              }
+            },
+            {
+              "blueprint_panel_id": "0a176c40-b910-4308-91d7-ba87b50e7537",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Oni Palooza"
+              }
+            },
+            {
+              "blueprint_panel_id": "6095c6bb-8d41-4f34-b4c4-323a9cefe299",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Fire"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "a54cab84-1bc3-4dcd-92f2-4def527ea780",
+          "panels": [
+            {
+              "blueprint_panel_id": "630574c3-c246-44b8-835e-37f4c4acbfe4",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "73b918b1-b03c-4b78-9a39-f14773b2bf55",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "1fd7aea8-0edc-4ffb-9b87-611dbf87bce6",
+          "panels": [
+            {
+              "blueprint_panel_id": "3a9c1acc-d1b1-4b63-8292-1a7a24d48625",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>Must be Perfect Summoned by sending components from your hand and/or stage to the HZ.</b>\nIf this card is summoned: You can target an opposing card; Destroy it\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "c497a078-0018-44ca-acad-44a58e75d248",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>1 Gear Doll + 1 Simple Doll</i>"
+              }
+            },
+            {
+              "blueprint_panel_id": "880528e7-574c-45f5-baa3-11216e1aa95c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Gear ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "59a829d3-e713-4b93-8a14-3ba2d3fc11c1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1850"
+              }
+            },
+            {
+              "blueprint_panel_id": "8fd9e3da-ff3d-4008-942b-e3009040807a",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1700"
+              }
+            },
+            {
+              "blueprint_panel_id": "32b8897a-9e2e-4178-8bd1-81eb7c41f055",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Mecha Kappa 1 2.png",
+                "zoom": 1.2,
+                "offset": "0.05317387, -0.02308629"
+              }
+            },
+            {
+              "blueprint_panel_id": "c163cc06-6e67-4adc-91c0-41a985ff8ea0",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Cross 6"
+              }
+            },
+            {
+              "blueprint_panel_id": "0a176c40-b910-4308-91d7-ba87b50e7537",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Mecha Kappa MK I"
+              }
+            },
+            {
+              "blueprint_panel_id": "6095c6bb-8d41-4f34-b4c4-323a9cefe299",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Metal"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "a54cab84-1bc3-4dcd-92f2-4def527ea780",
+          "panels": [
+            {
+              "blueprint_panel_id": "630574c3-c246-44b8-835e-37f4c4acbfe4",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "f5bf8ace-bc55-4a80-a5cd-886ba8c09e82",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "1fd7aea8-0edc-4ffb-9b87-611dbf87bce6",
+          "panels": [
+            {
+              "blueprint_panel_id": "3a9c1acc-d1b1-4b63-8292-1a7a24d48625",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>Must be Perfect Summoned by sending components from your hand and/or stage to the HZ.</b>\nOnce per turn (<i>Bullet</i>): You can target a card and its adjacent zones; Destroy all cards in those zones\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "c497a078-0018-44ca-acad-44a58e75d248",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>\"Mecha Kappa MK I\" + \"Doctor Kappa\"+ \"Mad Kyuuri\"</i>"
+              }
+            },
+            {
+              "blueprint_panel_id": "880528e7-574c-45f5-baa3-11216e1aa95c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Gear ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "59a829d3-e713-4b93-8a14-3ba2d3fc11c1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2850"
+              }
+            },
+            {
+              "blueprint_panel_id": "8fd9e3da-ff3d-4008-942b-e3009040807a",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2700"
+              }
+            },
+            {
+              "blueprint_panel_id": "32b8897a-9e2e-4178-8bd1-81eb7c41f055",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Mecha Kappa Mk 2.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "c163cc06-6e67-4adc-91c0-41a985ff8ea0",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Cross 8"
+              }
+            },
+            {
+              "blueprint_panel_id": "0a176c40-b910-4308-91d7-ba87b50e7537",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Mecha Kappa MK II"
+              }
+            },
+            {
+              "blueprint_panel_id": "6095c6bb-8d41-4f34-b4c4-323a9cefe299",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Metal"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "a54cab84-1bc3-4dcd-92f2-4def527ea780",
+          "panels": [
+            {
+              "blueprint_panel_id": "630574c3-c246-44b8-835e-37f4c4acbfe4",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "3d76c2bf-a529-4d64-9c60-528eb24d5840",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "1fd7aea8-0edc-4ffb-9b87-611dbf87bce6",
+          "panels": [
+            {
+              "blueprint_panel_id": "3a9c1acc-d1b1-4b63-8292-1a7a24d48625",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>Must be Perfect Summoned by expelling components from the stage or your HZ.</b>\nIf this card is destroyed and sent to the HZ: You can shuffle this card into your EX Deck; Heart Summon 3 \"Kedama\" from your HZ or OZ\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "c497a078-0018-44ca-acad-44a58e75d248",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>\"Kedama\"+ \"Kedama\"+ \"Kedama\"</i>"
+              }
+            },
+            {
+              "blueprint_panel_id": "880528e7-574c-45f5-baa3-11216e1aa95c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Breeze ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "59a829d3-e713-4b93-8a14-3ba2d3fc11c1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "8fd9e3da-ff3d-4008-942b-e3009040807a",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1000"
+              }
+            },
+            {
+              "blueprint_panel_id": "32b8897a-9e2e-4178-8bd1-81eb7c41f055",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Kedama King.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "c163cc06-6e67-4adc-91c0-41a985ff8ea0",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Cross 10"
+              }
+            },
+            {
+              "blueprint_panel_id": "0a176c40-b910-4308-91d7-ba87b50e7537",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Kedama King"
+              }
+            },
+            {
+              "blueprint_panel_id": "6095c6bb-8d41-4f34-b4c4-323a9cefe299",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Wind"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "a54cab84-1bc3-4dcd-92f2-4def527ea780",
+          "panels": [
+            {
+              "blueprint_panel_id": "630574c3-c246-44b8-835e-37f4c4acbfe4",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "88d59ad6-8d5a-4918-bdce-2e768528f847",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "1fd7aea8-0edc-4ffb-9b87-611dbf87bce6",
+          "panels": [
+            {
+              "blueprint_panel_id": "3a9c1acc-d1b1-4b63-8292-1a7a24d48625",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use each effect of \"Hakurei Fangirl\" once per turn.</b>\n① If this card is summoned: You can add a \"Hakurei Amulet\" from your Deck or HZ to your hand\n② If this card is sent to the HZ by an opponent's card: You can expel this card; Heart Summon 1 \"Hakurei\" Prayer doll from your deck or HZ then inflict 1000 damage to that opponent\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "c497a078-0018-44ca-acad-44a58e75d248",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>2 dolls with different names</i>"
+              }
+            },
+            {
+              "blueprint_panel_id": "880528e7-574c-45f5-baa3-11216e1aa95c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Hex ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "59a829d3-e713-4b93-8a14-3ba2d3fc11c1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "750"
+              }
+            },
+            {
+              "blueprint_panel_id": "8fd9e3da-ff3d-4008-942b-e3009040807a",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "750"
+              }
+            },
+            {
+              "blueprint_panel_id": "32b8897a-9e2e-4178-8bd1-81eb7c41f055",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Hakurei Fangirl 2.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "c163cc06-6e67-4adc-91c0-41a985ff8ea0",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Karma 2"
+              }
+            },
+            {
+              "blueprint_panel_id": "0a176c40-b910-4308-91d7-ba87b50e7537",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Hakurei Fangirl"
+              }
+            },
+            {
+              "blueprint_panel_id": "6095c6bb-8d41-4f34-b4c4-323a9cefe299",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Light"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "a54cab84-1bc3-4dcd-92f2-4def527ea780",
+          "panels": [
+            {
+              "blueprint_panel_id": "630574c3-c246-44b8-835e-37f4c4acbfe4",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "2177153d-df8a-4876-9f99-d307e8cea9e7",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "1fd7aea8-0edc-4ffb-9b87-611dbf87bce6",
+          "panels": [
+            {
+              "blueprint_panel_id": "3a9c1acc-d1b1-4b63-8292-1a7a24d48625",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": " <b>You cannot Spirit Summon dolls the turn you use the effect of \"Curious Salesman\".</b>\nIf this doll is flipped: All players discard as many cards as possible from their hands then each player draws 5 cards\n<b>[Hidden]</b>"
+              }
+            },
+            {
+              "blueprint_panel_id": "c497a078-0018-44ca-acad-44a58e75d248",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>2 Level 4 dolls</i>"
+              }
+            },
+            {
+              "blueprint_panel_id": "880528e7-574c-45f5-baa3-11216e1aa95c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Sin ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "59a829d3-e713-4b93-8a14-3ba2d3fc11c1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "700"
+              }
+            },
+            {
+              "blueprint_panel_id": "8fd9e3da-ff3d-4008-942b-e3009040807a",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "600"
+              }
+            },
+            {
+              "blueprint_panel_id": "32b8897a-9e2e-4178-8bd1-81eb7c41f055",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Curious Salesman2.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "c163cc06-6e67-4adc-91c0-41a985ff8ea0",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Mystic 4x2"
+              }
+            },
+            {
+              "blueprint_panel_id": "0a176c40-b910-4308-91d7-ba87b50e7537",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Curious Salesman"
+              }
+            },
+            {
+              "blueprint_panel_id": "6095c6bb-8d41-4f34-b4c4-323a9cefe299",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Earth"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "a54cab84-1bc3-4dcd-92f2-4def527ea780",
+          "panels": [
+            {
+              "blueprint_panel_id": "630574c3-c246-44b8-835e-37f4c4acbfe4",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "bde7b458-8345-4ee0-a2a2-06683463d87f",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "1fd7aea8-0edc-4ffb-9b87-611dbf87bce6",
+          "panels": [
+            {
+              "blueprint_panel_id": "3a9c1acc-d1b1-4b63-8292-1a7a24d48625",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "① Once per turn during the main phase (<i>Bullet</i>): You can target another face-up card on the stage; Set it\n② If this doll is destroyed and sent to the HZ: You can Heart Summon this doll but expel it when it leaves the stage\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "c497a078-0018-44ca-acad-44a58e75d248",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>2 Level 4 dolls including a Mystic Doll</i>"
+              }
+            },
+            {
+              "blueprint_panel_id": "880528e7-574c-45f5-baa3-11216e1aa95c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Wing ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "59a829d3-e713-4b93-8a14-3ba2d3fc11c1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2500"
+              }
+            },
+            {
+              "blueprint_panel_id": "8fd9e3da-ff3d-4008-942b-e3009040807a",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "0"
+              }
+            },
+            {
+              "blueprint_panel_id": "32b8897a-9e2e-4178-8bd1-81eb7c41f055",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Bookie Toki.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "c163cc06-6e67-4adc-91c0-41a985ff8ea0",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Mystic 4x2"
+              }
+            },
+            {
+              "blueprint_panel_id": "0a176c40-b910-4308-91d7-ba87b50e7537",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Bookie Toki"
+              }
+            },
+            {
+              "blueprint_panel_id": "6095c6bb-8d41-4f34-b4c4-323a9cefe299",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Wind"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "a54cab84-1bc3-4dcd-92f2-4def527ea780",
+          "panels": [
+            {
+              "blueprint_panel_id": "630574c3-c246-44b8-835e-37f4c4acbfe4",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "4958efeb-31d4-4d82-b69b-6bebbba5305b",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "1fd7aea8-0edc-4ffb-9b87-611dbf87bce6",
+          "panels": [
+            {
+              "blueprint_panel_id": "3a9c1acc-d1b1-4b63-8292-1a7a24d48625",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Once per turn during the Main or Battle phase (<i>Bullet</i>): You can target a set card; Reveal it, also, after that apply 1 of the following effects—\n● If you revealed a doll you can flip it face-up\n● Drag that card to a surrounding zone\n● Destroy that curio\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "c497a078-0018-44ca-acad-44a58e75d248",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>2 Level 4 dolls</i>"
+              }
+            },
+            {
+              "blueprint_panel_id": "880528e7-574c-45f5-baa3-11216e1aa95c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Gear ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "59a829d3-e713-4b93-8a14-3ba2d3fc11c1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "8fd9e3da-ff3d-4008-942b-e3009040807a",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1950"
+              }
+            },
+            {
+              "blueprint_panel_id": "32b8897a-9e2e-4178-8bd1-81eb7c41f055",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Wonder Dog.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "c163cc06-6e67-4adc-91c0-41a985ff8ea0",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Stellar 4x2"
+              }
+            },
+            {
+              "blueprint_panel_id": "0a176c40-b910-4308-91d7-ba87b50e7537",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Wonder Dog"
+              }
+            },
+            {
+              "blueprint_panel_id": "6095c6bb-8d41-4f34-b4c4-323a9cefe299",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Metal"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "a54cab84-1bc3-4dcd-92f2-4def527ea780",
+          "panels": [
+            {
+              "blueprint_panel_id": "630574c3-c246-44b8-835e-37f4c4acbfe4",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "aebe9596-a19c-4656-bf19-37ec71b143d4",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "1fd7aea8-0edc-4ffb-9b87-611dbf87bce6",
+          "panels": [
+            {
+              "blueprint_panel_id": "3a9c1acc-d1b1-4b63-8292-1a7a24d48625",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use each effect of \"Unidentified Formless One\" once per turn.</b>\n① When this card is EX Summoned: You can add a \"Cross\" card from your Deck or HZ to your hand. \n<b>You cannot EX Summon dolls, except Cross dolls for the rest of this turn</b>\n② During the Main Phase (<i>Bullet</i>): You can reveal a card from your Deck or EX Deck then target a card onstage; Change the targeted card's name to the name of the revealed card\n<b>[Invader]</b>"
+              }
+            },
+            {
+              "blueprint_panel_id": "c497a078-0018-44ca-acad-44a58e75d248",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>\"U.F.O.\" + 1 Curio</i>"
+              }
+            },
+            {
+              "blueprint_panel_id": "880528e7-574c-45f5-baa3-11216e1aa95c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Beast/Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "59a829d3-e713-4b93-8a14-3ba2d3fc11c1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2400"
+              }
+            },
+            {
+              "blueprint_panel_id": "8fd9e3da-ff3d-4008-942b-e3009040807a",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "600"
+              }
+            },
+            {
+              "blueprint_panel_id": "32b8897a-9e2e-4178-8bd1-81eb7c41f055",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Unidentified Formless One.png",
+                "offset": "0.001773408, -0.04619725"
+              }
+            },
+            {
+              "blueprint_panel_id": "c163cc06-6e67-4adc-91c0-41a985ff8ea0",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Cross 8"
+              }
+            },
+            {
+              "blueprint_panel_id": "0a176c40-b910-4308-91d7-ba87b50e7537",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Unidentified Formless One"
+              }
+            },
+            {
+              "blueprint_panel_id": "6095c6bb-8d41-4f34-b4c4-323a9cefe299",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Dark"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "a54cab84-1bc3-4dcd-92f2-4def527ea780",
+          "panels": [
+            {
+              "blueprint_panel_id": "630574c3-c246-44b8-835e-37f4c4acbfe4",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "0b416982-f8aa-48db-b568-0e7470ed21be",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "1fd7aea8-0edc-4ffb-9b87-611dbf87bce6",
+          "panels": [
+            {
+              "blueprint_panel_id": "3a9c1acc-d1b1-4b63-8292-1a7a24d48625",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>Must first be Perfect Summoned by expelling components with different names from your hand, stage, or HZ. \nYou can only summon \"Titaniam Ally\" once per turn. You can only use each effect of \"Titaniam Ally\" once per turn.</b>\n① If you were to activate a \"Titaniam\" or \"Obsideron\" trick from your hand, you can activate it for 0 Spirit instead of its original cost\n② If this card is summoned: You can add a \"Titaniam\" or \"Obsideron\" curio from your Deck to your hand"
+              }
+            },
+            {
+              "blueprint_panel_id": "c497a078-0018-44ca-acad-44a58e75d248",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>3 Gear Dolls with 900 GRD</i>"
+              }
+            },
+            {
+              "blueprint_panel_id": "880528e7-574c-45f5-baa3-11216e1aa95c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Gear ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "59a829d3-e713-4b93-8a14-3ba2d3fc11c1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2700"
+              }
+            },
+            {
+              "blueprint_panel_id": "8fd9e3da-ff3d-4008-942b-e3009040807a",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "32b8897a-9e2e-4178-8bd1-81eb7c41f055",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Titaniam Ally (Colorized).png",
+                "zoom": 1.0
+              }
+            },
+            {
+              "blueprint_panel_id": "c163cc06-6e67-4adc-91c0-41a985ff8ea0",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Cross 9"
+              }
+            },
+            {
+              "blueprint_panel_id": "0a176c40-b910-4308-91d7-ba87b50e7537",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Titaniam Ally"
+              }
+            },
+            {
+              "blueprint_panel_id": "6095c6bb-8d41-4f34-b4c4-323a9cefe299",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Metal"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "a54cab84-1bc3-4dcd-92f2-4def527ea780",
+          "panels": [
+            {
+              "blueprint_panel_id": "630574c3-c246-44b8-835e-37f4c4acbfe4",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "d5547d12-0c55-468e-8f35-8bfacb38aa1b",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "1fd7aea8-0edc-4ffb-9b87-611dbf87bce6",
+          "panels": [
+            {
+              "blueprint_panel_id": "3a9c1acc-d1b1-4b63-8292-1a7a24d48625",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only summon \"Obsideron Judge\" once per turn. You can only use each effect of \"Obsideron Judge\" once per turn</b>\n① If this card is EX Summoned: You can add a \"Titaniam\" or \"Obsideron\" curio from your HZ to your hand\n② During your Battle Phase: You can expel 2 Gear dolls with 900 GRD from the stage, your hand or your HZ; Heart Summon a Gear doll from your HZ\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "c497a078-0018-44ca-acad-44a58e75d248",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>3 Gear Dolls with 900 GRD</i>"
+              }
+            },
+            {
+              "blueprint_panel_id": "880528e7-574c-45f5-baa3-11216e1aa95c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Gear ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "59a829d3-e713-4b93-8a14-3ba2d3fc11c1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2700"
+              }
+            },
+            {
+              "blueprint_panel_id": "8fd9e3da-ff3d-4008-942b-e3009040807a",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "c163cc06-6e67-4adc-91c0-41a985ff8ea0",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Cross 9"
+              }
+            },
+            {
+              "blueprint_panel_id": "0a176c40-b910-4308-91d7-ba87b50e7537",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Obsideron Judge"
+              }
+            },
+            {
+              "blueprint_panel_id": "6095c6bb-8d41-4f34-b4c4-323a9cefe299",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Metal"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "f229523a-726a-4c3a-90be-c06f6f43ebff",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "1fd7aea8-0edc-4ffb-9b87-611dbf87bce6",
+          "panels": [
+            {
+              "blueprint_panel_id": "3a9c1acc-d1b1-4b63-8292-1a7a24d48625",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use each effect of\n\"Unconnected Marketeer\" once per turn.</b>\n① During an opponent's Main Phase (<i>Bullet</i>): You can target a player; Exchange control of this doll and one doll the targeted player controls that you do not own\n② If this card is sent to the HZ: You can draw 1 card"
+              }
+            },
+            {
+              "blueprint_panel_id": "c497a078-0018-44ca-acad-44a58e75d248",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>2+ Level 7 dolls</i>"
+              }
+            },
+            {
+              "blueprint_panel_id": "880528e7-574c-45f5-baa3-11216e1aa95c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Prayer ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "59a829d3-e713-4b93-8a14-3ba2d3fc11c1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "8fd9e3da-ff3d-4008-942b-e3009040807a",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1800"
+              }
+            },
+            {
+              "blueprint_panel_id": "32b8897a-9e2e-4178-8bd1-81eb7c41f055",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Unconnected Marketeer.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "c163cc06-6e67-4adc-91c0-41a985ff8ea0",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Mystic 7x3"
+              }
+            },
+            {
+              "blueprint_panel_id": "0a176c40-b910-4308-91d7-ba87b50e7537",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Unconnected Marketeer"
+              }
+            },
+            {
+              "blueprint_panel_id": "6095c6bb-8d41-4f34-b4c4-323a9cefe299",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Light"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "a54cab84-1bc3-4dcd-92f2-4def527ea780",
+          "panels": [
+            {
+              "blueprint_panel_id": "630574c3-c246-44b8-835e-37f4c4acbfe4",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "c2160f0b-a868-4d9e-a386-2826fa4bebeb",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "1fd7aea8-0edc-4ffb-9b87-611dbf87bce6",
+          "panels": [
+            {
+              "blueprint_panel_id": "3a9c1acc-d1b1-4b63-8292-1a7a24d48625",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the ① effect of \"River Reaper\" once per turn.</b>\n① If this card is EX Summoned: You can send a doll from the stage to the HZ\n② If this card attacks, it is changed to GRD stance at the end of the Battle Phase\n③ If this doll battles an opposing doll and is not destroyed: You can send that opposing doll to the HZ"
+              }
+            },
+            {
+              "blueprint_panel_id": "c497a078-0018-44ca-acad-44a58e75d248",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>2+ dolls</i>"
+              }
+            },
+            {
+              "blueprint_panel_id": "880528e7-574c-45f5-baa3-11216e1aa95c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Nether ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "59a829d3-e713-4b93-8a14-3ba2d3fc11c1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2100"
+              }
+            },
+            {
+              "blueprint_panel_id": "8fd9e3da-ff3d-4008-942b-e3009040807a",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "400"
+              }
+            },
+            {
+              "blueprint_panel_id": "32b8897a-9e2e-4178-8bd1-81eb7c41f055",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/River Reaper.png",
+                "fit_mode": "stretch"
+              }
+            },
+            {
+              "blueprint_panel_id": "c163cc06-6e67-4adc-91c0-41a985ff8ea0",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Karma 3"
+              }
+            },
+            {
+              "blueprint_panel_id": "0a176c40-b910-4308-91d7-ba87b50e7537",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "River Reaper"
+              }
+            },
+            {
+              "blueprint_panel_id": "6095c6bb-8d41-4f34-b4c4-323a9cefe299",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Water"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "a54cab84-1bc3-4dcd-92f2-4def527ea780",
+          "panels": [
+            {
+              "blueprint_panel_id": "630574c3-c246-44b8-835e-37f4c4acbfe4",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Syn</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "53748edf-ba3c-435d-ad9b-504df8bb97cb",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "1fd7aea8-0edc-4ffb-9b87-611dbf87bce6",
+          "panels": [
+            {
+              "blueprint_panel_id": "3a9c1acc-d1b1-4b63-8292-1a7a24d48625",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use each effect of \"Kedama Queen\" once per turn.</b>\n① During your Main Phase: You can destroy this doll and all cards surrounding it\n② During an opponent's Battle Phase (<i>Bullet</i>): You can shuffle this card from your HZ into the Deck; then Heart Summon a \"Kedama King\" from your EX Deck\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "c497a078-0018-44ca-acad-44a58e75d248",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>\"Kedama\" + \"Kedama\" + \"Kedama\"</i>"
+              }
+            },
+            {
+              "blueprint_panel_id": "880528e7-574c-45f5-baa3-11216e1aa95c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Breeze ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "59a829d3-e713-4b93-8a14-3ba2d3fc11c1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "8fd9e3da-ff3d-4008-942b-e3009040807a",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1000"
+              }
+            },
+            {
+              "blueprint_panel_id": "c163cc06-6e67-4adc-91c0-41a985ff8ea0",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Mystic 1x3"
+              }
+            },
+            {
+              "blueprint_panel_id": "0a176c40-b910-4308-91d7-ba87b50e7537",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Kedama Queen"
+              }
+            },
+            {
+              "blueprint_panel_id": "6095c6bb-8d41-4f34-b4c4-323a9cefe299",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Wind"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "f39a61e8-9973-4d6b-9197-47a7bb2e9a9d",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "1fd7aea8-0edc-4ffb-9b87-611dbf87bce6",
+          "panels": [
+            {
+              "blueprint_panel_id": "3a9c1acc-d1b1-4b63-8292-1a7a24d48625",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "If this card is on the Border, allied cards in this cards row gain [<i>Piercing</i>]"
+              }
+            },
+            {
+              "blueprint_panel_id": "c497a078-0018-44ca-acad-44a58e75d248",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>2 dolls including an EX Doll</i>"
+              }
+            },
+            {
+              "blueprint_panel_id": "880528e7-574c-45f5-baa3-11216e1aa95c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Sin ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "59a829d3-e713-4b93-8a14-3ba2d3fc11c1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "8fd9e3da-ff3d-4008-942b-e3009040807a",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2000"
+              }
+            },
+            {
+              "blueprint_panel_id": "32b8897a-9e2e-4178-8bd1-81eb7c41f055",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Yuugi tackle.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "c163cc06-6e67-4adc-91c0-41a985ff8ea0",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Karma 2"
+              }
+            },
+            {
+              "blueprint_panel_id": "0a176c40-b910-4308-91d7-ba87b50e7537",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Red Oni Rusher"
+              }
+            },
+            {
+              "blueprint_panel_id": "6095c6bb-8d41-4f34-b4c4-323a9cefe299",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Earth"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "a54cab84-1bc3-4dcd-92f2-4def527ea780",
+          "panels": [
+            {
+              "blueprint_panel_id": "630574c3-c246-44b8-835e-37f4c4acbfe4",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

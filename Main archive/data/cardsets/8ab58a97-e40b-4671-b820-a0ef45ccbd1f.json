@@ -1,0 +1,153 @@
+{
+  "version": 2.12,
+  "cardset_id": "8ab58a97-e40b-4671-b820-a0ef45ccbd1f",
+  "name": "Dragon Star Passive",
+  "blueprint_id": "d5b5430e-bea0-4d14-8b00-188c052965d2",
+  "hint_order_index": 29,
+  "cards": [
+    {
+      "card_id": "6ff91b0d-0875-4a52-b00e-b99c92381010",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "43805468-f8a6-48ba-b64a-2db64263771a",
+          "panels": [
+            {
+              "blueprint_panel_id": "19b57499-70f7-462e-b0d0-1b835bddf5c6",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only control 1 \"Dragon Star Gate\".</b>\n1)Once per turn, at the start of your battle phase:\nYou can discard a card; Add a \"Dragon Star\" doll from your deck to your hand\n2)If you control a \"Dragon Star\" doll, opposing dolls surrounding this card cannot graze in response to your Battle Tricks"
+              }
+            },
+            {
+              "blueprint_panel_id": "cdccbcef-6258-42e8-b5c2-bd7c5a0c857b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Border/Passive/Skill"
+              }
+            },
+            {
+              "blueprint_panel_id": "e8f726c9-2f62-47ee-a602-b31dbafabfde",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2000"
+              }
+            },
+            {
+              "blueprint_panel_id": "079f903b-2be5-4ab1-a279-ebc05289f121",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Dragon Star Gate.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "b1b07532-0110-49ca-a9f4-17e07fae5082",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Dragon Star Gate"
+              }
+            },
+            {
+              "blueprint_panel_id": "487faada-80ca-42d4-9152-4b4ace22b69d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Earth"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "5ec7a0a7-8e50-44d0-a68d-36565cb2d78e",
+          "panels": [
+            {
+              "blueprint_panel_id": "43b63e12-9644-46a2-af65-4c8f694366c4",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke (Placeholder)</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "a29bf662-a6b1-400c-a8e5-d9bfa21623af",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "43805468-f8a6-48ba-b64a-2db64263771a",
+          "panels": [
+            {
+              "blueprint_panel_id": "19b57499-70f7-462e-b0d0-1b835bddf5c6",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only control 1 \"Dragon Star Gate\".</b>\n1)Once per turn, at the start of your battle phase:\nYou can discard a card; Add a \"Dragon Star\" doll from your deck to your hand\n2)If you control a \"Dragon Star\" doll, opposing dolls surrounding this card cannot graze in response to your Battle Tricks"
+              }
+            },
+            {
+              "blueprint_panel_id": "cdccbcef-6258-42e8-b5c2-bd7c5a0c857b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Border/Passive/Skill"
+              }
+            },
+            {
+              "blueprint_panel_id": "e8f726c9-2f62-47ee-a602-b31dbafabfde",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2000"
+              }
+            },
+            {
+              "blueprint_panel_id": "079f903b-2be5-4ab1-a279-ebc05289f121",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Dragonstar Gate Funatic.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "b1b07532-0110-49ca-a9f4-17e07fae5082",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Dragon Star Gate"
+              }
+            },
+            {
+              "blueprint_panel_id": "487faada-80ca-42d4-9152-4b4ace22b69d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Earth"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "5ec7a0a7-8e50-44d0-a68d-36565cb2d78e",
+          "panels": [
+            {
+              "blueprint_panel_id": "43b63e12-9644-46a2-af65-4c8f694366c4",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Funatic</i>"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

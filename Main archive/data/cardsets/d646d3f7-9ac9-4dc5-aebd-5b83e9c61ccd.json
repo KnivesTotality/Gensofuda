@@ -1,0 +1,383 @@
+{
+  "version": 2.12,
+  "cardset_id": "d646d3f7-9ac9-4dc5-aebd-5b83e9c61ccd",
+  "name": "Scarlet Devil EX",
+  "blueprint_id": "b583a74c-a528-4317-b05c-5895bd956276",
+  "hint_order_index": 38,
+  "cards": [
+    {
+      "card_id": "7f557d10-bff1-44be-8cab-600ad399331d",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "1fd7aea8-0edc-4ffb-9b87-611dbf87bce6",
+          "panels": [
+            {
+              "blueprint_panel_id": "3a9c1acc-d1b1-4b63-8292-1a7a24d48625",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1)This card's name becomes \"Dragon Star Gatekeeper\" and is treated as a Simple doll while on the stage or in the HZ\n2)If a \"Scarlet Devil\" card would leave the stage, you can tribute this card instead"
+              }
+            },
+            {
+              "blueprint_panel_id": "c497a078-0018-44ca-acad-44a58e75d248",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1 \"Dragon Star\" doll + 1 \"Scarlet Devil\" card"
+              }
+            },
+            {
+              "blueprint_panel_id": "880528e7-574c-45f5-baa3-11216e1aa95c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Fighter/Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "59a829d3-e713-4b93-8a14-3ba2d3fc11c1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "8fd9e3da-ff3d-4008-942b-e3009040807a",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2500"
+              }
+            },
+            {
+              "blueprint_panel_id": "32b8897a-9e2e-4178-8bd1-81eb7c41f055",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/SCarlet Devil's Guard.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "c163cc06-6e67-4adc-91c0-41a985ff8ea0",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Cross 4"
+              }
+            },
+            {
+              "blueprint_panel_id": "0a176c40-b910-4308-91d7-ba87b50e7537",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Scarlet Devil's Guard"
+              }
+            },
+            {
+              "blueprint_panel_id": "6095c6bb-8d41-4f34-b4c4-323a9cefe299",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Dark"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "a54cab84-1bc3-4dcd-92f2-4def527ea780",
+          "panels": [
+            {
+              "blueprint_panel_id": "630574c3-c246-44b8-835e-37f4c4acbfe4",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Artichoke"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "b9e51155-3fd7-499a-a03a-387d1c6b4ba8",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "1fd7aea8-0edc-4ffb-9b87-611dbf87bce6",
+          "panels": [
+            {
+              "blueprint_panel_id": "c497a078-0018-44ca-acad-44a58e75d248",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "\"The Unmoving Library\" + 1 \"Scarlet Devil\" card"
+              }
+            },
+            {
+              "blueprint_panel_id": "880528e7-574c-45f5-baa3-11216e1aa95c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Hex/Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "0a176c40-b910-4308-91d7-ba87b50e7537",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Scarlet Devil's Alchemist"
+              }
+            },
+            {
+              "blueprint_panel_id": "6095c6bb-8d41-4f34-b4c4-323a9cefe299",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Dark"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "c5faa82f-d33d-4a68-a0ff-910cc0d214cc",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "1fd7aea8-0edc-4ffb-9b87-611dbf87bce6",
+          "panels": [
+            {
+              "blueprint_panel_id": "3a9c1acc-d1b1-4b63-8292-1a7a24d48625",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use each effect of \"Scarlet Devil's Dog\" once per turn.</b>\n1)During the main or battle phase(Bullet):\nYou can target a card onstage; Suspend it\n2)If this card is destroyed and sent to the HZ: You can add a \"Stopwatch\" from your deck or HZ to your hand"
+              }
+            },
+            {
+              "blueprint_panel_id": "c497a078-0018-44ca-acad-44a58e75d248",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1 \"+Elegant\" doll + 1 \"Scarlet Devil\" card"
+              }
+            },
+            {
+              "blueprint_panel_id": "880528e7-574c-45f5-baa3-11216e1aa95c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Hex/Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "59a829d3-e713-4b93-8a14-3ba2d3fc11c1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2100"
+              }
+            },
+            {
+              "blueprint_panel_id": "8fd9e3da-ff3d-4008-942b-e3009040807a",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1600"
+              }
+            },
+            {
+              "blueprint_panel_id": "32b8897a-9e2e-4178-8bd1-81eb7c41f055",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Scarlet Devil's Dog.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "c163cc06-6e67-4adc-91c0-41a985ff8ea0",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Cross 8"
+              }
+            },
+            {
+              "blueprint_panel_id": "0a176c40-b910-4308-91d7-ba87b50e7537",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Scarlet Devil's Dog"
+              }
+            },
+            {
+              "blueprint_panel_id": "6095c6bb-8d41-4f34-b4c4-323a9cefe299",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Dark"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "a54cab84-1bc3-4dcd-92f2-4def527ea780",
+          "panels": [
+            {
+              "blueprint_panel_id": "630574c3-c246-44b8-835e-37f4c4acbfe4",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Artichoke"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "b8cd55b5-de3c-46fb-9bbc-d30e2e0b41b5",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "1fd7aea8-0edc-4ffb-9b87-611dbf87bce6",
+          "panels": [
+            {
+              "blueprint_panel_id": "c497a078-0018-44ca-acad-44a58e75d248",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Flan + 1 \"Scarlet Devil\" card"
+              }
+            },
+            {
+              "blueprint_panel_id": "880528e7-574c-45f5-baa3-11216e1aa95c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Sin/Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "c163cc06-6e67-4adc-91c0-41a985ff8ea0",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "12"
+              }
+            },
+            {
+              "blueprint_panel_id": "6095c6bb-8d41-4f34-b4c4-323a9cefe299",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Dark"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "9b58ff27-5b0e-415d-8e0e-6b37aa561947",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "1fd7aea8-0edc-4ffb-9b87-611dbf87bce6",
+          "panels": [
+            {
+              "blueprint_panel_id": "3a9c1acc-d1b1-4b63-8292-1a7a24d48625",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the 1) effect of\n\"Embodiment of Scarlet Devil\" once per turn.</b>\n1)When this card is EX summoned: You can Scry 6 and add a card to your hand\n2)If you scry: You can target an opposing card; Destroy it. <b>This effect cannot be negated.</b>"
+              }
+            },
+            {
+              "blueprint_panel_id": "c497a078-0018-44ca-acad-44a58e75d248",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3 \"Scarlet Devil\" Cards"
+              }
+            },
+            {
+              "blueprint_panel_id": "880528e7-574c-45f5-baa3-11216e1aa95c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Sin/Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "59a829d3-e713-4b93-8a14-3ba2d3fc11c1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "8fd9e3da-ff3d-4008-942b-e3009040807a",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "32b8897a-9e2e-4178-8bd1-81eb7c41f055",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Embodiment of Scarlet Devil.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "c163cc06-6e67-4adc-91c0-41a985ff8ea0",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Cross 12"
+              }
+            },
+            {
+              "blueprint_panel_id": "0a176c40-b910-4308-91d7-ba87b50e7537",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Embodiment of Scarlet Devil"
+              }
+            },
+            {
+              "blueprint_panel_id": "6095c6bb-8d41-4f34-b4c4-323a9cefe299",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Dark"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "a54cab84-1bc3-4dcd-92f2-4def527ea780",
+          "panels": [
+            {
+              "blueprint_panel_id": "630574c3-c246-44b8-835e-37f4c4acbfe4",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Tori"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

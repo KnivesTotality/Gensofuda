@@ -1,0 +1,156 @@
+{
+  "version": 2.12,
+  "cardset_id": "c3b616c6-8e41-483e-a28a-b6acaf702b7c",
+  "name": "Senkai Soul Curio",
+  "blueprint_id": "73751641-b053-40a6-b092-627013e3ebb0",
+  "hint_order_index": 68,
+  "cards": [
+    {
+      "card_id": "7eceea90-e884-4a4d-8e97-01bdbc17b987",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "c7a6f685-36e2-4b80-bc42-346edfa0e31b",
+          "panels": [
+            {
+              "blueprint_panel_id": "c91167a0-b98a-4316-a94a-f8d9bd9c041e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Discard 1 cards; Add 1 \"Senkai Soul\" doll from your deck to your hand"
+              }
+            },
+            {
+              "blueprint_panel_id": "136cde28-d6bc-43f0-b87b-b674fe56d025",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Ability/Skill"
+              }
+            },
+            {
+              "blueprint_panel_id": "37df99b0-e27f-4d7a-a733-384c38907c1d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Senkai Soul Gem"
+              }
+            },
+            {
+              "blueprint_panel_id": "a0ebe047-9efa-4bb2-a6e0-a127b5b124e1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Skill"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "876426a7-1fdb-4c77-a1fa-0e0dd3525586",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "49e4e5b9-1ea3-4dc9-b9bb-e39a770c8496",
+          "panels": [
+            {
+              "blueprint_panel_id": "df78c1c0-4feb-4754-8181-b70eabfcecde",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "tint": "#DE8084FF"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "03f69032-4838-452f-a8ba-08d33d8e09c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "d97079f4-615e-49a9-ade2-ffc634786ec3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "tint": "#DEA2A6FF"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "c7a6f685-36e2-4b80-bc42-346edfa0e31b",
+          "panels": [
+            {
+              "blueprint_panel_id": "c91167a0-b98a-4316-a94a-f8d9bd9c041e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Switch"
+              }
+            },
+            {
+              "blueprint_panel_id": "136cde28-d6bc-43f0-b87b-b674fe56d025",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Type/Trick"
+              }
+            },
+            {
+              "blueprint_panel_id": "37df99b0-e27f-4d7a-a733-384c38907c1d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Senkai Soul Maneuvers"
+              }
+            },
+            {
+              "blueprint_panel_id": "a0ebe047-9efa-4bb2-a6e0-a127b5b124e1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Wind"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "dd18ec75-2a6b-49c9-9510-69025c79ad7d",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "c7a6f685-36e2-4b80-bc42-346edfa0e31b",
+          "panels": [
+            {
+              "blueprint_panel_id": "c91167a0-b98a-4316-a94a-f8d9bd9c041e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Rare Candy"
+              }
+            },
+            {
+              "blueprint_panel_id": "37df99b0-e27f-4d7a-a733-384c38907c1d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Senkai Soul Dew"
+              }
+            },
+            {
+              "blueprint_panel_id": "a0ebe047-9efa-4bb2-a6e0-a127b5b124e1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Light"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

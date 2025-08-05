@@ -1,0 +1,386 @@
+{
+  "version": 2.12,
+  "cardset_id": "fac6f4ba-9de3-4669-bab6-bd2134d74953",
+  "name": "Hartline dolls",
+  "blueprint_id": "22bf5437-b72c-4737-880b-d32fdc39f90f",
+  "hint_order_index": 58,
+  "cards": [
+    {
+      "card_id": "3deb2504-09a0-464e-85e3-08999fbdb198",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>[Yin]\nYou can only use the effect of \"Hartline Hattena\" once per turn</b>\n1)When an opponent activates a doll effect while you control no cards in the danger zone(Bullet):You can expell both this card from your hand and a \"Hartline ID\" from your hand, deck, stage or HZ; Negate that activation and if you do, set the negated card in its owner's safe zone"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Hypno/Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "500"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1400"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Hartline Hattena(Thumb).png",
+                "offset": "0, -0.04947063"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "-2"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Hartline Hattenna"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Dark"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "e631fd69-ac7d-4c12-b78a-f46a600833ac",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>[Yin]\nYou can only use the effect of \"Hartline Hand Speaker\" once per turn</b>\n1)When an opponent activates a curio card/effect while you control no cards in the danger zone(Bullet):You can expell both this card from your hand and a \"Hartline ID\" from your hand, deck, stage or HZ; Negate that activation and if you do, set the negated card in its owner's safe zone"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Hypno/Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "500"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1400"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Hartline Hand Speaker(Thumb).png"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "-2"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Hartline Hand Speaker"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Dark"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "1707e879-2981-4c46-b10f-38d3021acc17",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>[Yin]\nYou can only use the effect of\n\"Hartline Boot Mic\" once per turn\n</b>1)If this card is summoned:You can heart summon a \"Hartline\" doll from your hand or OZ then you can EX summon a \"Hartline\" doll using this doll and the summoned doll as components"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Hypno/Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "500"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1400"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Hartline Boot Mic(Thumb).png"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "-2"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Hartline Boot Mic"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Dark"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "ed1e6251-3a70-4977-bca7-a858d2527d31",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use each effect of \"Hartline Scam Likely\" \nonce per turn</b>\n1)This doll's name becomes \"Hartline ID\" onstage or in the OZ\n2)If you control no cards in your danger zone(Bullet):You can heart summon this card from your hand, but while it is face-up onstage you cannot summon dolls except Hypno dolls\n3)If this card is expelled: You can add a \"Hartline\" card from your deck to your hand"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Hypno/Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "700"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1000"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Hartline Scam Likely(Thumb).png"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "-7"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Hartline Scam Likely"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Dark"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "0cdea420-dd32-48e4-9074-80e619a116ab",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "\"The spirit of a phone that has chosen to be wireless. Someone is calling her... who could it be?\""
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Hypno/Simple/Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "700"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1000"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Hartline ID(Thumb).png",
+                "offset": "0, 0.04287454"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "-7"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Hartline ID"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Dark"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

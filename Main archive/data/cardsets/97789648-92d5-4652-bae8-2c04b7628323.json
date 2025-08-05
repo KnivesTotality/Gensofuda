@@ -1,0 +1,383 @@
+{
+  "version": 2.12,
+  "cardset_id": "97789648-92d5-4652-bae8-2c04b7628323",
+  "name": "Ordinary Curios",
+  "blueprint_id": "73751641-b053-40a6-b092-627013e3ebb0",
+  "hint_order_index": 15,
+  "cards": [
+    {
+      "card_id": "fcc4285e-afc4-43d6-802c-262bd05a7f3c",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "c7a6f685-36e2-4b80-bc42-346edfa0e31b",
+          "panels": [
+            {
+              "blueprint_panel_id": "c91167a0-b98a-4316-a94a-f8d9bd9c041e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only activate each effect of\n\"Ordinary Greeting\" once per turn</b>\n1)Target a curio on the stage; Heart summon an \"Ordinary\" doll from your deck then destroy that curio. While you control that doll you cannot perform EX summons except for Stellar summons\n\n2)If this card is destroyed and sent to the HZ:You can add an \"Ordinary\" doll from your deck to your hand"
+              }
+            },
+            {
+              "blueprint_panel_id": "136cde28-d6bc-43f0-b87b-b674fe56d025",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Ability/Skill"
+              }
+            },
+            {
+              "blueprint_panel_id": "a4f20cdc-774f-48c9-8cb6-881c82f8d746",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Ordinary Greeting2.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "37df99b0-e27f-4d7a-a733-384c38907c1d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Ordinary Greeting"
+              }
+            },
+            {
+              "blueprint_panel_id": "a0ebe047-9efa-4bb2-a6e0-a127b5b124e1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Light"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "c0a8dcf0-ce44-40dd-a904-08d8f2028a3e",
+          "panels": [
+            {
+              "blueprint_panel_id": "cd3bd888-30b9-40b2-bb51-48ae097d9181",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke (Placeholder)</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "d691bf39-668b-4faa-9303-9b7fa553f0a6",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "c7a6f685-36e2-4b80-bc42-346edfa0e31b",
+          "panels": [
+            {
+              "blueprint_panel_id": "c91167a0-b98a-4316-a94a-f8d9bd9c041e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use each effect of \n\"Ordinary Brewing\" once per turn</b>\n1)Target an opponent's doll; Set that doll. It cannot be spirit summoned/activated for the rest of this turn\n\n2)If this card is destroyed and sent to the HZ: You can set an \"Ordinary\" card from your deck then destroy it and gain 2 spirit"
+              }
+            },
+            {
+              "blueprint_panel_id": "136cde28-d6bc-43f0-b87b-b674fe56d025",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Ability/Skill"
+              }
+            },
+            {
+              "blueprint_panel_id": "a4f20cdc-774f-48c9-8cb6-881c82f8d746",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Ordinary Brewing.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "37df99b0-e27f-4d7a-a733-384c38907c1d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Ordinary Brewing"
+              }
+            },
+            {
+              "blueprint_panel_id": "a0ebe047-9efa-4bb2-a6e0-a127b5b124e1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Water"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "c0a8dcf0-ce44-40dd-a904-08d8f2028a3e",
+          "panels": [
+            {
+              "blueprint_panel_id": "cd3bd888-30b9-40b2-bb51-48ae097d9181",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke (Placeholder)</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "c701d566-44ca-4ec4-bca9-013581c266aa",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "c7a6f685-36e2-4b80-bc42-346edfa0e31b",
+          "panels": [
+            {
+              "blueprint_panel_id": "c91167a0-b98a-4316-a94a-f8d9bd9c041e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Add a level 4 or lower Hex doll from your deck to your hand"
+              }
+            },
+            {
+              "blueprint_panel_id": "136cde28-d6bc-43f0-b87b-b674fe56d025",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Ability/Skill"
+              }
+            },
+            {
+              "blueprint_panel_id": "a4f20cdc-774f-48c9-8cb6-881c82f8d746",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Ordinary Grimoire.png",
+                "offset": "0, 0.02190513"
+              }
+            },
+            {
+              "blueprint_panel_id": "37df99b0-e27f-4d7a-a733-384c38907c1d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Ordinary Grimoire"
+              }
+            },
+            {
+              "blueprint_panel_id": "a0ebe047-9efa-4bb2-a6e0-a127b5b124e1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Dark"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "c0a8dcf0-ce44-40dd-a904-08d8f2028a3e",
+          "panels": [
+            {
+              "blueprint_panel_id": "cd3bd888-30b9-40b2-bb51-48ae097d9181",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke (Placeholder)</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "f4b46720-4daa-4f0e-9f2d-42ced9bfc1da",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "49e4e5b9-1ea3-4dc9-b9bb-e39a770c8496",
+          "panels": [
+            {
+              "blueprint_panel_id": "df78c1c0-4feb-4754-8181-b70eabfcecde",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "tint": "#8080DEFF"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "03f69032-4838-452f-a8ba-08d33d8e09c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "d97079f4-615e-49a9-ade2-ffc634786ec3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "tint": "#B5B5F2FF"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "c7a6f685-36e2-4b80-bc42-346edfa0e31b",
+          "panels": [
+            {
+              "blueprint_panel_id": "c91167a0-b98a-4316-a94a-f8d9bd9c041e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only control 1 \"Ordinary Broom\"\n1)The equipped doll gains 500 Power\n2)If the equipped doll is a Hex doll, it gains [Stream]</b>\n3)If an \"Ordinary\" Hex doll(s) is summoned while this card is in the HZ:You can choose one of those dolls; Attach this card to that doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "136cde28-d6bc-43f0-b87b-b674fe56d025",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Option/Skill"
+              }
+            },
+            {
+              "blueprint_panel_id": "a4f20cdc-774f-48c9-8cb6-881c82f8d746",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Ordinary Broom.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "37df99b0-e27f-4d7a-a733-384c38907c1d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Ordinary Broom"
+              }
+            },
+            {
+              "blueprint_panel_id": "a0ebe047-9efa-4bb2-a6e0-a127b5b124e1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Light"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "c0a8dcf0-ce44-40dd-a904-08d8f2028a3e",
+          "panels": [
+            {
+              "blueprint_panel_id": "cd3bd888-30b9-40b2-bb51-48ae097d9181",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke (Placeholder)</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "32764d0c-7a4d-49fa-964d-6f153bd11d52",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "49e4e5b9-1ea3-4dc9-b9bb-e39a770c8496",
+          "panels": [
+            {
+              "blueprint_panel_id": "df78c1c0-4feb-4754-8181-b70eabfcecde",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "tint": "#8080DEFF"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "03f69032-4838-452f-a8ba-08d33d8e09c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "d97079f4-615e-49a9-ade2-ffc634786ec3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "tint": "#B5B5F2FF"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "c7a6f685-36e2-4b80-bc42-346edfa0e31b",
+          "panels": [
+            {
+              "blueprint_panel_id": "c91167a0-b98a-4316-a94a-f8d9bd9c041e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only control 1 \"Ordinary Broom\"\n1)The equipped doll gains 500 Power\n2)If the equipped doll is a Hex doll, it gains [Stream]</b>\n3)If an \"Ordinary\" Hex doll(s) is summoned while this card is in the HZ:You can choose one of those dolls; Attach this card to that doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "136cde28-d6bc-43f0-b87b-b674fe56d025",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Option/Aux"
+              }
+            },
+            {
+              "blueprint_panel_id": "a4f20cdc-774f-48c9-8cb6-881c82f8d746",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Ordinary Broom Chen and Tori.png",
+                "offset": "-0.001773408, 0.03757165"
+              }
+            },
+            {
+              "blueprint_panel_id": "37df99b0-e27f-4d7a-a733-384c38907c1d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Ordinary Broom"
+              }
+            },
+            {
+              "blueprint_panel_id": "a0ebe047-9efa-4bb2-a6e0-a127b5b124e1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Light"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "c0a8dcf0-ce44-40dd-a904-08d8f2028a3e",
+          "panels": [
+            {
+              "blueprint_panel_id": "cd3bd888-30b9-40b2-bb51-48ae097d9181",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke (Placeholder)</i>"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

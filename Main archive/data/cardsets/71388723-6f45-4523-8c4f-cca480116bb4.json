@@ -1,0 +1,407 @@
+{
+  "version": 2.12,
+  "cardset_id": "71388723-6f45-4523-8c4f-cca480116bb4",
+  "name": "Miraculous EX",
+  "blueprint_id": "b583a74c-a528-4317-b05c-5895bd956276",
+  "hint_order_index": 48,
+  "cards": [
+    {
+      "card_id": "8b6a86d9-f412-4db8-a8bd-02214d852f28",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "aade1a8c-e154-498b-9118-94ba06162d6c",
+          "panels": [
+            {
+              "blueprint_panel_id": "a7f28b5e-6d55-4894-ad57-be22801e0d12",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "zoom": 1.4
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "1fd7aea8-0edc-4ffb-9b87-611dbf87bce6",
+          "panels": [
+            {
+              "blueprint_panel_id": "3a9c1acc-d1b1-4b63-8292-1a7a24d48625",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of\n\"Miraculous Maiden\" once per turn.</b>\nDuring the Main or Battle phase (<i>Bullet</i>): Choose a direction, then choose a direction again: Push all dolls in those directions in that order\n(<i>The directions are forward, back, left and right relative to you</i>)"
+              }
+            },
+            {
+              "blueprint_panel_id": "c497a078-0018-44ca-acad-44a58e75d248",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>\"Miraculous Sprout\"</i>"
+              }
+            },
+            {
+              "blueprint_panel_id": "880528e7-574c-45f5-baa3-11216e1aa95c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Prayer ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "59a829d3-e713-4b93-8a14-3ba2d3fc11c1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2000"
+              }
+            },
+            {
+              "blueprint_panel_id": "8fd9e3da-ff3d-4008-942b-e3009040807a",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "32b8897a-9e2e-4178-8bd1-81eb7c41f055",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Miraculous Maiden.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "c163cc06-6e67-4adc-91c0-41a985ff8ea0",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Geo 8"
+              }
+            },
+            {
+              "blueprint_panel_id": "0a176c40-b910-4308-91d7-ba87b50e7537",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Miraculous Maiden"
+              }
+            },
+            {
+              "blueprint_panel_id": "6095c6bb-8d41-4f34-b4c4-323a9cefe299",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Wind"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "a54cab84-1bc3-4dcd-92f2-4def527ea780",
+          "panels": [
+            {
+              "blueprint_panel_id": "630574c3-c246-44b8-835e-37f4c4acbfe4",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "a405e10a-d802-4260-b7d8-245f42247e1f",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "1fd7aea8-0edc-4ffb-9b87-611dbf87bce6",
+          "panels": [
+            {
+              "blueprint_panel_id": "3a9c1acc-d1b1-4b63-8292-1a7a24d48625",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the ② effect of \"Miraculous Maiden Alter\" twice per turn.</b>\n① This card's name becomes \"Miraculous Maiden\" while onstage or in the HZ\n② During the Main or Battle Phase (<i>Bullet</i>): This card can dash to a surrounding zone, then push the first doll in front of this card. If the pushed doll enters the safe zone or cannot move, it becomes negated and suspended until the end of this turn"
+              }
+            },
+            {
+              "blueprint_panel_id": "c497a078-0018-44ca-acad-44a58e75d248",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>An opponent controls an EX card</i>"
+              }
+            },
+            {
+              "blueprint_panel_id": "880528e7-574c-45f5-baa3-11216e1aa95c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Prayer ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "59a829d3-e713-4b93-8a14-3ba2d3fc11c1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2000"
+              }
+            },
+            {
+              "blueprint_panel_id": "8fd9e3da-ff3d-4008-942b-e3009040807a",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "32b8897a-9e2e-4178-8bd1-81eb7c41f055",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Miraculous_Maiden_Alter.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "c163cc06-6e67-4adc-91c0-41a985ff8ea0",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Geo 8"
+              }
+            },
+            {
+              "blueprint_panel_id": "0a176c40-b910-4308-91d7-ba87b50e7537",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Miraculous Maiden Alter"
+              }
+            },
+            {
+              "blueprint_panel_id": "6095c6bb-8d41-4f34-b4c4-323a9cefe299",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Earth"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "a54cab84-1bc3-4dcd-92f2-4def527ea780",
+          "panels": [
+            {
+              "blueprint_panel_id": "630574c3-c246-44b8-835e-37f4c4acbfe4",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "04daf3a9-bdfc-48dc-ab3d-6ad4b0d46192",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "1fd7aea8-0edc-4ffb-9b87-611dbf87bce6",
+          "panels": [
+            {
+              "blueprint_panel_id": "3a9c1acc-d1b1-4b63-8292-1a7a24d48625",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use each effect of \n\"Earthly Miraculous Maiden\" once per turn.</b>\n① While this doll is onstage, grazing costs 2 more Spirit\n② During the Main or Battle Phase (<i>Bullet</i>): You can target an opposing card; Negate it and suspend it until the end of this turn"
+              }
+            },
+            {
+              "blueprint_panel_id": "c497a078-0018-44ca-acad-44a58e75d248",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>\"Miraculous Maiden\" + \"Miraculous Frog Charm</i>\""
+              }
+            },
+            {
+              "blueprint_panel_id": "880528e7-574c-45f5-baa3-11216e1aa95c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Prayer ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "59a829d3-e713-4b93-8a14-3ba2d3fc11c1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2500"
+              }
+            },
+            {
+              "blueprint_panel_id": "8fd9e3da-ff3d-4008-942b-e3009040807a",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "32b8897a-9e2e-4178-8bd1-81eb7c41f055",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Miraculous Native.png",
+                "offset": "0, -0.03079818"
+              }
+            },
+            {
+              "blueprint_panel_id": "c163cc06-6e67-4adc-91c0-41a985ff8ea0",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Geo 12"
+              }
+            },
+            {
+              "blueprint_panel_id": "0a176c40-b910-4308-91d7-ba87b50e7537",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Earthly Miraculous Maiden"
+              }
+            },
+            {
+              "blueprint_panel_id": "6095c6bb-8d41-4f34-b4c4-323a9cefe299",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Earth"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "a54cab84-1bc3-4dcd-92f2-4def527ea780",
+          "panels": [
+            {
+              "blueprint_panel_id": "630574c3-c246-44b8-835e-37f4c4acbfe4",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "e03347ba-5c54-44d7-8017-d19d0dc422b0",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "1fd7aea8-0edc-4ffb-9b87-611dbf87bce6",
+          "panels": [
+            {
+              "blueprint_panel_id": "3a9c1acc-d1b1-4b63-8292-1a7a24d48625",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use each effect of \n\"Heavenly Miraculous Maiden\" once per turn.</b>\n① Allied \"Miraculous\" Dolls gain [<i>Drift</i>] and [<i>Invader</i>]\n② During the Main or Battle Phase (Bullet): You can destroy up to 2 adjacent cards, then gain 2 Spirit for each opposing card that was destroyed"
+              }
+            },
+            {
+              "blueprint_panel_id": "c497a078-0018-44ca-acad-44a58e75d248",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>\"Miraculous Maiden\" + \"Miraculous Snake Charm\"</i>"
+              }
+            },
+            {
+              "blueprint_panel_id": "880528e7-574c-45f5-baa3-11216e1aa95c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Prayer ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "59a829d3-e713-4b93-8a14-3ba2d3fc11c1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2500"
+              }
+            },
+            {
+              "blueprint_panel_id": "8fd9e3da-ff3d-4008-942b-e3009040807a",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "32b8897a-9e2e-4178-8bd1-81eb7c41f055",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Heavenly_Miraculous_Maiden.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "c163cc06-6e67-4adc-91c0-41a985ff8ea0",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Geo 12"
+              }
+            },
+            {
+              "blueprint_panel_id": "0a176c40-b910-4308-91d7-ba87b50e7537",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Heavenly Miraculous Maiden"
+              }
+            },
+            {
+              "blueprint_panel_id": "6095c6bb-8d41-4f34-b4c4-323a9cefe299",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Wind"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "a54cab84-1bc3-4dcd-92f2-4def527ea780",
+          "panels": [
+            {
+              "blueprint_panel_id": "630574c3-c246-44b8-835e-37f4c4acbfe4",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

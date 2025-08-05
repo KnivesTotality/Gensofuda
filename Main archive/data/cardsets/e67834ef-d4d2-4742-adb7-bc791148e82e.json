@@ -1,0 +1,370 @@
+{
+  "version": 2.12,
+  "cardset_id": "e67834ef-d4d2-4742-adb7-bc791148e82e",
+  "name": "Hakurei Curios",
+  "blueprint_id": "73751641-b053-40a6-b092-627013e3ebb0",
+  "hint_order_index": 12,
+  "cards": [
+    {
+      "card_id": "81d8768c-01b8-4f1b-8ff6-0c6e0958cf02",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "49e4e5b9-1ea3-4dc9-b9bb-e39a770c8496",
+          "panels": [
+            {
+              "blueprint_panel_id": "df78c1c0-4feb-4754-8181-b70eabfcecde",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "tint": "#DE8084FF"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "03f69032-4838-452f-a8ba-08d33d8e09c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "d97079f4-615e-49a9-ade2-ffc634786ec3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "tint": "#DEA2A6FF"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "c7a6f685-36e2-4b80-bc42-346edfa0e31b",
+          "panels": [
+            {
+              "blueprint_panel_id": "c91167a0-b98a-4316-a94a-f8d9bd9c041e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only activate\n\"Hakurei Rift\" once per turn</b>\n\nDiscard a card; Heart summon a \"Hakurei\" doll from your deck, then if your opponent controls a doll you can gain 2 spirit"
+              }
+            },
+            {
+              "blueprint_panel_id": "136cde28-d6bc-43f0-b87b-b674fe56d025",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Ability/Trick"
+              }
+            },
+            {
+              "blueprint_panel_id": "a4f20cdc-774f-48c9-8cb6-881c82f8d746",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Hakurei Rift.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "37df99b0-e27f-4d7a-a733-384c38907c1d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Hakurei Rift"
+              }
+            },
+            {
+              "blueprint_panel_id": "a0ebe047-9efa-4bb2-a6e0-a127b5b124e1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Dark"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "c0a8dcf0-ce44-40dd-a904-08d8f2028a3e",
+          "panels": [
+            {
+              "blueprint_panel_id": "cd3bd888-30b9-40b2-bb51-48ae097d9181",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke (Placeholder)</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "ced179bb-5780-4f2b-8941-b85fa79c6f67",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "49e4e5b9-1ea3-4dc9-b9bb-e39a770c8496",
+          "panels": [
+            {
+              "blueprint_panel_id": "df78c1c0-4feb-4754-8181-b70eabfcecde",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "tint": "#DE8084FF"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "03f69032-4838-452f-a8ba-08d33d8e09c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "d97079f4-615e-49a9-ade2-ffc634786ec3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "tint": "#DEA2A6FF"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "c7a6f685-36e2-4b80-bc42-346edfa0e31b",
+          "panels": [
+            {
+              "blueprint_panel_id": "c91167a0-b98a-4316-a94a-f8d9bd9c041e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>If you control a \"Hakurei\" Prayer doll, this card costs 2 less spirit. You can only use \"Hakurei Ascension\" once per turn</b>\nHeart summon a Level 4 or lower \"Hakurei\" doll from your hand or HZ then you can Harmonic summon 1 \"Hakurei\" doll using components you control including that doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "136cde28-d6bc-43f0-b87b-b674fe56d025",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Ability/Trick"
+              }
+            },
+            {
+              "blueprint_panel_id": "a4f20cdc-774f-48c9-8cb6-881c82f8d746",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Hakurei AscensionKedama.png",
+                "offset": "0, 0.02922239"
+              }
+            },
+            {
+              "blueprint_panel_id": "37df99b0-e27f-4d7a-a733-384c38907c1d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Hakurei Ascension"
+              }
+            },
+            {
+              "blueprint_panel_id": "a0ebe047-9efa-4bb2-a6e0-a127b5b124e1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Light"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "c0a8dcf0-ce44-40dd-a904-08d8f2028a3e",
+          "panels": [
+            {
+              "blueprint_panel_id": "cd3bd888-30b9-40b2-bb51-48ae097d9181",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke (Placeholder)</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "242561db-015a-4911-9596-6795587adadd",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "49e4e5b9-1ea3-4dc9-b9bb-e39a770c8496",
+          "panels": [
+            {
+              "blueprint_panel_id": "df78c1c0-4feb-4754-8181-b70eabfcecde",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "tint": "#DE8084FF"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "03f69032-4838-452f-a8ba-08d33d8e09c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "d97079f4-615e-49a9-ade2-ffc634786ec3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "tint": "#DEA2A6FF"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "c7a6f685-36e2-4b80-bc42-346edfa0e31b",
+          "panels": [
+            {
+              "blueprint_panel_id": "c91167a0-b98a-4316-a94a-f8d9bd9c041e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use each effect of\n\"Hakurei Binding\" once per turn</b>\n1)Target 1 \"Hakurei\" card in your HZ; Set it\n2)If this card is destroyed by an opponent's card/effect:You can target an opposing card; Suspend it until the end of this turn"
+              }
+            },
+            {
+              "blueprint_panel_id": "136cde28-d6bc-43f0-b87b-b674fe56d025",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Ability/Trick"
+              }
+            },
+            {
+              "blueprint_panel_id": "a4f20cdc-774f-48c9-8cb6-881c82f8d746",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Hakurei Binding.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "37df99b0-e27f-4d7a-a733-384c38907c1d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Hakurei Binding"
+              }
+            },
+            {
+              "blueprint_panel_id": "a0ebe047-9efa-4bb2-a6e0-a127b5b124e1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Dark"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "c0a8dcf0-ce44-40dd-a904-08d8f2028a3e",
+          "panels": [
+            {
+              "blueprint_panel_id": "cd3bd888-30b9-40b2-bb51-48ae097d9181",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke (Placeholder)</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "77268bb9-d966-42c4-aee8-0bde0adf6f4e",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "49e4e5b9-1ea3-4dc9-b9bb-e39a770c8496",
+          "panels": [
+            {
+              "blueprint_panel_id": "df78c1c0-4feb-4754-8181-b70eabfcecde",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "tint": "#8080DEFF"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "03f69032-4838-452f-a8ba-08d33d8e09c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "d97079f4-615e-49a9-ade2-ffc634786ec3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "tint": "#B5B5F2FF"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "c7a6f685-36e2-4b80-bc42-346edfa0e31b",
+          "panels": [
+            {
+              "blueprint_panel_id": "c91167a0-b98a-4316-a94a-f8d9bd9c041e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only control 1 \"Hakurei Gohei\"\n1)The equipped doll gains 200 POW and you take no battle damage from attacks involving it\n\n2)If the equipped doll is a Prayer doll it gains the following effect:\n*If this doll destroys a card by battle or card effect and would send that card to the HZ, you can expell it instead</b>"
+              }
+            },
+            {
+              "blueprint_panel_id": "136cde28-d6bc-43f0-b87b-b674fe56d025",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Option/Skill"
+              }
+            },
+            {
+              "blueprint_panel_id": "a4f20cdc-774f-48c9-8cb6-881c82f8d746",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Hakurei Gohei.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "37df99b0-e27f-4d7a-a733-384c38907c1d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Hakurei Gohei"
+              }
+            },
+            {
+              "blueprint_panel_id": "a0ebe047-9efa-4bb2-a6e0-a127b5b124e1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Light"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "c0a8dcf0-ce44-40dd-a904-08d8f2028a3e",
+          "panels": [
+            {
+              "blueprint_panel_id": "cd3bd888-30b9-40b2-bb51-48ae097d9181",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke (Placeholder)</i>"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

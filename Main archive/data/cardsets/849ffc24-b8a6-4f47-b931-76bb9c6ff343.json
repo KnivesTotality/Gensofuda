@@ -1,0 +1,234 @@
+{
+  "version": 2.12,
+  "cardset_id": "849ffc24-b8a6-4f47-b931-76bb9c6ff343",
+  "name": "ATAI EX",
+  "blueprint_id": "b583a74c-a528-4317-b05c-5895bd956276",
+  "hint_order_index": 75,
+  "cards": [
+    {
+      "card_id": "edf2ec1a-3cc0-4e42-8724-053227685173",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "1fd7aea8-0edc-4ffb-9b87-611dbf87bce6",
+          "panels": [
+            {
+              "blueprint_panel_id": "3a9c1acc-d1b1-4b63-8292-1a7a24d48625",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "\"You're just scared of the strongest fighter around, aren'tcha?\nC'mon, let's just have a little fight!\""
+              }
+            },
+            {
+              "blueprint_panel_id": "c497a078-0018-44ca-acad-44a58e75d248",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1 Frost doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "880528e7-574c-45f5-baa3-11216e1aa95c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Frost/Cross/Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "59a829d3-e713-4b93-8a14-3ba2d3fc11c1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "8fd9e3da-ff3d-4008-942b-e3009040807a",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2500"
+              }
+            },
+            {
+              "blueprint_panel_id": "c163cc06-6e67-4adc-91c0-41a985ff8ea0",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "9"
+              }
+            },
+            {
+              "blueprint_panel_id": "0a176c40-b910-4308-91d7-ba87b50e7537",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "ATAI WA SAIKYOU"
+              }
+            },
+            {
+              "blueprint_panel_id": "6095c6bb-8d41-4f34-b4c4-323a9cefe299",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Water"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "de66727d-51de-4092-8395-bed02910827e",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "1fd7aea8-0edc-4ffb-9b87-611dbf87bce6",
+          "panels": [
+            {
+              "blueprint_panel_id": "3a9c1acc-d1b1-4b63-8292-1a7a24d48625",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of \"ATAI WA MOERU\" once per turn</b>\n1)During the main phase(Bullet):You can negate all surrounding cards"
+              }
+            },
+            {
+              "blueprint_panel_id": "c497a078-0018-44ca-acad-44a58e75d248",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "\"ATAI WA SAIKYOU\"+"
+              }
+            },
+            {
+              "blueprint_panel_id": "880528e7-574c-45f5-baa3-11216e1aa95c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Frost/Cross/Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "59a829d3-e713-4b93-8a14-3ba2d3fc11c1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "8fd9e3da-ff3d-4008-942b-e3009040807a",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2500"
+              }
+            },
+            {
+              "blueprint_panel_id": "c163cc06-6e67-4adc-91c0-41a985ff8ea0",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "9"
+              }
+            },
+            {
+              "blueprint_panel_id": "0a176c40-b910-4308-91d7-ba87b50e7537",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "ATAI WA"
+              }
+            },
+            {
+              "blueprint_panel_id": "6095c6bb-8d41-4f34-b4c4-323a9cefe299",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Fire"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "a711e290-472b-49db-bd5f-0f2a6563400a",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "1fd7aea8-0edc-4ffb-9b87-611dbf87bce6",
+          "panels": [
+            {
+              "blueprint_panel_id": "3a9c1acc-d1b1-4b63-8292-1a7a24d48625",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only summon \"ATAI WA TENSAI\" once per turn and only use its effect once per turn.</b>\n1)"
+              }
+            },
+            {
+              "blueprint_panel_id": "c497a078-0018-44ca-acad-44a58e75d248",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "\"ATAI WA SAIKYOU\"+ 1 Curios\nPerfect:Shuffle components from your hand or stage into the deck"
+              }
+            },
+            {
+              "blueprint_panel_id": "880528e7-574c-45f5-baa3-11216e1aa95c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Frost/Cross/Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "59a829d3-e713-4b93-8a14-3ba2d3fc11c1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "8fd9e3da-ff3d-4008-942b-e3009040807a",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2500"
+              }
+            },
+            {
+              "blueprint_panel_id": "c163cc06-6e67-4adc-91c0-41a985ff8ea0",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "9"
+              }
+            },
+            {
+              "blueprint_panel_id": "0a176c40-b910-4308-91d7-ba87b50e7537",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "ATAI WA TENSAI"
+              }
+            },
+            {
+              "blueprint_panel_id": "6095c6bb-8d41-4f34-b4c4-323a9cefe299",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Water"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

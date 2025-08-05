@@ -1,0 +1,274 @@
+{
+  "version": 2.12,
+  "cardset_id": "d5a58d27-a40f-4027-ae61-533bb30541ca",
+  "name": "Reisen EX",
+  "blueprint_id": "b583a74c-a528-4317-b05c-5895bd956276",
+  "hint_order_index": 44,
+  "cards": [
+    {
+      "card_id": "08048680-779c-4cb1-9115-827cdfc82552",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "1fd7aea8-0edc-4ffb-9b87-611dbf87bce6",
+          "panels": [
+            {
+              "blueprint_panel_id": "3a9c1acc-d1b1-4b63-8292-1a7a24d48625",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>[Sniper]\nYou can only use each effect of \"Lunatic Rabbit: Earth\" once per turn.</b>\n1)If this card is EX summoned: You can add an \"L.R.E.\" curio from your deck to your hand\n2)When an opponent activates a card/effect(Bullet):You can tribute a Token; The activated effect becomes the following effect instead-\n*Your opponents each heart summon a \"Lunatic Rabbit\" Token\n(Dark/Hypno/Level 6/POW 2000/GRD 800)"
+              }
+            },
+            {
+              "blueprint_panel_id": "c497a078-0018-44ca-acad-44a58e75d248",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2 level 6 dolls including a \"Lunatic Rabbit\" doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "880528e7-574c-45f5-baa3-11216e1aa95c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Beast/Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "59a829d3-e713-4b93-8a14-3ba2d3fc11c1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2200"
+              }
+            },
+            {
+              "blueprint_panel_id": "8fd9e3da-ff3d-4008-942b-e3009040807a",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "800"
+              }
+            },
+            {
+              "blueprint_panel_id": "32b8897a-9e2e-4178-8bd1-81eb7c41f055",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Lunatic Rabbit Earth.png",
+                "zoom": 1.0,
+                "offset": "0.001773408, -0.04836892"
+              }
+            },
+            {
+              "blueprint_panel_id": "c163cc06-6e67-4adc-91c0-41a985ff8ea0",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Stellar 6x2"
+              }
+            },
+            {
+              "blueprint_panel_id": "0a176c40-b910-4308-91d7-ba87b50e7537",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Lunatic Rabbit: Earth"
+              }
+            },
+            {
+              "blueprint_panel_id": "6095c6bb-8d41-4f34-b4c4-323a9cefe299",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Metal"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "47d6f614-fd6c-44cb-b1a6-3e30998048c4",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "1fd7aea8-0edc-4ffb-9b87-611dbf87bce6",
+          "panels": [
+            {
+              "blueprint_panel_id": "3a9c1acc-d1b1-4b63-8292-1a7a24d48625",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use each effect of \"Lunatic Rabbit: Espion\"\nonce per turn.</b>\n1)If a card you control would be destoyed by card effect, you can tribute a Token instead\n2)During the main phase: You can heart summon a\n\"Lunatic Rabbit 2\" Token\n(Dark/Esper/Level 6/POW 800/GRD 2000)"
+              }
+            },
+            {
+              "blueprint_panel_id": "c497a078-0018-44ca-acad-44a58e75d248",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2 level 6 dolls"
+              }
+            },
+            {
+              "blueprint_panel_id": "880528e7-574c-45f5-baa3-11216e1aa95c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Beast/Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "59a829d3-e713-4b93-8a14-3ba2d3fc11c1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "800"
+              }
+            },
+            {
+              "blueprint_panel_id": "8fd9e3da-ff3d-4008-942b-e3009040807a",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2200"
+              }
+            },
+            {
+              "blueprint_panel_id": "32b8897a-9e2e-4178-8bd1-81eb7c41f055",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Lunatic Rabbit Espion.png",
+                "offset": "-0.005317387, -0.05936475"
+              }
+            },
+            {
+              "blueprint_panel_id": "c163cc06-6e67-4adc-91c0-41a985ff8ea0",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Stellar 6x2"
+              }
+            },
+            {
+              "blueprint_panel_id": "0a176c40-b910-4308-91d7-ba87b50e7537",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Lunatic Rabbit: Espion"
+              }
+            },
+            {
+              "blueprint_panel_id": "6095c6bb-8d41-4f34-b4c4-323a9cefe299",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Earth"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "a8f89e85-4912-4aca-9870-ff7cfe3960c5",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "aade1a8c-e154-498b-9118-94ba06162d6c",
+          "panels": [
+            {
+              "blueprint_panel_id": "a7f28b5e-6d55-4894-ad57-be22801e0d12",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "zoom": 1.4
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "1fd7aea8-0edc-4ffb-9b87-611dbf87bce6",
+          "panels": [
+            {
+              "blueprint_panel_id": "3a9c1acc-d1b1-4b63-8292-1a7a24d48625",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>[Sniper]\nYou can only use each effect of \"Lunatic Rabbit: Eclipse\" once per turn</b>\n1)This doll gains +1000 POW/GRD for each of your captured spell cards\n2)If this doll deals battle damage to an opponent, you can make that player randomly discard 1 card\n3)When an opponent activates a card/effect(Bullet): You can make that activated effect become the following effect instead-\n*Destroy this card then randomly discard 1 card"
+              }
+            },
+            {
+              "blueprint_panel_id": "c497a078-0018-44ca-acad-44a58e75d248",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2+ level 6 dolls including a \"Lunatic Rabbit: Earth\""
+              }
+            },
+            {
+              "blueprint_panel_id": "880528e7-574c-45f5-baa3-11216e1aa95c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Beast/Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "59a829d3-e713-4b93-8a14-3ba2d3fc11c1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2200"
+              }
+            },
+            {
+              "blueprint_panel_id": "8fd9e3da-ff3d-4008-942b-e3009040807a",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "800"
+              }
+            },
+            {
+              "blueprint_panel_id": "32b8897a-9e2e-4178-8bd1-81eb7c41f055",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Lunatic Rabbit Eclipse.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "c163cc06-6e67-4adc-91c0-41a985ff8ea0",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Stellar 6x4"
+              }
+            },
+            {
+              "blueprint_panel_id": "0a176c40-b910-4308-91d7-ba87b50e7537",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Lunatic Rabbit: Eclipse"
+              }
+            },
+            {
+              "blueprint_panel_id": "6095c6bb-8d41-4f34-b4c4-323a9cefe299",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Metal"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

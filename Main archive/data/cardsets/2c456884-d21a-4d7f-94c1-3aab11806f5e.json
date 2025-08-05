@@ -1,0 +1,4725 @@
+{
+  "version": 2.12,
+  "cardset_id": "2c456884-d21a-4d7f-94c1-3aab11806f5e",
+  "name": "Spell Card",
+  "blueprint_id": "b6f46d19-2c73-4620-bee5-f5ed1b1bad01",
+  "hint_order_index": 1,
+  "cards": [
+    {
+      "card_id": "df5512e5-825f-450d-acfd-f85819747d70",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use each effect of \n\"Spirit Sign [Fantasy Seal]\" once per turn.</b> \n① If your Spirit becomes 0, you can gain 2 Spirit \n② (<i>Bullet</i>): You can pay 2 Spirit and choose a doll you control; That doll dashes to a surrounding zone"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Reimu Hakurei"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Fantasy Seal.png",
+                "fit_mode": "fit"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spirit Sign [Fantasy Seal]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Dark"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "737743c0-4e3f-4f86-b024-f984c940757c",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "① During your turn, allied Prayer dolls gain +500 POW and opposing Sin dolls lose -500 POW \n② Once during your Main Phase: You can choose a Level 4 or lower doll you control, then choose 1 effect—\n● It becomes a Yin until the end of this turn \n● It becomes a Yang until the end of this turn\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Reimu Hakurei"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Yinyang Orb.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Treasure Sign [Yin-Yang Orb]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Light"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "9835ae7b-3463-419f-a24b-e9e578bd9c69",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only activate the effect of \"[Fantasy Heaven]\" once per duel.</b> \nDuring your Main Phase: You can draw 2 cards. Also until the end of your next turn, you gain the following effects— \n● Your active Spell Cards cannot be captured \n● Dolls you control gain +500 POW during the Battle Phase\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Last Word ✦ Reimu Hakurei"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Fantasy Heaven.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "[Fantasy Heaven]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Light"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "df07f451-b966-4c61-91a6-2542787b78da",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of \"Love Sign [Master Spark]\" once per turn.</b>\nDuring your Main or Battle phase: Choose a doll you control in the safe zone; Destroy all cards in front of that doll\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Marisa Kirisame"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Master Spark.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Love Sign [Master Spark]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Light"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "a8e60ca5-3c7b-456c-9e10-ce7dd5fb8af5",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use each effect of \n\"Magic Sign [Stardust Reverie]\" once per turn.</b> \n① If an opposing card(s) is destroyed by your card effect: You can draw 1 card \n② During your Main Phase: You can choose a doll you control; It's level becomes the level of another doll you control until the end of this turn\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Marisa Kirisame"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Stardust Reverie.png",
+                "fit_mode": "fit"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Magic Sign [Stardust Reverie]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Light"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "7020cfef-1fed-4127-8c65-1bf6c1e6195e",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only activate each effect of \"[Blazing Star]\"\nonce per turn.</b>\n① During your Main Phase: You can target an opponent; That player declares each of their undeclared Spell Cards\n② At the start of your Battle Phase: You can choose a doll you control; It gains +500 POW and [<i>Piercing</i>] until the end of your turn\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Marisa Kiris"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Blazing Star.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "[Blazing Star]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Light"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "a21834c9-e236-42a2-98a7-1ef250e9a094",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Once during your Main Phase, you can Spirit Summon a level 4 or lower [<i>Simple]</i> doll (<i>from your hand</i>) for 0 Spirit\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Alice Margatroid"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Puppeteer Sign[Manipulate Puppet].png"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Puppeteer Sign[Manipulate Puppet]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Metal"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "2fc76e9b-953f-4aa4-8e38-c43f83696ee1",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use \n\"Magic Sign [Artful Sacrifice]\" once per turn.</b>\n① During your Main Phase: You can choose an allied doll that has Options attached to it: Destroy it and all adjacent cards\n② If an allied doll with Options attached to it is destroyed: You can target an Option in your HZ; Add it to your hand\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Alice Margatroid"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Magic Sign[Artful Sacrifice].png"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Magic Sign [Artful Sacrifice]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Metal"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "c461b135-182c-4f5d-b5db-07019eef0c44",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of \n\"War Sign [Little Legion]\" twice per turn.</b>\nIf a Level 4 or lower [<i>Simple</i>] doll you control is destroyed: You can Heart Summon a Level 4 or lower [<i>Simple</i>] doll from your HZ with a different name than any doll that was destroyed this turn\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Alice Margatroid"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/War Sign [Little Legion].png"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "War Sign [Little Legion]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Metal"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "67ae290c-f93b-4d91-917e-a2e3a5ac72be",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only activate the effect of  [Phantom of the Grand Guignol] once per duel.</b>\nDuring the Main Phase: Heart Summon a doll from your HZ or OZ to your danger zone. That doll gains the following effects—\n● This doll cannot change control nor be set and it gains +1000 POW\n● This doll cannot be targeted by opponent's cards/effects while it is in the danger zone\n<b>If that doll is sent to your HZ or OZ, all your Spell Cards become captured.</b>"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Last Word ✦ Alice Margatroid"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/[Phantom of the Grand Guignol](Nail).png"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "[Phantom of the Grand Guignol]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Dark"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "14022270-1fb1-4890-a770-34127ca57412",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of\n\"Moon Sign [Moonlight Ray]\" once per turn.</b>\nDuring your Main Phase, you can Spirit Summon a set [<i>Hidden</i>] doll you control that was set this turn\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Opening Act ✦ Rumia"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Moonlight Ray.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Moon Sign [Moonlight Ray]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Dark"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "269b751d-0b58-4fdd-986b-1f5fca90a8b9",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of\n\"Night Sign [Night Bird]\" once per turn.</b>\n(<i>Bullet</i>): You can pay 2 Spirit and choose a [<i>Hidden</i>] doll you control; Set that doll, then you can rearrange your set cards"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Rumia"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Night Bird legs.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Night Sign [Night Bird]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Dark"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "e9370c36-e6c0-44cb-8178-366edce7bec1",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of\n\"Darkness Sign [Demarcation]\" \nonce per turn.</b>\nDuring the End Phase, if you control only set cards (<i>min: 1</i>): You can gain 4 Spirit"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Rumia"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Demarcation.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Darkness Sign [Demarcation]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Dark"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "85b170fe-fca1-40c2-a62f-46e3eecad53b",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of\n\"Ice Sign [Icicle Fall]\" once per turn.</b>\nDuring an opponent's Main Phase (<i>Bullet</i>): You can choose a Level 9 or higher Frost doll you control; Negate all opposing dolls in its diagonals\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Cirno"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Ice Sign [Icicle Fall].png"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Ice Sign [Icicle Fall]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Water"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "13fa0d5e-417d-47f7-9a69-a79e77a74f60",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the ② effect of\n\"Freeze Sign [Perfect Freeze]\" once per turn.</b>\n① Opposing dolls negated by your cards/effects cannot graze\n② If an opposing negated doll is destroyed by your effect: You can draw a card and gain 2 Spirit\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Cirno"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Freeze Sign[Perfect Freeze].png"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Freeze Sign [Perfect Freeze]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Water"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "8588bd4c-217e-4f3f-8065-516fd3d4e4b0",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of\n\"Ice Cube [Great Crusher]\" once per turn.</b>\nDuring the Battle Phase (<i>Bullet</i>): You can target a negated card; Destroy it and all adjacent cards"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Cirno"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Ice Cube[Great Crusher].png"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Ice Cube [Great Crusher]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Water"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "ee8f68aa-25d9-4fd4-8fb4-7c3c30147173",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of \n\"Rainbow Sign [Colorful Rainbow Wind Chime]\" once per turn.</b>\nDuring the Battle Phase (<i>Bullet</i>): You can Heart Summon a level 8 or lower Fighter doll from your hand to the danger zone\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Meiling Hong"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2500"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Rainbow Sign[Colorful Rainbow Wind Chime].png"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Rainbow Sign\n[Colorful Rainbow Wind Chime]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Wind"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "654d324e-8cae-422c-b523-57e0f0533b2a",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of\n\"Strike Sign [Dapeng Fist]\" once per turn.</b>\nIf your card/effect would add a card(s) from the stage to its owner's hand, you can make your card/effect expel it instead and inflict 1000 damage to it's owner\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Meiling Hong"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Strike Sign[Dapeng Fist].png"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Strike Sign [Dapeng Fist]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Earth"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "a0cad910-9fa6-45c9-9d5a-29155c559d23",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only have 1 active\n\"Brilliance [Rainbow Brilliance Palm]\".</b>\nIf you control only 1 doll, it gains the following effects—\n● This doll gains +1000 POW/GRD\n● Once per turn, if this doll destroys a card by battle or captures a Spell Card by battle: You can gain 2 Spirit\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Meiling Hong"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Brilliance [Rainbow Brilliance Palm].png"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Brilliance [Rainbow Brilliance Palm]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Earth"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "cb0d988f-5467-493b-ac39-e660e732e576",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Patchouli Knowledge"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Moon Sign [Silent Selene]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Dark"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "d02fc8e8-df86-42ac-8c5f-e626e0e59c68",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Patchouli Knowledge"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Sun Sign [Royal Flare]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Light"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "e60918ba-3ebf-4275-8396-b7d41543a8c5",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of \"Fire Water Wood Metal Earth Sign [Philosopher's Stone]\" once per turn.</b>\nDuring the Main Phase (<i>Bullet</i>): Choose an allied doll; Its element becomes an element of your choice until the end of this turn. (<i>The elements are Light, Fire, Water, Wood, Metal, Earth, and Dark</i>)\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Patchouli Knowledge"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Fire Water Wood Metal Earth Sign [Philosopher's Stone]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Wind"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "f5177d9d-5387-49c7-88fe-ede6251b370f",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of \n\"Illusion Sign [Killing Doll]\" once per turn.</b>\nWhen an opposing doll grazes (<i>Bullet</i>): You can pay 2 Spirit and shuffle a card from your hand into the Deck: Negate that graze\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Sakuya Izayoi"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Illusion Sign[Killing Doll].png"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Illusion Sign [Killing Doll]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Metal"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "686a72e9-ce16-4803-8a26-0106b1cd9ef0",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "If your card/effect would add a card(s) from the stage to its owner's hand, you can make your card/effect destroy it instead, then gain 2 Spirit\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Sakuya Izayoi"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Conjuring[Eternal Meek].png"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Conjuring [Eternal Meek]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Metal"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "a79745fb-61b2-4972-8402-456ff9c63dc3",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of \n\"[Deflation World]\" once per turn.</b>\nDuring your Main or Battle Phase: You can negate the effects of all currently opposing dolls until the end of this phase. Dolls negated by this effect cannot graze.\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Last Word ✦ Sakuya Izayoi"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1600"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/[Deflation World].png"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "[Deflation World]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Metal"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "ed7d0d3a-3bf1-4b9c-b124-1453d939c1c9",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the ② effect of \"[Red Magic]\" once per turn.</b>\n① You cannot activate Skill cards/effects\n② When drawing a card, you can instead scry 6 and add up to the same number of Tricks as the amount of cards you would've drawn (<i>to your hand</i>)\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Opening Act ✦ Remilia Scarlet"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/[Red Magic].png"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "[Red Magic]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Dark"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "0926883a-6aef-444c-8a02-b7e93288103b",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of \n\"Divine Spear [Spear the Gungnir]\" once per turn.</b>\nDuring an opponent's Battle Phase, if there are equal or more opposing dolls than allied dolls (<i>Bullet</i>): You can choose a doll you control; Destroy all cards in front of that doll\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Remilia Scarlet"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Divine Spear [Spear the Gungnir].png"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Divine Spear [Spear the Gungnir]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Dark"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "377c50f8-5298-47eb-973c-d0f591527524",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of \n\"Divine Spear [Spear the Gungnir]\" once per turn.</b>\nDuring an opponent's Battle Phase, if there are equal or more opposing dolls than allied dolls (<i>Bullet</i>): You can choose a doll you control; Destroy all cards in front of that doll\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Remilia Scarlet"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Boons Gungnir.jpg"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Divine Spear [Spear the Gungnir]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Dark"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist:Boonool</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "657feaf9-bb18-4021-b3a9-19fe71560147",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use each effect of \n\"[Scarlet Destiny]\" once per turn.</b>\nDuring your Main Phase: You can target an opponent; They lose up to 2 Spirit, then you gain Spirit equal to the amount they lost\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Last Word ✦ Remilia Scarlet"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/[Scarlet Destiny].png"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "[Scarlet Destiny]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Dark"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "a5e9d925-bcf8-4c06-952b-6bb2d6ffc65c",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of \n\"Ghost Sword [Fasting of the Young Preta]\" once per turn</b>\nIf you activate a Battle trick: You can target a Battle trick in your HZ with a different name; Add it to your hand\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Youmu Konpaku"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2000"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Ghost Sword \n[Fasting of the Young Preta]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Wind"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "da0737f1-b0fb-454b-9051-96c8fbb35ec2",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of \"Hell Realm Sword\n[Two Hundred Yojana in One Slash]\" once per turn</b>\nAt the start of your Battle Phase: You can choose a doll you control; You can only attack with that doll this turn. Until the end of this turn it can only be blocked by dolls that are in front of it and any battle damage that it would inflict is halved\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Youmu Konpaku"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2500"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Hell Realm Sword\n[Two Hundred Yojana in One Slash]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Wind"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "46234370-2248-448c-ad14-505e7d564bd5",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of\n\"Gather Oni [Throwing Atlas]\" once per turn.</b>\nIf the doll you control with the highest POW would be destroyed by card effect, you can destroy the doll adjacent to it with the lowest POW instead\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Suika Ibuki"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Gather Sign[Throwing Mount Togakushi].png"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Gather Oni [Throwing Atlas]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Earth"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "9baa3958-60a3-4311-8ada-934a0e3a4dfd",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of\n\"Drunk Sign [Art of Oni Binding]\" once per turn.</b>\nDuring the battle phase (<i>Bullet</i>): Choose a doll you control and target an opposing doll; Drag the opposing doll to a danger zone adjacent to the chosen doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Suika Ibuki"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Drunk Sign[Art of Oni Binding].png"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Drunk Sign [Art of Oni Binding]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Fire"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "ada9a900-a0e5-454f-a4f5-b62a9640e4ee",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of\n\"Oni Sign [Immaterial and Missing Power]\" once per turn.</b>\nDuring Damage Calculation, if a Sin doll you control attacks an opposing doll: That doll's POW becomes equal to the POW/GRD of the defending doll, +100\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Suika Ibuki"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Oni Sign[Immaterial and Missing Power].png"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Oni Sign\n[Immaterial and Missing Power]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Dark"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "e6fa8e92-58ef-42ef-9be2-989b1af2bab3",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of\n\"Oni Sign [Immaterial and Missing Power]\" once per turn.</b>\nDuring Damage Calculation, if a Sin doll you control attacks an opposing doll: That doll's POW becomes equal to the POW/GRD of the defending doll, +100\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Suika Ibuki"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Oni Sign[Immaterial and Missing Power]2.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Oni Sign\n[Immaterial and Missing Power]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Dark"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "318a9f8e-4c24-4296-a20e-96c30de392c0",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of\n\"Oni Sign [Immaterial and Missing Power]\" once per turn.</b>\nDuring Damage Calculation, if a Sin doll you control attacks an opposing doll: That doll's POW becomes equal to the POW/GRD of the defending doll, +100\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Suika Ibuki"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Oni Sign[Immaterial and Missing Power]3.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Oni Sign\n[Immaterial and Missing Power]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Dark"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "9a6b85b6-e6e1-4e41-a704-82e957679804",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of\n\"Wave Sign [Mind Shaker]\" once per turn.</b>\nDuring the Main or Battle Phase, if there are equal or more opposing dolls than allied dolls (<i>Bullet</i>): You can choose a Token you control; Heart Summon a copy of that Token"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Reisen Udongein Inaba"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2400"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Wave Sign[Mind Shaker].png"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Wave Sign [Mind Shaker]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Dark"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "608abb89-c38a-4c79-a8e5-c988db831501",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of\n\"Spread Sign [Invisible Full Moon]\" once per turn.</b>\nDuring the Main or Battle Phase (<i>Bullet</i>): You can choose a Token you control and a Non-Token doll you control; Swap the placement of those cards\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Reisen Udongein Inaba"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spread Sign[Invisible Full Moon].png"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spread Sign [Invisible Full Moon]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Light"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "b99c1b07-85a9-4689-bb3e-61fe7e021db9",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of \n\"[Lunatic Red Eyes]\" once per turn.</b>\nDuring your Main or Battle Phase: You can choose a doll you control; Destroy all opposing dolls surrounding it"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Last Word ✦ Reisen Udongein Inaba"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Lunatic Red Eyes.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "[Lunatic Red Eyes]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Light"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "7ceccf7f-fada-4f63-94ef-60e76b4ee2cf",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only activate the ② effect of \n\"[Phoenix Rebirth]\" once per duel.</b>\n① You are immune to effect damage\n② During your main phase: Recover up to two of your captured spell cards\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Last Word ✦ Fujiwara no Mokou"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Phoenix Rebirth.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "[Phoenix Rebirth]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Fire"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "ac52fb61-1af3-4f84-8d73-e2baefe1b310",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of\n\"Esoterica [Grey Thaumaturgy]\" once per turn.</b>\nDuring your Main Phase:You can reveal a Geo card from your EX Deck; Allied cards with that name cannot be targeted by opponent's cards/effects until the start of your next turn"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Sanae Kochiya"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Esoterica Gray Thaumaturgy.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Esoterica [Grey Thaumaturgy]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Light"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "454bcaae-55b8-410a-9273-573c69774072",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of\n\"Sea Opening [The Day the Sea Split]\"\nonce per turn.</b>\n(<i>Bullet</i>): You can choose a doll you control; Push any card(s) in front of it to either of its adjacent columns, if any of those cards cannot move destroy them instead"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Sanae Kochiya"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Sea Opening The Day the Sea Split.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Sea Opening [The Day the Sea Split]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Water"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "2568f37e-300e-4220-ae6d-308fd09d8d68",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "If an opposing doll would be moved by your card effect, it loses -500 POW until the end of this turn\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Sanae Kochiya"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Nine Character Pierce.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Esoterica [Nine Syllable Stabs]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Wind"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "76c5366f-05b7-40fb-b0ef-3cf0dbca7d80",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "① If a doll you control destroys an opposing card(s), you can inflict 500 damage to the opposing card's controller for each card destroyed\n② If an opponent's spell card is captured by this card's effect or captured by battle involving a doll you control: That opponent skips their next Draw Phase, also make that opponent declare another Spell Card\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Utsuho Reiuji"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2500"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Yata Dive.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Crow Sign [Yatagarasu Dive]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Fire"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "34effbb2-ca95-4c9b-8af5-14af9029e8b3",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "① Nether Dolls you control gain \n+400 POW\n② During the Main Phase, you can Spirit Summon non-set Nether dolls for half the Spirit cost (<i>Tribute costs are the same</i>)"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Seiga Kaku"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Corpse Tongji 3.png",
+                "zoom": 1.0
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Necromancy [Corpse Tongji]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Dark"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "cf5fd399-8ab9-4f91-83ff-716c085f48f6",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "① Nether dolls you control gain +400 POW\n② Once during your Main Phase: You can shuffle 3 cards including a Nether doll from your HZ into the Deck then send 4 cards from the top of your Deck to the HZ\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Seiga Kaku"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Yang Xiaogui.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Evil Sign [Yang Xiaogui]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Dark"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "66497d24-c3f3-44e5-b969-43e1b1d4d78a",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the ② effect of \n\"Path Sign [TAO Fetal Movement ~Dao~]\" once per turn.</b>\n① Nether dolls you control gain +400 POW\n② During the Main Phase: You can expel 2 Nether dolls from your HZ then target a doll in your HZ; Heart Summon it\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Seiga Kaku"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Tao Fetal Movement DAO.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Path Sign\n[TAO Fetal Movement ~Dao~]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Dark"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "2277eda4-6b8f-4bd5-9251-149b84e2ed3c",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of\n\"Haniwa [Cavalry Haniwa]\" once per turn.</b>\nIf a doll you control would graze, you can make allied dolls of the same class in the same row dash in the same direction (<i>as many as possible</i>)\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Mayumi Joutouguu"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Haniwa [Cavalry Haniwa]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Earth"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "ebc5403e-d2c2-4b7d-8b72-c6f15cadb50b",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of\n\"Beckon Sign [Danmaku Business Boom]\" once per turn.</b>\nDuring your End Phase: You can draw a card for each card you own that is possessed by an opponent, then if you have 6 or more cards in your hand, shuffle cards from your hand into the Deck until you have 5.\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Mike Goutokuji"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Beckon Sign[Danmaku Business Boom].png",
+                "offset": "0, 0.02504771"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Beckon Sign\n[Danmaku Business Boom]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Light"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "d68c2b9b-e08c-445e-9c12-6ee3754454dc",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of \n\"Beckon Sign \n[Shoot Away Disaster, Beckon in Fortune]\"\nonce per turn.</b>\nWhen an opponent that possesses a card you own declares an attack on you or a card you control: You can make that opponent lose 2 Spirit and you gain 2 Spirit"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Mike Goutokuji"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Beckon Sign[Shoot Away Disaster, Beckon in Fortune].png"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Beckon Sign\n[Shoot Away Disaster, Beckon in Fortune]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Light"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "2ad6432c-5f4e-4bc4-b3b4-807c68f596c4",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of \"Money Sign [Casting Koban Coins Before a Calico Cat]\"\nonce per turn.</b>\n(<i>Bullet</i>): You can flip a coin; The results of your other coin flips this are treated as the result of that coin flip until the end of this turn"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Mike Goutokuji"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Money Sign[Casting Koban Coins Before a Calico Cat].png",
+                "offset": "-0.001773408, 0.02713507"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Money Sign\n[Casting Koban Coins Before a Calico Cat]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Light"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "5b233ed5-edc0-4eed-9750-610374b726c0",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only activate the effect of\n\"Fox Sign [Fox Winder]\" once per turn.</b>\nDuring your Main Phase: You can make each player draw a card then discard a card, then repeat this for each player that possesses a card that isn't their own\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Opening Act ✦ Tsukasa Kudamaki"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Fox Sign Fox Winder.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Fox Sign [Fox Winder]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Wind"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "1e040da8-b8e0-4b0c-8d21-bcc144ee3f31",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of\n\"Kudagitsune [Cylinder Fox] once per turn.</b>\nDuring the Main or Battle Phase (<i>Bullet</i>):You can pay 2 Spirit, then choose an opponent that possesses a card you own; Drag a doll that player controls to a zone surrounding it\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Tsukasa Kudamaki"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Cylinder Fox.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Kudagitsune [Cylinder Fox]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Wind"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "84c9d10c-b9d4-40bb-9218-068425cb1ad9",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only activate the effect of \"Stellar Fox [Dance of Heavenly Foxes and Dragon Stars]\" once per turn.</b>\nDuring the Main or Battle Phase (<i>Bullet</i>): You can EX Summon a Mystic or Karma doll using components you control. <b>\nYou can only EX Summon once on the turn you use this effect.</b>"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Tsukasa Kudamaki"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Dance of Heavenly Foxes and Dragon Stars.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Stellar Fox \n[Dance of Heavenly Foxes and Dragon Stars]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Wind"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "9d551978-4d8e-48f5-be80-9d746f9871d6",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Once during your Main Phase:\nYou can shuffle a card from your hand into the Deck; Shuffle your hand into the Deck, then draw an equal number of cards and gain 2 Spirit\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Chimata Tenkyuu"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Offering to Ownerless.png",
+                "fit_mode": "fit",
+                "zoom": 1.0,
+                "offset": "0.003546816, 0.03557989"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "[An Offering to the Ownerless]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Light"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "35603af4-e208-44b3-8ef0-061f5f8a017e",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of\n\"[Asylum of Danmaku]\" once per turn</b>\nDuring the Main Phase: You can give control of all dolls onstage to their owners and shuffle all cards in player's hands that they do not own into the Deck\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Chimata Tenkyuu"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "[Asylum of Danmaku]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Light"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "c7c6d13c-ec8d-47d9-a51f-87ed9f0ce44b",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Once during your Main Phase:\nYou can shuffle a card from your hand into the Deck; Shuffle your hand into the Deck, then draw an equal number of cards and gain 2 Spirit\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card - Chimata Tenkyuu"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Offering to the Ownerless.png",
+                "fit_mode": "fit",
+                "zoom": 1.0,
+                "offset": "0, -0.05"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "[An Offering to the Ownerless]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Light"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: 99Bowl</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "b7f4731d-4048-48b0-a665-ead328a96782",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of\n\"The Apple Wizard of Mount Fuji\" once per turn</b>\n① During your Main Phase: You can target an opponent's active Spell Card; Place an Apple Counter on it\n② During the End Phase: The turn player loses 1 Spirit for each Apple Counter on their Spell Card"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Apple Girlington"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "The Apple Wizard of Mount Fuji"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Earth"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "b0f70655-10c9-4e13-b8fe-90bd894913b7",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of \n\"Starter Sign [Beginning of a Great Journey]\" once per turn.</b>\nDuring the Main Phase: You can reveal your hand; Apply 1 effect—\n● If you revealed no level 3 \"Senkai Soul\" dolls, shuffle a card from your hand into your deck then add a Level 3 \"Senkai Soul\" doll from your Deck to your hand.\n● If you revealed at least 1 Level 3 \"Senkai Soul\" doll, Heart Summon a Level 3 \"Senkai Soul\" doll from your hand to the danger zone"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Opening Act ✦ Professor Ibaraki"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2000"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Starter Sign\n[Beginning of a Great Journey]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Light"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "c6d34622-49bc-4a49-8dac-ee81f60b6618",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use \"Challenge Sign\n[Evolution Training]\" once per turn.</b>\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Professor Ibaraki"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2000"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Challenge Sign [Evolution Training]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Light"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "210b7fb0-21ba-4d61-9f76-2c79ef232f8f",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Last Word ✦ Professor Ibaraki"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2000"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Hidden Sign [Senkai Soul Showdown]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Light"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "7a761f4f-4e7d-4cc2-9bcb-82cb5f1221a7",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the ② effect of\n\"Home Sign [Two-Step Verification]\" once per turn.</b>\n① You cannot Spirit Summon dolls from your hand, except \"Kusanet\" dolls\n② During an opponent's Main Phase (<i>Bullet</i>): You can discard a card then reveal up to 2 \"Kusanet\" cards from your hand; Set the revealed cards"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Garou.EXE"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Home Sign [Two Step Verification](Emblem).png"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Home Sign [Two-Step Verification]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Dark"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "119a016b-aeac-46bd-9a19-92d53e4c8356",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of\n\"Mass Awakening [Hive Minder]\" once per turn.</b>\nDuring the Main or Battle Phase (<i>Bullet</i>): You can choose a \"Kusanet\" doll you control; Mystic Summon a \"Kusanet\" doll using components you control including that doll. You can treat \"Kusanet\" dolls' levels as the chosen doll's original Level for this summon"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Honcho.EXE"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Mass Awakening[Hive Minder].png"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Mass Awakening [Hive Minder]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Metal"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "f3068e6c-a09d-4e9d-a29c-92100a7ccf28",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of \n\"Archive Sign [Sea of Information]\" once per turn.</b>\nDuring the End Phase of each opponent's turn, if you have no cards in your hand, you can add a \"Kusanet\" curio from your Deck to your hand"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Diver.EXE"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Archive Sign[Sea of Information].png"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Archive Sign [Sea of Information]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Water"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "2a333072-9cc3-4882-aa21-ecd59633aa5c",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only activate the effect of\n\"Camp Sign [Fireside Stoking]\" once per turn.</b>\nDuring your Main Phase, if you control a \"Cazielos\" Border curio: You can expel 1 \"Cazielos\" card in your HZ; Add a \"Cazielos\" Ability card your Deck to your hand."
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Disaster Hunters"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Cazielos Preperations.png",
+                "zoom": 1.0,
+                "offset": "0.005320223, -0.01878587"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Camp Sign [Fireside Stoking]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Fire"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "f7acb709-0a60-40f8-879b-c44b673f9653",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of \"Hunting Art [Absolute Vanguard]\" once per turn.</b>\nIf a \"Cazielos\" doll that is behind another \"Cazielos\" card would be destroyed, you can destroy all \"Cazielos\" cards in front of it instead\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Galvia Rider"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Hunting Art[Absolute Vanguard].png"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Hunting Art [Absolute Vanguard]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Wind"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "b7c4230f-0719-4749-b451-2ded895acb8e",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only activate the effect of\n\"[Heroic Evidence]\" once per duel.</b>\nDuring the Battle Phase (<i>Bullet</i>): You can Geo Summon up to 2 \"Cazielos\" dolls for 0 Spirit, then you can equip each of those dolls with up to 1 \"Cazielos\" doll with the same element as it from your HZ\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Last Word ✦ Bhavaagra Rider"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/[Heroic Evidence].png"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "[Heroic Evidence]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Earth"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "7aca3f83-5b39-4302-8d6e-9bda81e91afd",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only have 1 active \"Titaniam [Fire and Ice Bomb]\".</b>\n① If you control a \"Titaniam Ally\" in the danger zone, opposing dolls cannot attack allied dolls except \"Titaniam Ally\"\n② Once per turn (<i>Bullet</i>): You can negate all opposing dolls in the diagonals of \"Titaniam Ally\"\n③ If an opponent would destroy a \"Titaniam Ally\" you control, you can tribute a \"Titaniam City\" you control instead"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Titaniam Ally"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "d445e114-ee65-49e1-8694-f42212c277a3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Titaniam [Fire and Ice Bomb].png"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Titaniam [Fire and Ice Bomb]"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Metal"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "dfa0da2f-d947-4837-b6f4-3737c95f0fcf",
+          "panels": [
+            {
+              "blueprint_panel_id": "f9677ba5-a750-498c-876a-d2e21b1f1f47",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "c379a19c-d811-4408-a8b3-e9a08dd96994",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "When you Spirit Summon a Titaniam, get another"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Titaniam"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "0351f483-924c-4e9c-92e4-2e8f2a850077",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "dff79396-41c0-4ffc-8476-65855d213acd",
+          "panels": [
+            {
+              "blueprint_panel_id": "e9036e30-f84d-4198-9bb8-fc1feae2d06e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of \"God Card 1\" once per turn</b>\nDuring the Main Phase: You can shuffle your hand, HZ and OZ into the Deck then target each opposing doll; Shuffle those cards into the Deck\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "3d701f36-ebdc-4612-af60-50ac003d5293",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Spell Card ✦ Dragon God's Avatar"
+              }
+            },
+            {
+              "blueprint_panel_id": "2d01368a-6b97-418a-b845-20921b0e2915",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2000"
+              }
+            },
+            {
+              "blueprint_panel_id": "828bdf02-db51-4108-aaf3-32a3fe0536a3",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "God Card 1"
+              }
+            },
+            {
+              "blueprint_panel_id": "45d916a0-1798-4405-b692-73ec50d3245f",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Kami"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

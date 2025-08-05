@@ -1,0 +1,137 @@
+{
+  "version": 2.12,
+  "cardset_id": "fea10482-49f3-4f4a-854c-cb0b52e525bd",
+  "name": "Miraculous Curio",
+  "blueprint_id": "73751641-b053-40a6-b092-627013e3ebb0",
+  "hint_order_index": 46,
+  "cards": [
+    {
+      "card_id": "9bbcb546-558d-4473-bc65-581dfdf88127",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "c7a6f685-36e2-4b80-bc42-346edfa0e31b",
+          "panels": [
+            {
+              "blueprint_panel_id": "c91167a0-b98a-4316-a94a-f8d9bd9c041e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only activate\"Miraculous Fortune\" once per turn.</b>\nRoll a die and apply the result—\n1: Send a \"Miraculous\" doll from your Deck to your HZ\n2-5: Add a \"Miraculous\" doll from your Deck to your hand\n6: Heart Summon a \"Miraculous\" doll from your Deck"
+              }
+            },
+            {
+              "blueprint_panel_id": "136cde28-d6bc-43f0-b87b-b674fe56d025",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Ability ✦ Skill"
+              }
+            },
+            {
+              "blueprint_panel_id": "a4f20cdc-774f-48c9-8cb6-881c82f8d746",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Miraculous Fortune.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "37df99b0-e27f-4d7a-a733-384c38907c1d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Miraculous Fortune"
+              }
+            },
+            {
+              "blueprint_panel_id": "a0ebe047-9efa-4bb2-a6e0-a127b5b124e1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Wind"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "c0a8dcf0-ce44-40dd-a904-08d8f2028a3e",
+          "panels": [
+            {
+              "blueprint_panel_id": "cd3bd888-30b9-40b2-bb51-48ae097d9181",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "5329642f-6625-4b02-981e-b07ead3bf2a5",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "c7a6f685-36e2-4b80-bc42-346edfa0e31b",
+          "panels": [
+            {
+              "blueprint_panel_id": "c91167a0-b98a-4316-a94a-f8d9bd9c041e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only activate\"Miraculous Sense\" once per turn.</b>\n① Add 2 \"Miraculous\" curios from your Deck to your hand\n② If an allied \"Miraculous\" doll would be moved by a card effect, you can expel this card from your HZ instead and give that doll [<i>Heavy</i>] until the end of this turn.\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "136cde28-d6bc-43f0-b87b-b674fe56d025",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Ability ✦ Skill"
+              }
+            },
+            {
+              "blueprint_panel_id": "a4f20cdc-774f-48c9-8cb6-881c82f8d746",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Miraculous Sense.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "37df99b0-e27f-4d7a-a733-384c38907c1d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Miraculous Sense"
+              }
+            },
+            {
+              "blueprint_panel_id": "a0ebe047-9efa-4bb2-a6e0-a127b5b124e1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Light"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "c0a8dcf0-ce44-40dd-a904-08d8f2028a3e",
+          "panels": [
+            {
+              "blueprint_panel_id": "cd3bd888-30b9-40b2-bb51-48ae097d9181",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

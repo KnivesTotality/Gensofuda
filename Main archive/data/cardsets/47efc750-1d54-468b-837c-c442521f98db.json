@@ -1,0 +1,317 @@
+{
+  "version": 2.12,
+  "cardset_id": "47efc750-1d54-468b-837c-c442521f98db",
+  "name": "Cazielos Curio",
+  "blueprint_id": "73751641-b053-40a6-b092-627013e3ebb0",
+  "hint_order_index": 63,
+  "cards": [
+    {
+      "card_id": "95ebcb63-9181-4af4-b7ee-46e58b918c16",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "c7a6f685-36e2-4b80-bc42-346edfa0e31b",
+          "panels": [
+            {
+              "blueprint_panel_id": "c91167a0-b98a-4316-a94a-f8d9bd9c041e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only activate each effect of \"Cazielos Quest\" once per turn</b>\n1)Add a \"Cazielos\" Border from your deck to your hand, then if an opponent controls a doll add a \"Cazielos\" doll from your deck to your hand\n2)If you capture an opponent's spell card(s) while this card is in your HZ: You can expell this card; Gain 2 spirit for each spell card that was captured"
+              }
+            },
+            {
+              "blueprint_panel_id": "136cde28-d6bc-43f0-b87b-b674fe56d025",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Ability/Skill"
+              }
+            },
+            {
+              "blueprint_panel_id": "a4f20cdc-774f-48c9-8cb6-881c82f8d746",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Cazielos Quest2.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "37df99b0-e27f-4d7a-a733-384c38907c1d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Cazielos Quest"
+              }
+            },
+            {
+              "blueprint_panel_id": "a0ebe047-9efa-4bb2-a6e0-a127b5b124e1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Earth"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "c0a8dcf0-ce44-40dd-a904-08d8f2028a3e",
+          "panels": [
+            {
+              "blueprint_panel_id": "cd3bd888-30b9-40b2-bb51-48ae097d9181",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist: Artichoke(Placeholder)"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "89940d84-e393-4763-8582-9d0c4b0c67a4",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "c7a6f685-36e2-4b80-bc42-346edfa0e31b",
+          "panels": [
+            {
+              "blueprint_panel_id": "c91167a0-b98a-4316-a94a-f8d9bd9c041e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use \"Cazielos Medcart\" once per turn</b>\n1)Heart summon a \"Cazielos\" doll from your HZ, then you can equip a \"Cazielos\" Aux doll from your HZ to the summoned doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "136cde28-d6bc-43f0-b87b-b674fe56d025",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Ability/Skill"
+              }
+            },
+            {
+              "blueprint_panel_id": "a4f20cdc-774f-48c9-8cb6-881c82f8d746",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Cazielos Medcart(Bandaid).png"
+              }
+            },
+            {
+              "blueprint_panel_id": "37df99b0-e27f-4d7a-a733-384c38907c1d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Cazielos Medcart"
+              }
+            },
+            {
+              "blueprint_panel_id": "a0ebe047-9efa-4bb2-a6e0-a127b5b124e1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Wind"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "c0a8dcf0-ce44-40dd-a904-08d8f2028a3e",
+          "panels": [
+            {
+              "blueprint_panel_id": "cd3bd888-30b9-40b2-bb51-48ae097d9181",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist: Artichoke"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "d41c68cc-a135-4e32-bf98-35111540bd92",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "49e4e5b9-1ea3-4dc9-b9bb-e39a770c8496",
+          "panels": [
+            {
+              "blueprint_panel_id": "df78c1c0-4feb-4754-8181-b70eabfcecde",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "tint": "#DE8084FF"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "03f69032-4838-452f-a8ba-08d33d8e09c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "d97079f4-615e-49a9-ade2-ffc634786ec3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "tint": "#DEA2A6FF"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "c7a6f685-36e2-4b80-bc42-346edfa0e31b",
+          "panels": [
+            {
+              "blueprint_panel_id": "c91167a0-b98a-4316-a94a-f8d9bd9c041e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use each effect of \"Cazielos Barrelbomb\" once per turn</b>\n1)Target an opposing card: Destroy it\n\n2)If your \"Cazielos\" card destroys a negated opposing doll while this card is in your HZ: You can set this card"
+              }
+            },
+            {
+              "blueprint_panel_id": "136cde28-d6bc-43f0-b87b-b674fe56d025",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Battle/Trick"
+              }
+            },
+            {
+              "blueprint_panel_id": "a4f20cdc-774f-48c9-8cb6-881c82f8d746",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Cazielos BarrelBomb.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "37df99b0-e27f-4d7a-a733-384c38907c1d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Cazielos Barrelbomb"
+              }
+            },
+            {
+              "blueprint_panel_id": "a0ebe047-9efa-4bb2-a6e0-a127b5b124e1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Fire"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "c0a8dcf0-ce44-40dd-a904-08d8f2028a3e",
+          "panels": [
+            {
+              "blueprint_panel_id": "cd3bd888-30b9-40b2-bb51-48ae097d9181",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist: Artichoke(Placeholder)"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "02f3fbb3-08cd-40ad-bc26-eb5a63781d35",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "49e4e5b9-1ea3-4dc9-b9bb-e39a770c8496",
+          "panels": [
+            {
+              "blueprint_panel_id": "df78c1c0-4feb-4754-8181-b70eabfcecde",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "tint": "#DE8084FF"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "03f69032-4838-452f-a8ba-08d33d8e09c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "d97079f4-615e-49a9-ade2-ffc634786ec3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "tint": "#DEA2A6FF"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "c7a6f685-36e2-4b80-bc42-346edfa0e31b",
+          "panels": [
+            {
+              "blueprint_panel_id": "c91167a0-b98a-4316-a94a-f8d9bd9c041e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use each effect of \"Cazielos Shocksnare\" once per turn</b>\n \n1)Target an opposing doll: Negate that doll's effects until the end of this turn, also if it is in POW stance swap it to GRD stance\n\n2)If your \"Cazielos\" card destroys a negated opposing doll while this card is in your HZ: You can set this card"
+              }
+            },
+            {
+              "blueprint_panel_id": "136cde28-d6bc-43f0-b87b-b674fe56d025",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Decoy/Trick"
+              }
+            },
+            {
+              "blueprint_panel_id": "a4f20cdc-774f-48c9-8cb6-881c82f8d746",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Cazielos Shocksnare.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "37df99b0-e27f-4d7a-a733-384c38907c1d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Cazielos Shocksnare"
+              }
+            },
+            {
+              "blueprint_panel_id": "a0ebe047-9efa-4bb2-a6e0-a127b5b124e1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Water"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "c0a8dcf0-ce44-40dd-a904-08d8f2028a3e",
+          "panels": [
+            {
+              "blueprint_panel_id": "cd3bd888-30b9-40b2-bb51-48ae097d9181",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist: Artichoke(Placeholder)"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

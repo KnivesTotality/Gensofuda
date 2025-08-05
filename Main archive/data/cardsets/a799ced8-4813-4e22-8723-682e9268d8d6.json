@@ -1,0 +1,28 @@
+{
+  "version": 2.12,
+  "cardset_id": "a799ced8-4813-4e22-8723-682e9268d8d6",
+  "name": "Generic EX Curio",
+  "blueprint_id": "4946354e-e3f1-4e07-ba3e-945b67aee691",
+  "hint_order_index": 3,
+  "cards": [
+    {
+      "card_id": "0142f609-130c-465f-a66b-e520be26f7f7",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "1404f632-191b-431b-bff7-a3419b2c7a94",
+          "panels": [
+            {
+              "blueprint_panel_id": "eabf06ea-4023-4c49-9713-b238f9f732c4",
+              "rotation": 0
+            },
+            {
+              "blueprint_panel_id": "b1d18c6b-70fa-4114-bed2-6a61cbaff233",
+              "rotation": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,429 @@
+{
+  "version": 2.12,
+  "cardset_id": "6c09c24e-83e6-4c40-804f-2f453a1399d3",
+  "name": "Seven Colored Curio",
+  "blueprint_id": "73751641-b053-40a6-b092-627013e3ebb0",
+  "hint_order_index": 18,
+  "cards": [
+    {
+      "card_id": "db2681fe-b927-4d9a-add6-28f4e6dce81c",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "49e4e5b9-1ea3-4dc9-b9bb-e39a770c8496",
+          "panels": [
+            {
+              "blueprint_panel_id": "df78c1c0-4feb-4754-8181-b70eabfcecde",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "tint": "#DE8084FF"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "03f69032-4838-452f-a8ba-08d33d8e09c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "d97079f4-615e-49a9-ade2-ffc634786ec3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "tint": "#DEA2A6FF"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "c7a6f685-36e2-4b80-bc42-346edfa0e31b",
+          "panels": [
+            {
+              "blueprint_panel_id": "c91167a0-b98a-4316-a94a-f8d9bd9c041e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only activate each effect of \n\"7-Colored Grimoire\" once per turn</b>\n① Add 1 \"7-Colored\" curio from your Deck to your hand, except \"7-Colored Grimoire\"\n② You can expel this card from your HZ; Add 1 \"7-Colored\" Option from your Deck to your hand\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "136cde28-d6bc-43f0-b87b-b674fe56d025",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Ability ✦ Trick"
+              }
+            },
+            {
+              "blueprint_panel_id": "a4f20cdc-774f-48c9-8cb6-881c82f8d746",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/7 Colored Grimoire.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "37df99b0-e27f-4d7a-a733-384c38907c1d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "7-Colored Grimoire"
+              }
+            },
+            {
+              "blueprint_panel_id": "a0ebe047-9efa-4bb2-a6e0-a127b5b124e1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Light"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "c0a8dcf0-ce44-40dd-a904-08d8f2028a3e",
+          "panels": [
+            {
+              "blueprint_panel_id": "cd3bd888-30b9-40b2-bb51-48ae097d9181",
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "15d7f36f-3cea-45f2-b129-72f53d11ab6e",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "c7a6f685-36e2-4b80-bc42-346edfa0e31b",
+          "panels": [
+            {
+              "blueprint_panel_id": "c91167a0-b98a-4316-a94a-f8d9bd9c041e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only activate each effect of \"7-Colored Phalanx\"\nonce per turn.</b>\n① You can Heart Summon up to 3 \"7-Colored\" [<i>Simple</i>] dolls with different names from your hand or HZ. <b>For the rest of this turn you can only Heart Summon \"Puppet\" dolls</b>\n\n② While this card is in the HZ: You can expel this card; Add a \"7-Colored\" option from your HZ to your hand\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "136cde28-d6bc-43f0-b87b-b674fe56d025",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Ability ✦ Skill"
+              }
+            },
+            {
+              "blueprint_panel_id": "a4f20cdc-774f-48c9-8cb6-881c82f8d746",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/7-Colored Phalanx.png",
+                "offset": "0, -0.02816374"
+              }
+            },
+            {
+              "blueprint_panel_id": "37df99b0-e27f-4d7a-a733-384c38907c1d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "7-Colored Phalanx"
+              }
+            },
+            {
+              "blueprint_panel_id": "a0ebe047-9efa-4bb2-a6e0-a127b5b124e1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Metal"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "c0a8dcf0-ce44-40dd-a904-08d8f2028a3e",
+          "panels": [
+            {
+              "blueprint_panel_id": "cd3bd888-30b9-40b2-bb51-48ae097d9181",
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "56301fe2-5212-442f-bdcc-2b8e719b611a",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "49e4e5b9-1ea3-4dc9-b9bb-e39a770c8496",
+          "panels": [
+            {
+              "blueprint_panel_id": "df78c1c0-4feb-4754-8181-b70eabfcecde",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "tint": "#8080DEFF"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "03f69032-4838-452f-a8ba-08d33d8e09c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "d97079f4-615e-49a9-ade2-ffc634786ec3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "tint": "#B5B5F2FF"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "c7a6f685-36e2-4b80-bc42-346edfa0e31b",
+          "panels": [
+            {
+              "blueprint_panel_id": "c91167a0-b98a-4316-a94a-f8d9bd9c041e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>Equip only to a [<i>Simple</i>] doll. It can only have 1 Option equipped to it.</b>\n① Equipped doll gains +1500 POW\n\n② <b>A \"7-Colored Puppet\" doll equipped with this card gains the following effects—</b>\n● Once per turn, during the Main or Battle phase (<i>Bullet</i>): You can destroy the first card in front of this card\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "136cde28-d6bc-43f0-b87b-b674fe56d025",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Option ✦ Skill"
+              }
+            },
+            {
+              "blueprint_panel_id": "a4f20cdc-774f-48c9-8cb6-881c82f8d746",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/7 Colored Spears.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "37df99b0-e27f-4d7a-a733-384c38907c1d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "7-Colored Spears"
+              }
+            },
+            {
+              "blueprint_panel_id": "a0ebe047-9efa-4bb2-a6e0-a127b5b124e1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Metal"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "c0a8dcf0-ce44-40dd-a904-08d8f2028a3e",
+          "panels": [
+            {
+              "blueprint_panel_id": "cd3bd888-30b9-40b2-bb51-48ae097d9181",
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "2c533463-7326-4b49-9f64-b1a2f4bbb79e",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "49e4e5b9-1ea3-4dc9-b9bb-e39a770c8496",
+          "panels": [
+            {
+              "blueprint_panel_id": "df78c1c0-4feb-4754-8181-b70eabfcecde",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "tint": "#8080DEFF"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "03f69032-4838-452f-a8ba-08d33d8e09c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "d97079f4-615e-49a9-ade2-ffc634786ec3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "tint": "#B5B5F2FF"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "c7a6f685-36e2-4b80-bc42-346edfa0e31b",
+          "panels": [
+            {
+              "blueprint_panel_id": "c91167a0-b98a-4316-a94a-f8d9bd9c041e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>Equip only to a [<i>Simple</i>] doll. It can only have 1 Option equipped to it.</b>\n① Equipped doll gains +1500 GRD\n\n② <b>A \"7-Colored Puppet\" doll equipped with this card gains the following effect—</b>\n● Once per turn, during the Main or Battle phase (<i>Bullet</i>): You can drag an adjacent card to another zone adjacent to this card\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "136cde28-d6bc-43f0-b87b-b674fe56d025",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Option ✦ Skill"
+              }
+            },
+            {
+              "blueprint_panel_id": "a4f20cdc-774f-48c9-8cb6-881c82f8d746",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/7 Colored Sabers.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "37df99b0-e27f-4d7a-a733-384c38907c1d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "7-Colored Sabers"
+              }
+            },
+            {
+              "blueprint_panel_id": "a0ebe047-9efa-4bb2-a6e0-a127b5b124e1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Metal"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "c0a8dcf0-ce44-40dd-a904-08d8f2028a3e",
+          "panels": [
+            {
+              "blueprint_panel_id": "cd3bd888-30b9-40b2-bb51-48ae097d9181",
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "c4624f02-c125-4ca1-80f8-1e3a85eab516",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "49e4e5b9-1ea3-4dc9-b9bb-e39a770c8496",
+          "panels": [
+            {
+              "blueprint_panel_id": "df78c1c0-4feb-4754-8181-b70eabfcecde",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "tint": "#8080DEFF"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "03f69032-4838-452f-a8ba-08d33d8e09c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "d97079f4-615e-49a9-ade2-ffc634786ec3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "tint": "#B5B5F2FF"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "c7a6f685-36e2-4b80-bc42-346edfa0e31b",
+          "panels": [
+            {
+              "blueprint_panel_id": "c91167a0-b98a-4316-a94a-f8d9bd9c041e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>Equip only to a [<i>Simple</i>] doll. It can only have 1 Option equipped to it.</b>\n① Equipped doll gains +1000 POW/+1000 GRD\n\n② <b>A \"7-Colored Puppet\" doll equipped with this card gains the following effect—</b>\n● Once per turn, during the Main or Battle phase (<i>Bullet</i>): You can target a card an opponent controls; Negate that card's effects until the end of the turn\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "136cde28-d6bc-43f0-b87b-b674fe56d025",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Option ✦ Skill"
+              }
+            },
+            {
+              "blueprint_panel_id": "a4f20cdc-774f-48c9-8cb6-881c82f8d746",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/7 Colored Shots.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "37df99b0-e27f-4d7a-a733-384c38907c1d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "7-Colored Shots"
+              }
+            },
+            {
+              "blueprint_panel_id": "a0ebe047-9efa-4bb2-a6e0-a127b5b124e1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Metal"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "c0a8dcf0-ce44-40dd-a904-08d8f2028a3e",
+          "panels": [
+            {
+              "blueprint_panel_id": "cd3bd888-30b9-40b2-bb51-48ae097d9181",
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

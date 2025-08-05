@@ -1,0 +1,68 @@
+{
+  "version": 2.12,
+  "cardset_id": "be731f1e-7fc6-406b-841b-f65799d93659",
+  "name": "Seven Colored Stage",
+  "blueprint_id": "d5b5430e-bea0-4d14-8b00-188c052965d2",
+  "hint_order_index": 20,
+  "cards": [
+    {
+      "card_id": "57d2b61c-1bb4-4851-a7cf-145c0ce974ae",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "43805468-f8a6-48ba-b64a-2db64263771a",
+          "panels": [
+            {
+              "blueprint_panel_id": "19b57499-70f7-462e-b0d0-1b835bddf5c6",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "① When this card is activated: You can Heart Summon a \"7-Colored Puppet\" doll from your Deck.\n② Once per turn: You can choose a \"Puppet\" doll you control; Drag it to another zone\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "cdccbcef-6258-42e8-b5c2-bd7c5a0c857b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Passive/Skill"
+              }
+            },
+            {
+              "blueprint_panel_id": "e8f726c9-2f62-47ee-a602-b31dbafabfde",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1500"
+              }
+            },
+            {
+              "blueprint_panel_id": "079f903b-2be5-4ab1-a279-ebc05289f121",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/7 Colored Strings.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "b1b07532-0110-49ca-a9f4-17e07fae5082",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "7-Colored Strings"
+              }
+            },
+            {
+              "blueprint_panel_id": "487faada-80ca-42d4-9152-4b4ace22b69d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Metal"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

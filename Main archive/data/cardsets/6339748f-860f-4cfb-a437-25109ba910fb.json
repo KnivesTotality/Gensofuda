@@ -1,0 +1,143 @@
+{
+  "version": 2.12,
+  "cardset_id": "6339748f-860f-4cfb-a437-25109ba910fb",
+  "name": "ATAI",
+  "blueprint_id": "22bf5437-b72c-4737-880b-d32fdc39f90f",
+  "hint_order_index": 73,
+  "cards": [
+    {
+      "card_id": "236d5c67-de14-4a6c-b97a-fd390307fd68",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of \"ATAI WA HAJIME\" once per turn.</b>\n1)When this doll is summoned: You can choose 1 of the following effects-\n*Target an opposing doll; Negate it\n*Add an \"ATAI\" card from your deck to your hand"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Frost/Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "ATAI WA HAJIME"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Water"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "43630a77-ccf7-477b-a798-6356511f8db7",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use each effect of\n\"ATAI NO TOMODACHI\" once per turn.</b>\n1)(Bullet):Choose an \"ATAI\" doll you control; Warp it to another zone you control"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Frost/Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2500"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "6"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "ATAI NO TOMODACHI"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Wind"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

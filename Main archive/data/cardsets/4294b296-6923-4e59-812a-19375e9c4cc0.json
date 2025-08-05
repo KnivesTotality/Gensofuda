@@ -1,0 +1,436 @@
+{
+  "version": 2.12,
+  "cardset_id": "4294b296-6923-4e59-812a-19375e9c4cc0",
+  "name": "Cazielos EX",
+  "blueprint_id": "b583a74c-a528-4317-b05c-5895bd956276",
+  "hint_order_index": 64,
+  "cards": [
+    {
+      "card_id": "d81976c4-6c44-4d5f-8cfc-44355b071684",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "1fd7aea8-0edc-4ffb-9b87-611dbf87bce6",
+          "panels": [
+            {
+              "blueprint_panel_id": "3a9c1acc-d1b1-4b63-8292-1a7a24d48625",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>[ Armed 4 / Heavy]\nYou can only use the effect of \"Cazielos Sunny Agnastodon\" once per turn</b>\n1) If this card is summoned:You can detach an option from this card then target the opposing doll(s) with the highest power; Push those cards one zone or if they cannot move, destroy them"
+              }
+            },
+            {
+              "blueprint_panel_id": "c497a078-0018-44ca-acad-44a58e75d248",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "\"Cazielos Hotspring Village\""
+              }
+            },
+            {
+              "blueprint_panel_id": "880528e7-574c-45f5-baa3-11216e1aa95c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Beast/Geo/Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "59a829d3-e713-4b93-8a14-3ba2d3fc11c1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2500"
+              }
+            },
+            {
+              "blueprint_panel_id": "8fd9e3da-ff3d-4008-942b-e3009040807a",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "32b8897a-9e2e-4178-8bd1-81eb7c41f055",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Cazielos Sunny Agnastodon.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "c163cc06-6e67-4adc-91c0-41a985ff8ea0",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Geo 6"
+              }
+            },
+            {
+              "blueprint_panel_id": "0a176c40-b910-4308-91d7-ba87b50e7537",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Cazielos Sunny Agnastodon"
+              }
+            },
+            {
+              "blueprint_panel_id": "6095c6bb-8d41-4f34-b4c4-323a9cefe299",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Fire"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "a54cab84-1bc3-4dcd-92f2-4def527ea780",
+          "panels": [
+            {
+              "blueprint_panel_id": "630574c3-c246-44b8-835e-37f4c4acbfe4",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist: Artichoke(Placeholder)"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "c9d003ff-c05e-426a-b860-b2b58009d97d",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "1fd7aea8-0edc-4ffb-9b87-611dbf87bce6",
+          "panels": [
+            {
+              "blueprint_panel_id": "3a9c1acc-d1b1-4b63-8292-1a7a24d48625",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>[ Armed 1/ Stream]\nYou can only activate the effect of\n\"Cazielos Drizzle Delugios\" once per turn</b>\n1) If this card is summoned: Target up to two \"Cazielos\" cards in your HZ; Add those cards to their owner's hand"
+              }
+            },
+            {
+              "blueprint_panel_id": "c497a078-0018-44ca-acad-44a58e75d248",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "\"Cazielos Hotspring Village\""
+              }
+            },
+            {
+              "blueprint_panel_id": "880528e7-574c-45f5-baa3-11216e1aa95c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Wing/Geo/Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "59a829d3-e713-4b93-8a14-3ba2d3fc11c1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1300"
+              }
+            },
+            {
+              "blueprint_panel_id": "8fd9e3da-ff3d-4008-942b-e3009040807a",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1300"
+              }
+            },
+            {
+              "blueprint_panel_id": "32b8897a-9e2e-4178-8bd1-81eb7c41f055",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Cazielos Drizzle Delugios.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "c163cc06-6e67-4adc-91c0-41a985ff8ea0",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Geo 7"
+              }
+            },
+            {
+              "blueprint_panel_id": "0a176c40-b910-4308-91d7-ba87b50e7537",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Cazielos Drizzle Delugios"
+              }
+            },
+            {
+              "blueprint_panel_id": "6095c6bb-8d41-4f34-b4c4-323a9cefe299",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Water"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "a54cab84-1bc3-4dcd-92f2-4def527ea780",
+          "panels": [
+            {
+              "blueprint_panel_id": "630574c3-c246-44b8-835e-37f4c4acbfe4",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist: Artichoke(Placeholder)"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "1914e1e2-26f1-4924-b1e3-6815509eb82d",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "1fd7aea8-0edc-4ffb-9b87-611dbf87bce6",
+          "panels": [
+            {
+              "blueprint_panel_id": "3a9c1acc-d1b1-4b63-8292-1a7a24d48625",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>[ Armed 1 ]\nYou can only use the effect of\n\"Cazielos Aurora Bhavaagradon\" once per turn</b>\n1) If this card is summoned: You can detach an option from this card then target the opposing doll(s) with the highest POW; Destroy those cards"
+              }
+            },
+            {
+              "blueprint_panel_id": "c497a078-0018-44ca-acad-44a58e75d248",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "\"Cazielos Desert Island\""
+              }
+            },
+            {
+              "blueprint_panel_id": "880528e7-574c-45f5-baa3-11216e1aa95c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Serpent/Geo/Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "59a829d3-e713-4b93-8a14-3ba2d3fc11c1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "8fd9e3da-ff3d-4008-942b-e3009040807a",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2000"
+              }
+            },
+            {
+              "blueprint_panel_id": "32b8897a-9e2e-4178-8bd1-81eb7c41f055",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Cazielos Aurora Bhavaagradon.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "c163cc06-6e67-4adc-91c0-41a985ff8ea0",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Geo 8"
+              }
+            },
+            {
+              "blueprint_panel_id": "0a176c40-b910-4308-91d7-ba87b50e7537",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Cazielos Aurora Bhavaagradon"
+              }
+            },
+            {
+              "blueprint_panel_id": "6095c6bb-8d41-4f34-b4c4-323a9cefe299",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Earth"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "a54cab84-1bc3-4dcd-92f2-4def527ea780",
+          "panels": [
+            {
+              "blueprint_panel_id": "630574c3-c246-44b8-835e-37f4c4acbfe4",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist: Artichoke(Placeholder)"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "796bc587-67fa-4cf6-b514-e0845805b806",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "1fd7aea8-0edc-4ffb-9b87-611dbf87bce6",
+          "panels": [
+            {
+              "blueprint_panel_id": "3a9c1acc-d1b1-4b63-8292-1a7a24d48625",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>[ Armed 2 / Stream]\nYou can only use each effect of \"Cazielos Typhoon Galviathan\" once per turn.</b>\n1) If this card is summoned: You can detach an option from this card then target the opposing doll(s) with the lowest POW; Negate those card's effects until the end of this turn also you can swap them to guard stance"
+              }
+            },
+            {
+              "blueprint_panel_id": "c497a078-0018-44ca-acad-44a58e75d248",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "\"Cazielos Desert Island\""
+              }
+            },
+            {
+              "blueprint_panel_id": "880528e7-574c-45f5-baa3-11216e1aa95c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Surf/Geo/Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "59a829d3-e713-4b93-8a14-3ba2d3fc11c1",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1900"
+              }
+            },
+            {
+              "blueprint_panel_id": "8fd9e3da-ff3d-4008-942b-e3009040807a",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1900"
+              }
+            },
+            {
+              "blueprint_panel_id": "32b8897a-9e2e-4178-8bd1-81eb7c41f055",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Cazielos Typhoon Galviathan.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "c163cc06-6e67-4adc-91c0-41a985ff8ea0",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Geo 9"
+              }
+            },
+            {
+              "blueprint_panel_id": "0a176c40-b910-4308-91d7-ba87b50e7537",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Cazielos Typhoon Galviathan"
+              }
+            },
+            {
+              "blueprint_panel_id": "6095c6bb-8d41-4f34-b4c4-323a9cefe299",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Wind"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "a54cab84-1bc3-4dcd-92f2-4def527ea780",
+          "panels": [
+            {
+              "blueprint_panel_id": "630574c3-c246-44b8-835e-37f4c4acbfe4",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist: Artichoke(Placeholder)"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "5a97cd36-4a09-4a02-8fa7-1625482ab73c",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "1fd7aea8-0edc-4ffb-9b87-611dbf87bce6",
+          "panels": [
+            {
+              "blueprint_panel_id": "880528e7-574c-45f5-baa3-11216e1aa95c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Prayer/Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "c163cc06-6e67-4adc-91c0-41a985ff8ea0",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Geo 10"
+              }
+            },
+            {
+              "blueprint_panel_id": "0a176c40-b910-4308-91d7-ba87b50e7537",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Cazielos Foggy Umbracorn"
+              }
+            },
+            {
+              "blueprint_panel_id": "6095c6bb-8d41-4f34-b4c4-323a9cefe299",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Dark"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "version": 2.12,
+  "cardset_id": "a8fc3570-7743-44a9-82da-eff7401b6d61",
+  "name": "Cazielos Passive",
+  "blueprint_id": "d5b5430e-bea0-4d14-8b00-188c052965d2",
+  "hint_order_index": 65,
+  "cards": [
+    {
+      "card_id": "631a43f0-963b-410e-b88f-d4e4b2d79cff",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "385bee3c-5ecf-4f45-8d8f-f8dc5b0f1a15",
+          "panels": [
+            {
+              "blueprint_panel_id": "bf03d030-a1c4-495b-a17f-f1876a773f3b",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "tint": "#DE8084FF"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "3c460b23-fa47-4186-af90-59b1bf1e49d3",
+          "panels": [
+            {
+              "blueprint_panel_id": "a97574c2-cd32-4dce-8e68-9924520e47f3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "tint": "#DEA2A6FF"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "43805468-f8a6-48ba-b64a-2db64263771a",
+          "panels": [
+            {
+              "blueprint_panel_id": "19b57499-70f7-462e-b0d0-1b835bddf5c6",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use each effect of \"Cazielos Hotspring Village\" once per turn.</b>\n1)When you activate this card: You can send a \"Cazielos\" doll from your deck to your HZ\n2)During your main phase: You can expell a card from your hand then target a \"Cazielos\" doll in your HZ; Heart summon it"
+              }
+            },
+            {
+              "blueprint_panel_id": "cdccbcef-6258-42e8-b5c2-bd7c5a0c857b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Border/Passive/Trick"
+              }
+            },
+            {
+              "blueprint_panel_id": "e8f726c9-2f62-47ee-a602-b31dbafabfde",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "079f903b-2be5-4ab1-a279-ebc05289f121",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Cazielos Hotspring Village.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "b1b07532-0110-49ca-a9f4-17e07fae5082",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Cazielos Hotspring Village"
+              }
+            },
+            {
+              "blueprint_panel_id": "487faada-80ca-42d4-9152-4b4ace22b69d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Fire"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "bfe0425f-9fd2-4881-b3f4-1bbddeca4798",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "43805468-f8a6-48ba-b64a-2db64263771a",
+          "panels": [
+            {
+              "blueprint_panel_id": "19b57499-70f7-462e-b0d0-1b835bddf5c6",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use each effect of \"Cazielos Desert Island\" once per turn.</b>\n1)Your \"Cazielos\" EX dolls gain +500 POW/GRD for each Aux doll equipped to it\n2)During the opponent's main or battle phase(Bullet):You can choose a \"Cazielos\" EX doll you control; That doll dashes to an adjacent zone to its side"
+              }
+            },
+            {
+              "blueprint_panel_id": "cdccbcef-6258-42e8-b5c2-bd7c5a0c857b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Border/Passive/Skill"
+              }
+            },
+            {
+              "blueprint_panel_id": "e8f726c9-2f62-47ee-a602-b31dbafabfde",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "079f903b-2be5-4ab1-a279-ebc05289f121",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Cazielos Desert Island.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "b1b07532-0110-49ca-a9f4-17e07fae5082",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Cazielos Desert Island"
+              }
+            },
+            {
+              "blueprint_panel_id": "487faada-80ca-42d4-9152-4b4ace22b69d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Earth"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

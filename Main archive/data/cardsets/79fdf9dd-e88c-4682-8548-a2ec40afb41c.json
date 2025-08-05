@@ -1,0 +1,3886 @@
+{
+  "version": 2.12,
+  "cardset_id": "79fdf9dd-e88c-4682-8548-a2ec40afb41c",
+  "name": "Generic Doll",
+  "blueprint_id": "22bf5437-b72c-4737-880b-d32fdc39f90f",
+  "hint_order_index": 5,
+  "cards": [
+    {
+      "card_id": "20df8903-2ca4-4b8d-adec-456de7dc69a2",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>This doll cannot be Spirit Summoned except in response to an opponent's doll being summoned while this card is set.</b>\nWhen this doll is Spirit Summoned: You can destroy this doll, then destroy all dolls onstage\n<b>[Hidden] </b>"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Nether⭒⭒⭒⭒ ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1000"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "400"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Ship Wrecker.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "4"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Ship Wrecker"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Water"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "9d786cac-1875-4895-af04-e63eaac0b7a5",
+          "panels": [
+            {
+              "blueprint_panel_id": "503714d4-69d3-4424-a2e7-42eed897a97b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "946b51dd-e755-483e-b45d-032f7a611276",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "① While this card is in the danger zone, opponents cannot attack your other dolls\n② When an opponent declares an attack: You can Heart Summon this doll from your hand to your danger zone, \nthen it gains GRD equal to the attacking doll's POW until the end of this turn\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Gear ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "300"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "300"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Sacrificial Doll.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Sacrificial Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Metal"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "9d786cac-1875-4895-af04-e63eaac0b7a5",
+          "panels": [
+            {
+              "blueprint_panel_id": "503714d4-69d3-4424-a2e7-42eed897a97b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "70102fd7-4559-41aa-a69f-c6bee5eb2bd3",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>This card cannot be Spirit Summoned on an opponent's turn. </b>\n① This card cannot be destroyed by battle the turn it is flipped up\n② Dolls adjacent to this doll are changed to guard stance, also their activated effects are negated\n<b>[Hidden]</b>"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Frost ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "0"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2000"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Frozen Frog.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Frozen Frog"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Water"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "9d786cac-1875-4895-af04-e63eaac0b7a5",
+          "panels": [
+            {
+              "blueprint_panel_id": "503714d4-69d3-4424-a2e7-42eed897a97b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "03298e48-7bb1-4c4b-8bfd-b4e8e8f73f77",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>Can only be summoned on your turn.\nYou cannot Heart Summon dolls the turn you activate the effect of \"Shot of Gourd\", except during the Battle Phase.</b>\nIf this card is summoned: You can expel this card, then draw 3 cards\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Sin ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "0"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "0"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Shot of Gourd.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Shot of Gourd"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Fire"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "9d786cac-1875-4895-af04-e63eaac0b7a5",
+          "panels": [
+            {
+              "blueprint_panel_id": "503714d4-69d3-4424-a2e7-42eed897a97b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "7e26ab9f-f0f0-44c9-86fc-3cdf55509230",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of \"Inch-High Samurai\" once per turn.</b>\n① If an opponent summoned 5 or more dolls this turn (<i>Bullet</i>): You can tribute as many dolls onstage as possible, then Heart Summon this card from your hand to your danger zone and an \"Amanojaku\" from your Deck or HZ to an opponent's danger zone\n② This card cannot be targeted by doll effects\n③ If this card is destroyed: You can choose an opposing \"Amanojaku\"; Destroy it"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Fighter ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2500"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "0"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Inchi High Samurai.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "6"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "INCH-HIGH SAMURAI"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Light"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "9d786cac-1875-4895-af04-e63eaac0b7a5",
+          "panels": [
+            {
+              "blueprint_panel_id": "503714d4-69d3-4424-a2e7-42eed897a97b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "3b59b7b9-cba6-4a22-ab25-e69dd5eacb8f",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>Can only be summoned in Guard stance. </b>\nOnce per turn, during an opponent's turn (<i>Bullet</i>): You can target a doll; Give that doll [<i>Reverse</i>] and negate its effects\n<b>[Reverse] </b>"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Sin ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "0"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2500"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Amanojaku.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "9"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Amanojaku"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Dark"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "9d786cac-1875-4895-af04-e63eaac0b7a5",
+          "panels": [
+            {
+              "blueprint_panel_id": "503714d4-69d3-4424-a2e7-42eed897a97b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "a91639b4-cca4-4398-818b-a23fce30a921",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "During your Main Phase, if this is the only card in your hand and you control no dolls: You can target a zone you control; Destroy all cards in that zone and surrounding it, also, after that Heart Summon this card to that zone\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Blaze ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "4000"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "4000"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Final Blaster.png",
+                "offset": "-0.008867038, -0.04839712"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "12"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Final Blaster"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Fire"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "9d786cac-1875-4895-af04-e63eaac0b7a5",
+          "panels": [
+            {
+              "blueprint_panel_id": "503714d4-69d3-4424-a2e7-42eed897a97b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "14ec097c-acab-4c8b-bbc0-6de13ce5794b",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>Must first be Spirit Summoned for 12 Spirit.\n[Heavy]</b>"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Fighter ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "12000"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "12000"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Hells strongest.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "12"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Hell's Strongest"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Earth"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "9d786cac-1875-4895-af04-e63eaac0b7a5",
+          "panels": [
+            {
+              "blueprint_panel_id": "503714d4-69d3-4424-a2e7-42eed897a97b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "b769e26a-7443-4112-aa3f-0b9677362e96",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only summon \"Hungry Centipede\" with its own effect once per turn.</b>\n① If 2 or more curios are on the stage you can Heart Summon this card from your hand\n② Once per turn, during your Main Phase: You can target a curio on the stage; Equip it to this card\n③ This doll gains +1000 POW for each option equipped to it by it's own effect\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Bug ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2500"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "100"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/ThanksfortheGrub1.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "7"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Hungry Centipede"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Earth"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "9d786cac-1875-4895-af04-e63eaac0b7a5",
+          "panels": [
+            {
+              "blueprint_panel_id": "503714d4-69d3-4424-a2e7-42eed897a97b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "fedeaf74-1b01-4f6d-a531-8a9a7ee09ddc",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "\n① This doll is every doll class\n② When this card is summoned: You can add a \"Cross Magica\" card from your Deck to your hand\n<b>[Invader]</b>"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Slime ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "300"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "300"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/U.F.O..png"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "U.F.O."
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Light"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "9d786cac-1875-4895-af04-e63eaac0b7a5",
+          "panels": [
+            {
+              "blueprint_panel_id": "503714d4-69d3-4424-a2e7-42eed897a97b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "12537a94-7820-4b84-baab-37167df1ae6c",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "① If this card is added to the hand, except by drawing it: Heart Summon it to your danger zone\n② When this card is summoned: Reveal your hand then inflict 500 damage to yourself\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Beast ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "450"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "350"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Mafia Rat.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Mafia Rat"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Earth"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "9d786cac-1875-4895-af04-e63eaac0b7a5",
+          "panels": [
+            {
+              "blueprint_panel_id": "503714d4-69d3-4424-a2e7-42eed897a97b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "edeee339-74f6-4376-8a5a-57f96a3e8b8d",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "① If a \"Mafia\" Card is onstage, you can Heart Summon this doll from your hand\n② If this card is summoned: You can target an opponent; Take control of all \"Mafia Rats\" onstage also, after that inflict 500 damage to that opponent for each Beast doll you control\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Beast ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "850"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Boss Rat.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Boss Rat"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Earth"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "9d786cac-1875-4895-af04-e63eaac0b7a5",
+          "panels": [
+            {
+              "blueprint_panel_id": "503714d4-69d3-4424-a2e7-42eed897a97b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "e2448149-e500-4743-b82e-15ee231f6136",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Once per turn: You can pay 1000 HP; Heart Summon a \"Mad Kyuuri\" from your Deck\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Gear ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "300"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "300"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Doctor Kappa.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Doctor Kappa"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Water"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "9d786cac-1875-4895-af04-e63eaac0b7a5",
+          "panels": [
+            {
+              "blueprint_panel_id": "503714d4-69d3-4424-a2e7-42eed897a97b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "d0fc827c-d771-49c5-9664-d25bf29f8606",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "\n<i>\"THEY CALLED ME MAD! I'LL SHOW THEM! I'LL SHOW THEM ALL!\nAH HA HA HA HA HAAAHHH!!!\n- Doctor Kappa\"</i>\n<b>[Simple]</b>"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Flora ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1400"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1300"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Mad Kyuuri.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "4"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Mad Kyuuri"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Wind"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "9d786cac-1875-4895-af04-e63eaac0b7a5",
+          "panels": [
+            {
+              "blueprint_panel_id": "503714d4-69d3-4424-a2e7-42eed897a97b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "de891e66-d11e-4292-bc10-18a11ae70ad2",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>\"They may not seem like it but they are actually the mighty guard of an ancient king. The throne awaits its return...\"</i>\n<b>[Simple]</b>"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Breeze ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "300"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "100"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Kedama.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Kedama"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Wind"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "9d786cac-1875-4895-af04-e63eaac0b7a5",
+          "panels": [
+            {
+              "blueprint_panel_id": "503714d4-69d3-4424-a2e7-42eed897a97b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "c999ea20-27b8-4f5d-b7e0-98d47f170ed2",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>\"How to easily remove the impurities from my ingredients: A natural process by which... (The book seems to have been burned)\"</i>\n<b>[Simple] ⋆ [Yin]</b>"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Hex ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1000"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1000"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Cooked Book.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "-3"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Cooked Book"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Fire"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "9d786cac-1875-4895-af04-e63eaac0b7a5",
+          "panels": [
+            {
+              "blueprint_panel_id": "503714d4-69d3-4424-a2e7-42eed897a97b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "91ec24d0-3d54-4f41-8936-924cdf11fc44",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>\"One day the fairies did play\nWhere they danced the grass would decay\nSo mushrooms did sprout\nand magic seeped out\nfrom a land fit only for fae\"</i>\n<b>[Simple] ⋆ [Yang]</b>"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Flora ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "0"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2100"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Fairy Circle.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "+3"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Fairy Circle"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Dark"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "9d786cac-1875-4895-af04-e63eaac0b7a5",
+          "panels": [
+            {
+              "blueprint_panel_id": "503714d4-69d3-4424-a2e7-42eed897a97b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "18160e99-e25e-4e51-8a8f-0b857fce26f1",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "(<i>Bullet</i>): You can send this card from your hand or stage to the HZ, then target a doll onstage; Negate that doll's effects until the end of the turn\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Gear ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Diamond Snowball(Cirno+Submarine).png",
+                "fit_mode": "stretch",
+                "offset": "0.002661519, -0.08134585"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Diamond Snowball"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Water"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "9d786cac-1875-4895-af04-e63eaac0b7a5",
+          "panels": [
+            {
+              "blueprint_panel_id": "503714d4-69d3-4424-a2e7-42eed897a97b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist:Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "8d0cfe2e-b801-45f5-b375-4c0941249fd2",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of \"Ruby Crown\"once per turn.</b>\nWhen a card or effect is activated that includes any of the listed effects (<i>Bullet</i>): You can send this card from your hand or stage to the HZ; Negate that activation\n● Add a card to a player's hand\n● Heart summon a card from a Main Deck\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Gear ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Ruby Crown(less cursed).png"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "-3"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Ruby Crown"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Fire"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "9d786cac-1875-4895-af04-e63eaac0b7a5",
+          "panels": [
+            {
+              "blueprint_panel_id": "503714d4-69d3-4424-a2e7-42eed897a97b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist:Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "a91653be-58e8-44d5-ba5a-b026b4015550",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of \"Jade Sunflower\" once per turn.</b>\nWhen a card or effect is activated that would send a card to the HZ or OZ (<i>Bullet</i>): You can send this card from your hand or stage to the HZ; Negate that activation\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Gear ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Jade Sunflower.png",
+                "offset": "-0.005317387, -0.02968238"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Jade Sunflower"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Earth"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "9d786cac-1875-4895-af04-e63eaac0b7a5",
+          "panels": [
+            {
+              "blueprint_panel_id": "503714d4-69d3-4424-a2e7-42eed897a97b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "31bf1db9-7482-47b7-b567-92ec0ad6a9e1",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only activate each effect of \"Crystal Sakura\" once per turn.</b>\nWhen this card is summoned: You can expel all cards in your hand (if any), then Heart Summon 2 Gear dolls with 900 GRD from your deck\n<b>[YinYang]</b>"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Gear ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Crystal Sakura.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "± 3"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Crystal Sakura"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Wind"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "9d786cac-1875-4895-af04-e63eaac0b7a5",
+          "panels": [
+            {
+              "blueprint_panel_id": "503714d4-69d3-4424-a2e7-42eed897a97b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "0d596e58-1c35-4a20-81c1-80cf38d73ecf",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use each effect of \n\"Onyx Chrysalis\" once per turn. </b>\n① If this card is summoned: You can Cross Summon or Harmonic Summon a \"Titaniam\" or \"Obsideron\" doll by expelling components from your hand, stage or HZ\n② During the Main Phase: You can expel this card from your HZ\n<b>[YinYang]</b>"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Gear ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Onyx Chrysalis.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "± 3"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Onyx Chrysalis"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Dark"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "9d786cac-1875-4895-af04-e63eaac0b7a5",
+          "panels": [
+            {
+              "blueprint_panel_id": "503714d4-69d3-4424-a2e7-42eed897a97b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "0cc7b716-db64-46c1-8464-29bba1079efd",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of \"Moonstone Silence\" once per turn.</b>\nWhen a card or effect is activated that includes any of the listed effects (Bullet): You can send this card from your hand or stage to the HZ; Negate that activation\n● Negate the activation of a card/effect\n● Negate a card/effect\n<b>[Yang]</b>"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Gear ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Moonstone Silence(Luna Child+Space Shuttle).png",
+                "fit_mode": "stretch",
+                "offset": "0.01063482, -0.08135646"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "+3"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Moonstone Silence"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Light"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "9d786cac-1875-4895-af04-e63eaac0b7a5",
+          "panels": [
+            {
+              "blueprint_panel_id": "503714d4-69d3-4424-a2e7-42eed897a97b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "c2341dc9-f9d4-4e6e-bb80-e02bc9df3cbb",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of \n\"Sunstone Flare\" once per turn.</b>\nWhen a card or effect is activated that includes any of the listed effects (<i>Bullet</i>): You can send this card from your hand or stage to the HZ; Negate that activation\n● Set and/or flip a card\n● Heart Summon a card from an HZ\n<b>[Yang]</b>"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Gear ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Sunstone Flare(Sunny Milk + Helicopter with Beam light).png",
+                "fit_mode": "stretch",
+                "zoom": 1.0,
+                "offset": "0.001776222, -0.06266282"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "+3"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Sunstone Flare"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Light"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "9d786cac-1875-4895-af04-e63eaac0b7a5",
+          "panels": [
+            {
+              "blueprint_panel_id": "503714d4-69d3-4424-a2e7-42eed897a97b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist:Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "e0b4027b-7ddb-4bdf-96c3-9828f91df200",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of\n\"Star Sapphire\" once per turn.</b>\nWhen a card or effect is activated that targets a card(s) or zone(s) (<i>Bullet</i>): You can send this card from your hand or stage to the HZ; Negate that activation\n<b>[Yang]</b>"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Gear ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Star Sapphire.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "+3"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Sapphire Star"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Light"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "9d786cac-1875-4895-af04-e63eaac0b7a5",
+          "panels": [
+            {
+              "blueprint_panel_id": "503714d4-69d3-4424-a2e7-42eed897a97b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "0d7e3df2-b1ea-42ec-98ce-4083ee95b6be",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of \n\"Topaz Photon\" once per turn.</b>\nWhen a Spell Card effect is activated (<i>Bullet</i>): You can send this card from your hand or stage to the HZ; Negate that activation\n<b>[Yang]</b>"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Gear ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Topaz Photon.png",
+                "offset": "0, 0.0626628"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "+3"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Topaz Photon"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Light"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "9d786cac-1875-4895-af04-e63eaac0b7a5",
+          "panels": [
+            {
+              "blueprint_panel_id": "503714d4-69d3-4424-a2e7-42eed897a97b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "8e896160-ed9f-4059-b0e6-841af23d487c",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "(<i>Bullet</i>): You can target a card in an HZ, then send this card from your hand or stage to the HZ; Expel that target\n<b>[Yin]</b>\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Gear ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Jet Shadow(Dark).png",
+                "offset": "0.005317387, -0.05276867"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "-3"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Jet Shadow"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Dark"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "9d786cac-1875-4895-af04-e63eaac0b7a5",
+          "panels": [
+            {
+              "blueprint_panel_id": "503714d4-69d3-4424-a2e7-42eed897a97b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "4eb1e3d7-717e-41fe-bc9a-6c126835116b",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of\n\"Amber Siren\" once per turn.</b>\nWhen an opponent grazes or activates a card or effect that would move a card (<i>Bullet</i>): You send this card from your hand or stage to the HZ; Negate that graze/activation\n<b>[Yin]</b>"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Gear ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Amber Siren.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "-3"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Amber Siren"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Dark"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "9d786cac-1875-4895-af04-e63eaac0b7a5",
+          "panels": [
+            {
+              "blueprint_panel_id": "503714d4-69d3-4424-a2e7-42eed897a97b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "37e7d02e-5fb4-41e9-bcf1-613f8a4a22f2",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of \"Emerald Flash\" once per turn.</b>\nWhen a card or effect is activated from the stage (<i>Bullet</i>): You can send this card from your hand or stage to the HZ; Destroy the activated card\n<b>[Yin]</b>"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Gear ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Emerald Flash(Wriggle+Bike).png",
+                "fit_mode": "stretch",
+                "zoom": 1.0,
+                "offset": "0.01152014, -0.07918119"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "-3"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Emerald Flash"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Light"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "9d786cac-1875-4895-af04-e63eaac0b7a5",
+          "panels": [
+            {
+              "blueprint_panel_id": "503714d4-69d3-4424-a2e7-42eed897a97b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "1398192d-5ce0-465a-80bf-320db954e4ea",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the ① effect of \"The Red Rider\" once per turn.</b>\n① When this doll is Spirit Summoned: You can add a Level 4 or lower Dao from your Deck to your hand\n② N/A"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Sin ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "200"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1100"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "-2"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "The Red Rider"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Dark"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "b96a1951-42f4-4a76-8394-45ecb8ae3b56",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>This card cannot be spirit summoned. To Heart Summon this card, you must tribute 4 dolls with different elements. If this card inflicts battle damage to an opponent, that player loses the Match.</b>"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Legend ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "420"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "69"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/God of cool tricks.png",
+                "zoom": 1.0,
+                "offset": "0.001773408, -0.05499672"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "4"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "God of Cool Tricks"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Light"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "9d786cac-1875-4895-af04-e63eaac0b7a5",
+          "panels": [
+            {
+              "blueprint_panel_id": "503714d4-69d3-4424-a2e7-42eed897a97b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Matsuru Tri</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "508d16bd-367c-4c01-b462-30c1115ddea4",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "(<i>Bullet</i>): You can send this card from your hand or stage to the HZ, then target a doll onstage; Negate that doll's effects until the end of the turn\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Gear ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/DiamondSnowball(99bowl).png",
+                "fit_mode": "stretch"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Diamond Snowball"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Water"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "9d786cac-1875-4895-af04-e63eaac0b7a5",
+          "panels": [
+            {
+              "blueprint_panel_id": "503714d4-69d3-4424-a2e7-42eed897a97b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: 99Bowl</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "35ddff34-3e19-445e-83f6-0cf80cb4e72a",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of \"Ruby Crown\"once per turn.</b>\nWhen a card or effect is activated that includes any of the listed effects (<i>Bullet</i>): You can send this card from your hand or stage to the HZ; Negate that activation\n● Add a card to a player's hand\n● Heart summon a card from a Main Deck\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Gear ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Ruby Crown 99bowl.png",
+                "offset": "0.007093631, -0.07039579"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "-3"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Ruby Crown"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Fire"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "9d786cac-1875-4895-af04-e63eaac0b7a5",
+          "panels": [
+            {
+              "blueprint_panel_id": "503714d4-69d3-4424-a2e7-42eed897a97b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: 99Bowl</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "68366673-45ec-46ce-aa77-b4e8585b02af",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of \"Jade Sunflower\" once per turn.</b>\nWhen a card or effect is activated that would send a card to the HZ or OZ (<i>Bullet</i>): You can send this card from your hand or stage to the HZ; Negate that activation\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Gear ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Jade Sunflower(99bowl).png",
+                "fit_mode": "stretch",
+                "offset": "-0.005317387, -0.02968238"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Jade Sunflower"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Earth"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "9d786cac-1875-4895-af04-e63eaac0b7a5",
+          "panels": [
+            {
+              "blueprint_panel_id": "503714d4-69d3-4424-a2e7-42eed897a97b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: 99Bowl</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "484be161-9602-44fb-847d-0f5c84dc901d",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use each effect of \n\"Onyx Chrysalis\" once per turn. </b>\n① If this card is summoned: You can Cross Summon or Harmonic Summon a \"Titaniam\" or \"Obsideron\" doll by expelling components from your hand, stage or HZ\n② During the Main Phase: You can expel this card from your HZ\n<b>[YinYang]</b>"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Gear ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Onyx Chrysalis(99bowl).png",
+                "fit_mode": "stretch"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "± 3"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Onyx Chrysalis"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Dark"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "9d786cac-1875-4895-af04-e63eaac0b7a5",
+          "panels": [
+            {
+              "blueprint_panel_id": "503714d4-69d3-4424-a2e7-42eed897a97b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: 99Bowl</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "e9409b2f-74aa-4fe3-9de7-5f127ee70255",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of \"Moonstone Silence\" once per turn.</b>\nWhen a card or effect is activated that includes any of the listed effects (Bullet): You can send this card from your hand or stage to the HZ; Negate that activation\n● Negate the activation of a card/effect\n● Negate a card/effect\n<b>[Yang]</b>"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Gear ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/MoonstoneSilence(99bowl).png",
+                "fit_mode": "stretch"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "+3"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Moonstone Silence"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Light"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "9d786cac-1875-4895-af04-e63eaac0b7a5",
+          "panels": [
+            {
+              "blueprint_panel_id": "503714d4-69d3-4424-a2e7-42eed897a97b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: 99Bowl</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "0251553d-fcf5-475b-a5f7-437705a45c8a",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of \n\"Sunstone Flare\" once per turn.</b>\nWhen a card or effect is activated that includes any of the listed effects (<i>Bullet</i>): You can send this card from your hand or stage to the HZ; Negate that activation\n● Set and/or flip a card\n● Heart Summon a card from an HZ\n<b>[Yang]</b>"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Gear ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/SunstoneFlare(99bowl).png",
+                "fit_mode": "stretch",
+                "zoom": 1.0
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "+3"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Sunstone Flare"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Light"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "9d786cac-1875-4895-af04-e63eaac0b7a5",
+          "panels": [
+            {
+              "blueprint_panel_id": "503714d4-69d3-4424-a2e7-42eed897a97b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: 99Bowl</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "245c1141-239b-433c-a8f6-c0fa92955a59",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of\n\"Star Sapphire\" once per turn.</b>\nWhen a card or effect is activated that targets a card(s) or zone(s) (<i>Bullet</i>): You can send this card from your hand or stage to the HZ; Negate that activation\n<b>[Yang]</b>"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Gear ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Sapphire Star(99bowl).png",
+                "fit_mode": "stretch"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "+3"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Sapphire Star"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Light"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "9d786cac-1875-4895-af04-e63eaac0b7a5",
+          "panels": [
+            {
+              "blueprint_panel_id": "503714d4-69d3-4424-a2e7-42eed897a97b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: 99Bowl</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "3d241a9b-9cd5-4fd9-adcc-fb13926d29d4",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of \n\"Topaz Photon\" once per turn.</b>\nWhen a Spell Card effect is activated (<i>Bullet</i>): You can send this card from your hand or stage to the HZ; Negate that activation\n<b>[Yang]</b>"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Gear ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Topaz Photon 99bowl.png",
+                "offset": "-0.003546816, -0.0143326"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "+3"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Topaz Photon"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Light"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "9d786cac-1875-4895-af04-e63eaac0b7a5",
+          "panels": [
+            {
+              "blueprint_panel_id": "503714d4-69d3-4424-a2e7-42eed897a97b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: 99Bowl</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "104313a6-4abe-49b2-bcf1-ecd4663341dc",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "(<i>Bullet</i>): You can target a card in an HZ, then send this card from your hand or stage to the HZ; Expel that target\n<b>[Yin]</b>\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Gear ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Jet Shadow 99bowl.png",
+                "offset": "0.005317387, -0.05276867"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "-3"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Jet Shadow"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Dark"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "9d786cac-1875-4895-af04-e63eaac0b7a5",
+          "panels": [
+            {
+              "blueprint_panel_id": "503714d4-69d3-4424-a2e7-42eed897a97b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: 99Bowl</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "59db26b2-dd8a-4e3f-b6f7-5d568f7a8f0c",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of\n\"Amber Siren\" once per turn.</b>\nWhen an opponent grazes or activates a card or effect that would move a card (<i>Bullet</i>): You send this card from your hand or stage to the HZ; Negate that graze/activation\n<b>[Yin]</b>"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Gear ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Rose Siren(99bowl).png",
+                "fit_mode": "stretch"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "-3"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Amber Siren"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Dark"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "9d786cac-1875-4895-af04-e63eaac0b7a5",
+          "panels": [
+            {
+              "blueprint_panel_id": "503714d4-69d3-4424-a2e7-42eed897a97b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: 99Bowl</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "7799923d-bd5d-4d51-a71d-3562ec3e0084",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of \"Emerald Flash\" once per turn.</b>\nWhen a card or effect is activated from the stage (<i>Bullet</i>): You can send this card from your hand or stage to the HZ; Destroy the activated card\n<b>[Yin]</b>"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Gear ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/EmeraldFlash(99bowl).png",
+                "fit_mode": "stretch",
+                "zoom": 1.0
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "-3"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Emerald Flash"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Light"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "9d786cac-1875-4895-af04-e63eaac0b7a5",
+          "panels": [
+            {
+              "blueprint_panel_id": "503714d4-69d3-4424-a2e7-42eed897a97b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: 99Bowl</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "55d45647-522a-4e57-937d-afb82131ecb2",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Sin ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "0"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2000"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Sake Bug"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Earth"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "a9028a4b-82b3-4c55-bdd2-1634015106e3",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Trait ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Yukidaruma"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Water"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "9cbaeb02-0f5b-4ec9-91f1-a03d1437ffc0",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Trait ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Yeti Whiterock"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Wate"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "27321b88-31aa-49e3-b370-1d3f9a377866",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Some sorta dog but orbular"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Trait ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "4"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Dog Pile"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

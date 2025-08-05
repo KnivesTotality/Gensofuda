@@ -1,0 +1,116 @@
+{
+  "version": 2.12,
+  "cardset_id": "de21f961-e4aa-4b81-882b-91803835808c",
+  "name": "Generic EX Passive",
+  "blueprint_id": "88274116-6333-46b4-88e1-bc3d9b61b533",
+  "hint_order_index": 37,
+  "cards": [
+    {
+      "card_id": "f0ae7370-e901-4c03-ab3f-deb5f50bd246",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "fcaa9319-4cc7-4db4-ac96-d670b58e5cd8",
+          "panels": [
+            {
+              "blueprint_panel_id": "ecf3253a-62e1-4fbe-8589-624b249b2b88",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "tint": "#DE8084FF"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "caeaac6f-a5e9-4619-9afd-66609cd3fbff",
+          "panels": [
+            {
+              "blueprint_panel_id": "3e9fc6b3-6008-447f-8fbb-e26f75ff5fd0",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "tint": "#DEA2A6FF"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "4927397e-1d7d-420f-b842-bd470416feaf",
+          "panels": [
+            {
+              "blueprint_panel_id": "ad71efe7-751b-4460-8362-a233fedd096b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>This card cannot be used as an EX component.\nYou can only use each effect of \"Scarlet Devil Mansion\" once per turn.</b>\n1)\"Scarlet Devil\" dolls you control gain +500 POW and [Stream] during your turn\n2)During the main phase: You can scry 6 and add 1 of the following cards to your hand-\n*A \"Dragon Star\" Curio   *An \"Unmoving\" Curio\n*An \"+Elegant\" Doll         *A \"Scarlet Devil\" Card\n3)If this face-up card would be destroyed, destroy all surrounding allied cards"
+              }
+            },
+            {
+              "blueprint_panel_id": "b91e27df-4da0-42e0-83a5-fc7ff120cf1d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1 \"Scarlet Devil\" Card + 1 Card from your hand"
+              }
+            },
+            {
+              "blueprint_panel_id": "33a4f423-97a3-45cf-b21d-2b1ae633c010",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Cross/Passive"
+              }
+            },
+            {
+              "blueprint_panel_id": "d8aa020e-8e21-4bcc-b60d-c926d1b07ab4",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "aae5a6b9-f410-4b16-9541-7dc5c14088f7",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Scarlet Devil Mansion.png",
+                "zoom": 1.0
+              }
+            },
+            {
+              "blueprint_panel_id": "881b7d66-c5ea-436b-989e-b2cf786144be",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Scarlet Devil Mansion"
+              }
+            },
+            {
+              "blueprint_panel_id": "3f164c67-db87-447b-911b-2912fbc70ffc",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Dark"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "2b58e038-8f93-4778-a834-26b95c350b93",
+          "panels": [
+            {
+              "blueprint_panel_id": "96d7da5e-5f9e-4371-b074-c062ff79723a",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Artichoke"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

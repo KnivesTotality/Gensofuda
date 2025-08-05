@@ -1,0 +1,273 @@
+{
+  "version": 2.12,
+  "cardset_id": "748a2b24-2988-4389-ae4f-f6eab6ad38af",
+  "name": "Miraculous Dolls",
+  "blueprint_id": "22bf5437-b72c-4737-880b-d32fdc39f90f",
+  "hint_order_index": 45,
+  "cards": [
+    {
+      "card_id": "659a0746-6af4-4c16-8f5c-a8be21cd8c88",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use each effect of\n\"Miraculous Sprout\" once per turn.</b>\n① If this card is summoned: You can add a \"Miraculous\" card from your Deck to your hand\n② If this card is revealed in your Deck: You can Heart Summon it"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Prayer ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1000"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2000"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Miraculous Trainee.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "4"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Miraculous Sprout"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Wind"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "9d786cac-1875-4895-af04-e63eaac0b7a5",
+          "panels": [
+            {
+              "blueprint_panel_id": "503714d4-69d3-4424-a2e7-42eed897a97b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "ef1fff6b-b084-480d-bbc6-65576d6287f5",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of \"Miraculous Monkey\" once per turn.</b>\n① If you control a \"Miraculous\" card, you can Heart Summon this card (<i>from your hand</i>)\n② During your Main Phase, if this card is in your HZ: You can target another \"Miraculous\" doll in your HZ; Heart Summon either this card or the targeted card and expel the other\n<b>[Heavy]</b>"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Stone ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1500"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1300"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Miraculous Monkey.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "4"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Miraculous Monkey"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Earth"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "9d786cac-1875-4895-af04-e63eaac0b7a5",
+          "panels": [
+            {
+              "blueprint_panel_id": "503714d4-69d3-4424-a2e7-42eed897a97b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "4a3cb9e2-9cbc-4ba1-ad44-42877b9b376f",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "cda9c8f1-1b54-46f6-8f70-941129b0c56e",
+          "panels": [
+            {
+              "blueprint_panel_id": "b34516cc-0a74-4c0b-bb8f-0c920b83479d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use each effect of\n\"Miraculous Mechanic\" once per turn.</b>\n① If you control a \"Miraculous\" card, you can Heart Summon this card (<i>from your hand</i>)\n② During the Main Phase (<i>Bullet</i>): You can destroy a curio adjacent to this card, that curio is negated\n<b>[Invader]</b>"
+              }
+            },
+            {
+              "blueprint_panel_id": "2a807aeb-fda8-40b2-a5a3-b212c405cb39",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Gear ✦ Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "14622023-8932-4cc9-b621-310f8baa626e",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "200"
+              }
+            },
+            {
+              "blueprint_panel_id": "a563ae31-9922-4ade-b271-2ed14f2e305b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1000"
+              }
+            },
+            {
+              "blueprint_panel_id": "b455b16e-dabf-4d73-9d1c-ca55255a8c29",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Miraculous_Mechanic.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "520038fa-e168-49dc-80d5-67c2786e352b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "4"
+              }
+            },
+            {
+              "blueprint_panel_id": "84f1922f-a598-4dd0-9a69-2cc20512869c",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Miraculous Mechanic"
+              }
+            },
+            {
+              "blueprint_panel_id": "9d5e0a0c-7356-4209-9baf-0962fadda858",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Water"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "9d786cac-1875-4895-af04-e63eaac0b7a5",
+          "panels": [
+            {
+              "blueprint_panel_id": "503714d4-69d3-4424-a2e7-42eed897a97b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

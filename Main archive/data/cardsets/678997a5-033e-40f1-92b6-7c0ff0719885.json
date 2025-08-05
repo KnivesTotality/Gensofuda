@@ -1,0 +1,2397 @@
+{
+  "version": 2.12,
+  "cardset_id": "678997a5-033e-40f1-92b6-7c0ff0719885",
+  "name": "Spirit Orbs",
+  "blueprint_id": "3ef2a263-8f87-4f06-881e-3afe5f48f050",
+  "hint_order_index": 76,
+  "cards": [
+    {
+      "card_id": "bd3baeb3-d6fa-46ab-a39f-e1de4745a9d7",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/DeepGensokyo(Plain).png",
+                "zoom": 1.5
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Madrigal"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "1be0d819-66d3-4e9d-a749-5c23ae3bc650",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/DeepGensokyo.png",
+                "zoom": 1.5
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Madrigal"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "8efb77ea-647b-4a83-ad58-c2725ffe3a04",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/DeepGensokyo2.png",
+                "zoom": 1.5
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Madrigal"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "fce753a5-3b72-4ebe-b8d0-82a5c76f2ef7",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Reimu(Plain).png",
+                "zoom": 1.6
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Aubby",
+                "color": "#646464FF"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "dc6f56d4-c321-4b5f-8750-f05db959e3d3",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Reimu.png",
+                "zoom": 1.6
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Aubby",
+                "color": "#646464FF"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "e5db8298-bf7d-4f3c-b3db-3f0015badeb5",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Marisa(Plain).png",
+                "zoom": 1.60000014,
+                "offset": "0.001621834, -0.001130838"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Aubby",
+                "color": "#646464FF"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "c4e47cea-ba30-4ca6-bb7b-0eab60ecb1dd",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Marisa.png",
+                "zoom": 1.60000014
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Aubby",
+                "color": "#646464FF"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "0db7667b-495e-4107-8a2f-5dc74a572029",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Rumia(Plain).png",
+                "zoom": 1.60000014
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Aubby"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "654c3641-d561-4ccc-8e4f-31ce1a751064",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Rumia.png",
+                "zoom": 1.60000014
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Aubby"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "66ca32bf-e075-4ea9-846d-185885b8854c",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Daiyousei(Plain).png",
+                "zoom": 1.60000014
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Aubby",
+                "color": "#646464FF"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "ee7a3cf0-c62c-455b-ac11-6a7d267df9cd",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Daiyousei.png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Aubby",
+                "color": "#646464FF"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "52e88b71-ce2f-4aac-8f51-78e0cb8912c3",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Cirno(Plain).png",
+                "zoom": 1.60000014
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Aubby",
+                "color": "#646464FF"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "a8cd8527-051b-4fe3-bf8f-56d63ce763ea",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Cirno.png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Aubby",
+                "color": "#646464FF"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "7ebb2847-cdc9-4d33-81f6-e18549b6a3c5",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Meiling(Plain).png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Aubby"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "e661ffee-2e18-49b6-aa9a-faf8fc18a854",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Meiling.png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Aubby"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "76e1abc3-c643-44ac-8d01-b4f4bf62f8f4",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Koakuma(Plain).png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Aubby"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "b55d8172-d69b-4596-9cbf-b8c9fc2dae3f",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Koakuma.png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Aubby"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "a7c8ec67-f540-41be-b2c3-dc18542bd43a",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Patchouli(Plain).png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Aubby",
+                "color": "#646464FF"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "870acde7-7317-41e8-9251-cb62f69fdd40",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Patchouli.png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Aubby",
+                "color": "#646464FF"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "968db3ea-ee3b-4b90-84f6-dc195829dba2",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Sakuya(Plain).png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Aubby",
+                "color": "#646464FF"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "e045dd21-427e-4560-b42e-13bb6bf69df6",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Sakuya.png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Aubby",
+                "color": "#646464FF"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "7cd6bb69-9c45-43b4-9f2b-64bd32cad799",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Remilia(Plain).png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Aubby"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "6cd6b930-9840-4684-994c-ea17dbc58690",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Remilia.png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Aubby"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "67ca6f6b-3d01-4cf3-8d8d-19b227394be7",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Flandre(Plain).png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Aubby"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "98b6a3d5-0f22-41f8-8869-b8ae03c0dd60",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Flandre.png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Aubby"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "70bc61d6-a476-4748-a0df-e63fe96bba41",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Letty(Plain).png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Madrigal",
+                "color": "#646464FF"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "4cb7e9f3-c891-4810-8a82-8aa2bae3e6c8",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Letty.png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Madrigal",
+                "color": "#646464FF"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "e5a4dad5-3321-48d3-935b-b2a5e90fb083",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Chen(Plain).png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Madrigal",
+                "color": "#646464FF"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "991aeaa8-de79-4eab-b0c9-d57d3cc8d4d8",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Chen Unsplit.png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Madrigal",
+                "color": "#646464FF"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "12b2588b-100d-4c91-bd29-532cfdb63700",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Alice(Plain).png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Madrigal",
+                "color": "#646464FF"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "d29a89ff-fc8e-48a1-ad9a-b197297cc01c",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Alice.png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Madrigal",
+                "color": "#646464FF"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "7c512425-f344-40a3-84f6-653ec4fd098d",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Lily(Plain).png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Madrigal",
+                "color": "#292A30FF"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "8eee2c5f-5902-4518-adca-545a3ca7a6a3",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Lily.png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Madrigal",
+                "color": "#292A30FF"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "b07317bc-b326-45c3-8a2f-9ac1797f53a5",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Lunasa(Plain).png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Madrigal"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "63d8c1e2-e96b-47cf-9f9e-5bb7cb4741ce",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Lunasa.png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Madrigal"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "304a7437-fda9-4c9a-a2dd-8fa7b13d5632",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Merlin(Plain).png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Madrigal",
+                "color": "#646464FF"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "c714c52e-46d0-4690-8396-12890e62c087",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Merlin.png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Madrigal",
+                "color": "#646464FF"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "50d5c6ed-1dd6-4f97-b39e-d921144085e9",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Lyrica(Plain).png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Madrigal"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "583fda97-a4d4-43cc-98ad-8f0a5b6a4b25",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Lyrica.png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Madrigal"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "9e845597-1fc3-4082-bbcb-727f491588d1",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Youmu(Plain).png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Madrigal"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "ead39554-9381-4786-a6c1-22b2f93f27e0",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Youmu.png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Madrigal"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "fc55fb5e-b9d5-4c87-8b0c-3eed30bfe5c1",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Yuyuko(Plain).png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Madrigal",
+                "color": "#292A30FF"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "5bd98d10-a884-4b13-bf50-466b874746fc",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Yuyuko.png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Madrigal",
+                "color": "#292A30FF"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "9333531b-8734-4582-b29e-b1acf5313ef2",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Ran(Plain).png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Madrigal",
+                "color": "#292A30FF"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "c6401b53-4d54-46b8-aeb4-649ca8087252",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Ran.png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Madrigal",
+                "color": "#292A30FF"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "0bcbd7b0-2f63-4542-8490-ffbed7b2ac3c",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Yukari(Plain).png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Madrigal",
+                "color": "#292A30FF"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "b4b2023c-2f86-4d54-a412-0a5d0a409373",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Yukari.png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Madrigal",
+                "color": "#292A30FF"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "00a0e7fa-6b47-480f-8243-288ccba60f1a",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Rinnosuke(Plain).png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Madrigal",
+                "color": "#FFFFFFFF"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "81d9771b-74a4-47a4-ba1f-1d1d7a6e6a3d",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Rinnosuke.png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Madrigal",
+                "color": "#FFFFFFFF"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "79dc89d8-e895-4781-9a5e-c37e9ae29345",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Wriggle(Plain).png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Tori",
+                "color": "#FFFFFFFF"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "a0300339-90cd-40f6-9422-ab3df7d1acf5",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Wriggle.png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Tori",
+                "color": "#FFFFFFFF"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "3442398f-ad3c-49d1-bf15-9568afd9b4bd",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Mystia(Plain).png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Tori"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "939e9c04-09f6-474a-b08f-7e9224ba793e",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Mystia2.png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Tori"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "5c7562f5-127c-4344-a73e-00e3b3754196",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Keine(Plain).png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Tori",
+                "color": "#FFFFFFFF"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "062f4a05-dec2-4a0a-bd11-0557e5cfcc13",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Keine.png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Tori",
+                "color": "#FFFFFFFF"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "b82933d3-2d1b-4df1-892b-42d8966437e8",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Tewi(Plain).png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Tori",
+                "color": "#292A30FF"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "36cdfdb0-7788-4ff9-a29d-19a6a293d9d3",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Tewi.png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Tori",
+                "color": "#292A30FF"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "68e518a9-85a5-4bb0-bee7-401ab9c70f6e",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Reisen(Plain).png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Tori"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "2edf1aff-d30e-452a-bedd-51e76de7ae60",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Reisen.png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Tori"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "f252d301-7d07-4e0f-93bf-2f325c0df1fd",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Eirin(Plain).png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Tori"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "4660f0ae-1ae6-4ded-bb13-091a173ea141",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Eirin.png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Tori"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "17e4a578-8e64-4561-b937-6f0701c26899",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Kaguya(Plain).png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Tori",
+                "color": "#FFFFFFFF"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "196fbe55-b277-423f-82d4-b29a21511a63",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Kaguya.png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Tori",
+                "color": "#FFFFFFFF"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "cee66d8d-034f-4fe9-8bf5-1b405a49196d",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Mokou(Plain).png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Tori",
+                "color": "#FFFFFFFF"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "5257e03a-b9a1-4e24-b89a-a18de2658555",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Mokou2.png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Tori",
+                "color": "#FFFFFFFF"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "227dd15a-7476-43e2-b9de-9fe8cada80cd",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Suika(Plain).png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Tori"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "2c532024-66cb-4d4c-b2d5-29b28d57e363",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Suika.png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Tori"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "decc77dd-2f45-4b3c-87f9-3188b4fa3ac4",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Mike(Plain).png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Tori",
+                "color": "#646464FF"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "fdc0c840-4e62-4b15-9cfb-bebec853b3ff",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Mike.png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Tori",
+                "color": "#FFFFFFFF"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "86ffd783-47de-42d0-acbe-5ebd3e9341e6",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Aunn(Plain).png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Tori",
+                "color": "#292A30FF"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "aa5f8aed-e511-4da4-b3f8-4caf0b360f05",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "30534bc9-ae6c-416f-9f7d-3aabc69b82c3",
+          "panels": [
+            {
+              "blueprint_panel_id": "979820ea-e46f-4e36-87f3-ad7237897ad4",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Spirit Orbs/Aunn.png",
+                "zoom": 1.50000012
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "89919854-ff93-4106-a9ee-64ded18124b9",
+          "panels": [
+            {
+              "blueprint_panel_id": "a2a3bf2e-5c46-492a-a61c-ed8ef7a3db31",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Artist:Tori",
+                "color": "#292A30FF"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

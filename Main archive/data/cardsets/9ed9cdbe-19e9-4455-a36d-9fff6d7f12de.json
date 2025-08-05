@@ -1,0 +1,95 @@
+{
+  "version": 2.12,
+  "cardset_id": "9ed9cdbe-19e9-4455-a36d-9fff6d7f12de",
+  "name": "Hartline Passive",
+  "blueprint_id": "d5b5430e-bea0-4d14-8b00-188c052965d2",
+  "hint_order_index": 61,
+  "cards": [
+    {
+      "card_id": "13a93dc6-b03b-45fb-9564-c4a521d92bb9",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "385bee3c-5ecf-4f45-8d8f-f8dc5b0f1a15",
+          "panels": [
+            {
+              "blueprint_panel_id": "bf03d030-a1c4-495b-a17f-f1876a773f3b",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "tint": "#DE8084FF"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "3c460b23-fa47-4186-af90-59b1bf1e49d3",
+          "panels": [
+            {
+              "blueprint_panel_id": "a97574c2-cd32-4dce-8e68-9924520e47f3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "tint": "#DEA2A6FF"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "43805468-f8a6-48ba-b64a-2db64263771a",
+          "panels": [
+            {
+              "blueprint_panel_id": "19b57499-70f7-462e-b0d0-1b835bddf5c6",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the 1) effect of \"Hartline Hotspot\" once per turn</b>\n1)During the main phase:You can expell a Hypno doll from your hand or HZ then add a \"Hartline\" doll from your deck to your hand\n2)You can activate the effects of \"Hartline\" dolls in your hand even while you control cards in your danger zone"
+              }
+            },
+            {
+              "blueprint_panel_id": "cdccbcef-6258-42e8-b5c2-bd7c5a0c857b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Border/Passive"
+              }
+            },
+            {
+              "blueprint_panel_id": "e8f726c9-2f62-47ee-a602-b31dbafabfde",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "079f903b-2be5-4ab1-a279-ebc05289f121",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Hartline Hotspot.png",
+                "offset": "-0.002658694, -0.02816374"
+              }
+            },
+            {
+              "blueprint_panel_id": "b1b07532-0110-49ca-a9f4-17e07fae5082",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Hartline Hotspot"
+              }
+            },
+            {
+              "blueprint_panel_id": "487faada-80ca-42d4-9152-4b4ace22b69d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Trick"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

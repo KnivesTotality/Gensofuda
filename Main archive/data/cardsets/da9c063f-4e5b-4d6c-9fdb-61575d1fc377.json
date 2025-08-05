@@ -1,0 +1,202 @@
+{
+  "version": 2.12,
+  "cardset_id": "da9c063f-4e5b-4d6c-9fdb-61575d1fc377",
+  "name": "Senkai Soul Kagura",
+  "blueprint_id": "1ba53c7a-03fa-470a-8b2d-c27eb7c4f01e",
+  "hint_order_index": 67,
+  "cards": [
+    {
+      "card_id": "008d399e-5fd1-4d53-9d04-608d41e27641",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "6595f75f-3b23-487b-b073-53171489bbd7",
+          "panels": [
+            {
+              "blueprint_panel_id": "09ffe13c-3595-402d-91e0-5c8660e60629",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "tint": "#292A30FF"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "6c54ca9a-40b6-4c56-aa8b-29d679bed407",
+          "panels": [
+            {
+              "blueprint_panel_id": "7fea1eba-460d-489d-8581-26bc9cea9922",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Wing/Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "bac8805a-2e9d-4b38-a86b-e0d6f8d8ca50",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1200"
+              }
+            },
+            {
+              "blueprint_panel_id": "7550c632-483b-4556-97e6-d362802c547b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "700"
+              }
+            },
+            {
+              "blueprint_panel_id": "15583893-4e71-4bb6-9444-2ce7276c6506",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "6"
+              }
+            },
+            {
+              "blueprint_panel_id": "f7e5303d-6c3f-4e2d-9105-db92a2657949",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Senkai Soulbeast Bonflier"
+              }
+            },
+            {
+              "blueprint_panel_id": "df65ef78-937d-41d0-a811-a8d3a7a856f6",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Fire"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "8147dc46-d572-466b-9383-c3e3ec500563",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "6c54ca9a-40b6-4c56-aa8b-29d679bed407",
+          "panels": [
+            {
+              "blueprint_panel_id": "7fea1eba-460d-489d-8581-26bc9cea9922",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Wing/Doll"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "75fe00b8-85d9-4bc4-8a37-c0690209e9e8",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "6c54ca9a-40b6-4c56-aa8b-29d679bed407",
+          "panels": [
+            {
+              "blueprint_panel_id": "7fea1eba-460d-489d-8581-26bc9cea9922",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Wing/Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "bac8805a-2e9d-4b38-a86b-e0d6f8d8ca50",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2400"
+              }
+            },
+            {
+              "blueprint_panel_id": "7550c632-483b-4556-97e6-d362802c547b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2000"
+              }
+            },
+            {
+              "blueprint_panel_id": "15583893-4e71-4bb6-9444-2ce7276c6506",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Kagura 9"
+              }
+            },
+            {
+              "blueprint_panel_id": "f7e5303d-6c3f-4e2d-9105-db92a2657949",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Senkai Soulbeast Karura"
+              }
+            },
+            {
+              "blueprint_panel_id": "df65ef78-937d-41d0-a811-a8d3a7a856f6",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Fire"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "166051d9-94e5-4ecf-9d06-f40c85386666",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "6c54ca9a-40b6-4c56-aa8b-29d679bed407",
+          "panels": [
+            {
+              "blueprint_panel_id": "7fea1eba-460d-489d-8581-26bc9cea9922",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Beast/Doll"
+              }
+            },
+            {
+              "blueprint_panel_id": "15583893-4e71-4bb6-9444-2ce7276c6506",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "6"
+              }
+            },
+            {
+              "blueprint_panel_id": "f7e5303d-6c3f-4e2d-9105-db92a2657949",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Senkai Soulbeast Torayuri"
+              }
+            },
+            {
+              "blueprint_panel_id": "df65ef78-937d-41d0-a811-a8d3a7a856f6",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Wind"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

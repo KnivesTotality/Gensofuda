@@ -1,0 +1,644 @@
+{
+  "version": 2.12,
+  "cardset_id": "e98ce7c4-6109-4b54-bda0-de9c3a5bf055",
+  "name": "Generic Passive",
+  "blueprint_id": "d5b5430e-bea0-4d14-8b00-188c052965d2",
+  "hint_order_index": 9,
+  "cards": [
+    {
+      "card_id": "71701ac9-e27f-4181-96fe-810e152244cf",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "43805468-f8a6-48ba-b64a-2db64263771a",
+          "panels": [
+            {
+              "blueprint_panel_id": "19b57499-70f7-462e-b0d0-1b835bddf5c6",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "① Players can only be attacked directly by dolls surrounding \"Bamboo Forest\" \n② Surrounding dolls cannot battle other dolls except those surrounding \"Bamboo Forest\"\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "cdccbcef-6258-42e8-b5c2-bd7c5a0c857b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": " Border ✦ Skill"
+              }
+            },
+            {
+              "blueprint_panel_id": "e8f726c9-2f62-47ee-a602-b31dbafabfde",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "3000"
+              }
+            },
+            {
+              "blueprint_panel_id": "079f903b-2be5-4ab1-a279-ebc05289f121",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Bamboo Forest.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "b1b07532-0110-49ca-a9f4-17e07fae5082",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Bamboo Forest"
+              }
+            },
+            {
+              "blueprint_panel_id": "487faada-80ca-42d4-9152-4b4ace22b69d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Light"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "5ec7a0a7-8e50-44d0-a68d-36565cb2d78e",
+          "panels": [
+            {
+              "blueprint_panel_id": "43b63e12-9644-46a2-af65-4c8f694366c4",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "10787046-37bd-46b1-b92b-1ebcfb1d782e",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "43805468-f8a6-48ba-b64a-2db64263771a",
+          "panels": [
+            {
+              "blueprint_panel_id": "19b57499-70f7-462e-b0d0-1b835bddf5c6",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use the effect of \"Misty Lake\" once per turn</b>\n① If a Water doll(s) you control is destroyed by battle or card effect while you have a Water doll with a different name in your HZ: You can expel a Water doll in your HZ then target another Water doll in your HZ; Heart Summon it\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "cdccbcef-6258-42e8-b5c2-bd7c5a0c857b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": " Passive ✦ Skill"
+              }
+            },
+            {
+              "blueprint_panel_id": "e8f726c9-2f62-47ee-a602-b31dbafabfde",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1000"
+              }
+            },
+            {
+              "blueprint_panel_id": "079f903b-2be5-4ab1-a279-ebc05289f121",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Misty Lake.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "b1b07532-0110-49ca-a9f4-17e07fae5082",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Misty Lake"
+              }
+            },
+            {
+              "blueprint_panel_id": "487faada-80ca-42d4-9152-4b4ace22b69d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Water"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "5ec7a0a7-8e50-44d0-a68d-36565cb2d78e",
+          "panels": [
+            {
+              "blueprint_panel_id": "43b63e12-9644-46a2-af65-4c8f694366c4",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "f0803946-86c4-4a5d-aea2-3f40222ed03d",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "43805468-f8a6-48ba-b64a-2db64263771a",
+          "panels": [
+            {
+              "blueprint_panel_id": "19b57499-70f7-462e-b0d0-1b835bddf5c6",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "① Once per turn, when a card or effect is activated that would send a card(s) to the HZ except by destroying it (<i>Bullet</i>): You can make the player that activated the effect send those cards to the OZ instead\n② If this face-up card is destroyed: Target the zone it was destroyed in; Destroy all cards in that zone and surrounding it, except Blaze dolls. Cards destroyed this way are expelled\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "cdccbcef-6258-42e8-b5c2-bd7c5a0c857b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": " Border ✦ Skill"
+              }
+            },
+            {
+              "blueprint_panel_id": "e8f726c9-2f62-47ee-a602-b31dbafabfde",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1500"
+              }
+            },
+            {
+              "blueprint_panel_id": "079f903b-2be5-4ab1-a279-ebc05289f121",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Hell Furnace.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "b1b07532-0110-49ca-a9f4-17e07fae5082",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Hell Furnace"
+              }
+            },
+            {
+              "blueprint_panel_id": "487faada-80ca-42d4-9152-4b4ace22b69d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Fire"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "5ec7a0a7-8e50-44d0-a68d-36565cb2d78e",
+          "panels": [
+            {
+              "blueprint_panel_id": "43b63e12-9644-46a2-af65-4c8f694366c4",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "21508d70-e1b0-4332-87d8-49fd039242fb",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "43805468-f8a6-48ba-b64a-2db64263771a",
+          "panels": [
+            {
+              "blueprint_panel_id": "19b57499-70f7-462e-b0d0-1b835bddf5c6",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "① Each time 1 of the following events happen place 1 Point Counter on this card—\n● An allied doll grazes to the border\n● An opposing card is destroyed \n● An allied doll grazes in response to an opponent's card/effect activation\n② During the Main or Battle phase: You can remove 5 Point Counters from this card and target a doll in your HZ; Heart Summon it\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "cdccbcef-6258-42e8-b5c2-bd7c5a0c857b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": " Passive ✦ Skill"
+              }
+            },
+            {
+              "blueprint_panel_id": "e8f726c9-2f62-47ee-a602-b31dbafabfde",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "1500"
+              }
+            },
+            {
+              "blueprint_panel_id": "079f903b-2be5-4ab1-a279-ebc05289f121",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/High Score.png",
+                "offset": "0.001773408, -0.01878587"
+              }
+            },
+            {
+              "blueprint_panel_id": "b1b07532-0110-49ca-a9f4-17e07fae5082",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "High Score!"
+              }
+            },
+            {
+              "blueprint_panel_id": "487faada-80ca-42d4-9152-4b4ace22b69d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Metal"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "5ec7a0a7-8e50-44d0-a68d-36565cb2d78e",
+          "panels": [
+            {
+              "blueprint_panel_id": "43b63e12-9644-46a2-af65-4c8f694366c4",
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "139e2198-f1dc-4af0-992d-f0deb068cdfd",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "43805468-f8a6-48ba-b64a-2db64263771a",
+          "panels": [
+            {
+              "blueprint_panel_id": "19b57499-70f7-462e-b0d0-1b835bddf5c6",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "① When you activate this card and during the Standby Phase of each turn: You can pay 2 Spirit; Apply these effects until the end of this turn—\n● Players, except the turn player, must pay 1 spirit to activate their effects\n● Players must pay 1 spirit to declare an attack\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "cdccbcef-6258-42e8-b5c2-bd7c5a0c857b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": " Border ✦ Skill"
+              }
+            },
+            {
+              "blueprint_panel_id": "e8f726c9-2f62-47ee-a602-b31dbafabfde",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "0"
+              }
+            },
+            {
+              "blueprint_panel_id": "079f903b-2be5-4ab1-a279-ebc05289f121",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/HopeYouDontMine.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "b1b07532-0110-49ca-a9f4-17e07fae5082",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Hope You Dont Mine"
+              }
+            },
+            {
+              "blueprint_panel_id": "487faada-80ca-42d4-9152-4b4ace22b69d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Earth"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "5ec7a0a7-8e50-44d0-a68d-36565cb2d78e",
+          "panels": [
+            {
+              "blueprint_panel_id": "43b63e12-9644-46a2-af65-4c8f694366c4",
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "64e06a47-216d-4d66-b364-96a0c8d033a2",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "385bee3c-5ecf-4f45-8d8f-f8dc5b0f1a15",
+          "panels": [
+            {
+              "blueprint_panel_id": "bf03d030-a1c4-495b-a17f-f1876a773f3b",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "tint": "#DE8084FF"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "3c460b23-fa47-4186-af90-59b1bf1e49d3",
+          "panels": [
+            {
+              "blueprint_panel_id": "a97574c2-cd32-4dce-8e68-9924520e47f3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "tint": "#DEA2A6FF"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "43805468-f8a6-48ba-b64a-2db64263771a",
+          "panels": [
+            {
+              "blueprint_panel_id": "19b57499-70f7-462e-b0d0-1b835bddf5c6",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use each effect of \"Magic Force\" once per turn</b>\n① During the Main Phase: You can Heart Summon a \"Shot of Gourd\" from your deck\n② When an opponent declares a direct attack: You can Heart Summon dolls from your hand up to the number of expelled \"Shot of Gourd\" in your OZ\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "cdccbcef-6258-42e8-b5c2-bd7c5a0c857b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": " Passive ✦ Trick"
+              }
+            },
+            {
+              "blueprint_panel_id": "e8f726c9-2f62-47ee-a602-b31dbafabfde",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "2000"
+              }
+            },
+            {
+              "blueprint_panel_id": "079f903b-2be5-4ab1-a279-ebc05289f121",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Magic_Force.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "b1b07532-0110-49ca-a9f4-17e07fae5082",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Magic Force"
+              }
+            },
+            {
+              "blueprint_panel_id": "487faada-80ca-42d4-9152-4b4ace22b69d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Fire"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "5ec7a0a7-8e50-44d0-a68d-36565cb2d78e",
+          "panels": [
+            {
+              "blueprint_panel_id": "43b63e12-9644-46a2-af65-4c8f694366c4",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Galacta</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "3f0efa66-931e-41fb-884b-33af56707390",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "385bee3c-5ecf-4f45-8d8f-f8dc5b0f1a15",
+          "panels": [
+            {
+              "blueprint_panel_id": "bf03d030-a1c4-495b-a17f-f1876a773f3b",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "tint": "#DE8084FF"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "3c460b23-fa47-4186-af90-59b1bf1e49d3",
+          "panels": [
+            {
+              "blueprint_panel_id": "a97574c2-cd32-4dce-8e68-9924520e47f3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "tint": "#DEA2A6FF"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "43805468-f8a6-48ba-b64a-2db64263771a",
+          "panels": [
+            {
+              "blueprint_panel_id": "19b57499-70f7-462e-b0d0-1b835bddf5c6",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "<b>You can only use each effect of \"Titaniam City\" once per turn.</b>\n① When this card is activated: You can Heart Summon a Gear doll with 900 GRD from your Deck or HZ\n② During your Main Phase: You can shuffle 2 Gear dolls with 900 GRD from your OZ into your Deck; Draw 2 cards "
+              }
+            },
+            {
+              "blueprint_panel_id": "cdccbcef-6258-42e8-b5c2-bd7c5a0c857b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": " Passive ✦ Trick"
+              }
+            },
+            {
+              "blueprint_panel_id": "e8f726c9-2f62-47ee-a602-b31dbafabfde",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "900"
+              }
+            },
+            {
+              "blueprint_panel_id": "079f903b-2be5-4ab1-a279-ebc05289f121",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "uri": "%PROJECT%/Titaniam City.png"
+              }
+            },
+            {
+              "blueprint_panel_id": "b1b07532-0110-49ca-a9f4-17e07fae5082",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Titaniam City"
+              }
+            },
+            {
+              "blueprint_panel_id": "487faada-80ca-42d4-9152-4b4ace22b69d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Light"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "5ec7a0a7-8e50-44d0-a68d-36565cb2d78e",
+          "panels": [
+            {
+              "blueprint_panel_id": "43b63e12-9644-46a2-af65-4c8f694366c4",
+              "type": "text",
+              "data": {
+                "text": "<i>Artist: Artichoke</i>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "card_id": "43bf7d5f-4195-475e-8fb9-f384701bb4f1",
+      "amount": 1,
+      "front_layers": [
+        {
+          "blueprint_layer_id": "385bee3c-5ecf-4f45-8d8f-f8dc5b0f1a15",
+          "panels": [
+            {
+              "blueprint_panel_id": "bf03d030-a1c4-495b-a17f-f1876a773f3b",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "tint": "#DE8084FF"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "3c460b23-fa47-4186-af90-59b1bf1e49d3",
+          "panels": [
+            {
+              "blueprint_panel_id": "a97574c2-cd32-4dce-8e68-9924520e47f3",
+              "rotation": 0,
+              "type": "image",
+              "data": {
+                "tint": "#DEA2A6FF"
+              }
+            }
+          ]
+        },
+        {
+          "blueprint_layer_id": "43805468-f8a6-48ba-b64a-2db64263771a",
+          "panels": [
+            {
+              "blueprint_panel_id": "19b57499-70f7-462e-b0d0-1b835bddf5c6",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "When an opponent attacks an allied set card: You can negate that attack\n"
+              }
+            },
+            {
+              "blueprint_panel_id": "cdccbcef-6258-42e8-b5c2-bd7c5a0c857b",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": " Border ✦ Trick"
+              }
+            },
+            {
+              "blueprint_panel_id": "e8f726c9-2f62-47ee-a602-b31dbafabfde",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "400"
+              }
+            },
+            {
+              "blueprint_panel_id": "079f903b-2be5-4ab1-a279-ebc05289f121",
+              "rotation": 0
+            },
+            {
+              "blueprint_panel_id": "b1b07532-0110-49ca-a9f4-17e07fae5082",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "A Penny Saved"
+              }
+            },
+            {
+              "blueprint_panel_id": "487faada-80ca-42d4-9152-4b4ace22b69d",
+              "rotation": 0,
+              "type": "text",
+              "data": {
+                "text": "Dark"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
